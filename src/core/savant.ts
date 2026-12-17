@@ -276,7 +276,7 @@ export async function analyzeBundleWithSavant(
   } = {}
 ): Promise<{ output: SavantRawOutput; usage: SavantUsage }> {
   const log = (msg: string) => {
-    console.log(`  ${msg}`);
+    console.log(`  [${pkg.label}] ${msg}`);
     options.onLog?.(msg);
   };
   const apiKey = options.apiKey || process.env.SUBQ_API_KEY;

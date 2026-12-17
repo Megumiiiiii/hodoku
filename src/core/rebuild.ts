@@ -119,7 +119,7 @@ export async function rebuildFromBundle(
   const maxTokens = options.maxTokens ?? computeDynamicMaxTokens(pkg.estimatedTokens, 256_000);
   const reasoningEffort = options.reasoningEffort || "low";
   const log = (msg: string) => {
-    console.log(`  [rebuild] ${msg}`);
+    console.log(`  [${pkg.label} · rebuild] ${msg}`);
     options.onLog?.(msg);
   };
 
