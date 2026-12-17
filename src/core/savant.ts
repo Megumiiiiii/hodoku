@@ -366,48 +366,59 @@ export async function analyzeBundleWithSavant(
     let buffer = "";
     let lastLogAt = Date.now();
 
-    while (true) {
-      const { value, done } = await reader.read();
-      if (done) break;
-      buffer += decoder.decode(value, { stream: true });
+    try {
+      while (true) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buffer += decoder.decode(value, { stream: true });
 
-      const lines = buffer.split("\n");
-      buffer = lines.pop() || "";
+        const lines = buffer.split("\n");
+        buffer = lines.pop() || "";
 
-      for (const rawLine of lines) {
-        const line = rawLine.trim();
-        if (!line.startsWith("data:")) continue;
-        const payload = line.slice(5).trim();
-        if (payload === "[DONE]") continue;
-        try {
-          const evt = JSON.parse(payload) as {
-            model?: string;
-            choices?: Array<{
-              delta?: { content?: string | null };
-              finish_reason?: string | null;
-            }>;
-            usage?: typeof rawUsage;
-          };
-          if (evt.model) returnedModel = evt.model;
-          const delta = evt.choices?.[0]?.delta?.content;
-          if (delta) content += delta;
-          if (evt.choices?.[0]?.finish_reason) finishReason = evt.choices[0].finish_reason;
-          if (evt.usage) rawUsage = evt.usage;
-        } catch {
-          // ignore malformed keepalive chunk
+        for (const rawLine of lines) {
+          const line = rawLine.trim();
+          if (!line.startsWith("data:")) continue;
+          const payload = line.slice(5).trim();
+          if (payload === "[DONE]") continue;
+          try {
+            const evt = JSON.parse(payload) as {
+              model?: string;
+              choices?: Array<{
+                delta?: { content?: string | null };
+                finish_reason?: string | null;
+              }>;
+              usage?: typeof rawUsage;
+            };
+            if (evt.model) returnedModel = evt.model;
+            const delta = evt.choices?.[0]?.delta?.content;
+            if (delta) content += delta;
+            if (evt.choices?.[0]?.finish_reason) finishReason = evt.choices[0].finish_reason;
+            if (evt.usage) rawUsage = evt.usage;
+          } catch {
+            // ignore malformed keepalive chunk
+          }
+        }
+
+        if (Date.now() - lastLogAt > 10_000) {
+          const secs = ((Date.now() - startedAt) / 1000).toFixed(0);
+          const phase =
+            content.length === 0 ? "reasoning..." : `${content.length.toLocaleString()} chars streamed`;
+          log(`[savant stream] ${secs}s elapsed · ${phase}`);
+          lastLogAt = Date.now();
         }
       }
-
-      if (Date.now() - lastLogAt > 10_000) {
-        const secs = ((Date.now() - startedAt) / 1000).toFixed(0);
-        const phase = content.length === 0 ? "reasoning..." : `${content.length.toLocaleString()} chars streamed`;
-        log(`[savant stream] ${secs}s elapsed · ${phase}`);
-        lastLogAt = Date.now();
+      log(
+        `[savant stream] complete in ${((Date.now() - startedAt) / 1000).toFixed(1)}s · ${content.length.toLocaleString()} chars received`
+      );
+    } catch (streamErr) {
+      if (!options.signal?.aborted && content.includes("<<<END_HODOKU_JSON>>>")) {
+        log(
+          `[savant stream] network drop after ${content.length.toLocaleString()} chars — salvaging completed sections!`
+        );
+      } else {
+        throw streamErr;
       }
     }
-    log(
-      `[savant stream] complete in ${((Date.now() - startedAt) / 1000).toFixed(1)}s · ${content.length.toLocaleString()} chars received`
-    );
   } else {
     const data = (await res.json()) as {
       model?: string;
