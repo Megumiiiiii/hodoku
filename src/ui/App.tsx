@@ -714,7 +714,16 @@ export const App: React.FC = () => {
                     <button
                       key={p.id}
                       className="preset-chip"
-                      onClick={() => handleAnalyzeUrl(p.url)}
+                      style={
+                        urlInput.trim() === p.url
+                          ? {
+                              borderColor: "rgba(232, 72, 85, 0.7)",
+                              background: "rgba(232, 72, 85, 0.14)",
+                              color: "#fff",
+                            }
+                          : undefined
+                      }
+                      onClick={() => setUrlInput(p.url)}
                       title={p.description}
                     >
                       {p.name} ({p.approxSize})
