@@ -1,0 +1,1295 @@
+{
+  "id": "1ce0e2f488d9",
+  "bundle": {
+    "id": "1ce0e2f488d9",
+    "label": "mermaid.live",
+    "inputType": "url",
+    "createdAt": "2026-12-17T09:50:41.013Z",
+    "totalBytes": 5408762,
+    "estimatedTokens": 1690056,
+    "truncated": false,
+    "artifacts": [
+      {
+        "id": "chunk-1",
+        "name": "index.html",
+        "source": "https://mermaid.live/",
+        "kind": "html",
+        "bytes": 4692,
+        "estimatedTokens": 1467,
+        "minifiedScore": 0.2,
+        "preview": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Online FlowChart &amp; Diagrams Editor - Mermaid Live Editor</title>\n    <meta name=\"og:image\" content=\"./favicon.svg\" />\n    <meta\n      name=\"description\"\n      "
+      },
+      {
+        "id": "chunk-2",
+        "name": "inline-script-1.js",
+        "source": "https://mermaid.live/",
+        "kind": "js",
+        "bytes": 421,
+        "estimatedTokens": 132,
+        "minifiedScore": 0.07,
+        "preview": "{\n\t\t\t\t\t__sveltekit_9qy6t7 = {\n\t\t\t\t\t\tbase: new URL(\".\", location).pathname.slice(0, -1),\n\t\t\t\t\t\tversion: \"1797496108271\"\n\t\t\t\t\t};\n\n\t\t\t\t\tconst element = document.currentScript.parentElement;\n\n\t\t\t\t\timport(\"./_app/immutable/entry/start.BJiW1Sfp.js\").then(async (kit) => {\n\t\t\t\t\t\tkit.init(__sveltekit_9qy6t7);\n\t\t\t\t\t\tconst app = "
+      },
+      {
+        "id": "chunk-3",
+        "name": "entry/start.BJiW1Sfp.js",
+        "source": "https://mermaid.live/_app/immutable/entry/start.BJiW1Sfp.js",
+        "kind": "js",
+        "bytes": 574,
+        "estimatedTokens": 180,
+        "minifiedScore": 0.97,
+        "preview": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"../chunks/CaVkVqOl.js\",\"../chunks/CXvyF9gx.js\",\"./payload.DSmR2FwN.js\",\"../chunks/D30hWLwX.js\",\"../chunks/BPOYmvnD.js\",\"../chunks/DYrviY11.js\"])))=>i.map(i=>d[i]);\nimport{set_payload as e}from\"./payload.DSmR2FwN.js\";import{t}from\"../chunks/DUTjbZNf.js\";var n;fun"
+      },
+      {
+        "id": "chunk-4",
+        "name": "chunks/DUTjbZNf.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DUTjbZNf.js",
+        "kind": "js",
+        "bytes": 1732,
+        "estimatedTokens": 542,
+        "minifiedScore": 1,
+        "preview": "var e=function(e,t){return new URL(e,t).href},t={},n={},r=function(e){return e.pathname.endsWith(`.css`)},i=function(e,t,n){if(t in e)return e[t];let r=n();if(!r){e[t]=void 0;return}let i=r.then(()=>{e[t]=void 0},n=>{throw delete e[t],n});return e[t]=i,i},a=function(a,o,s){let c=Promise.resolve();if(o&&o.length>0){let "
+      },
+      {
+        "id": "chunk-5",
+        "name": "chunks/CXvyF9gx.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/CXvyF9gx.js",
+        "kind": "js",
+        "bytes": 40013,
+        "estimatedTokens": 12504,
+        "minifiedScore": 1,
+        "preview": "import{payload as e}from\"../entry/payload.DSmR2FwN.js\";import{$ as t,A as n,At as r,B as i,Ct as a,F as o,G as s,H as c,I as l,Lt as u,M as d,P as f,Pt as p,Q as m,R as h,S as g,V as _,at as v,ft as y,gt as b,it as x,kt as ee,n as te,o as ne,ot as re,tt as ie,vt as S}from\"./D30hWLwX.js\";import{a as ae,c as oe,i as C,l "
+      },
+      {
+        "id": "chunk-6",
+        "name": "chunks/D30hWLwX.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/D30hWLwX.js",
+        "kind": "js",
+        "bytes": 69985,
+        "estimatedTokens": 21870,
+        "minifiedScore": 1,
+        "preview": "var e=1024,t=2048,n=4096,r=8192,i=32768,a=1<<25,o=65536,s=1<<18,c=1<<19,l=1<<20,u=1<<25,d=1<<21,f=1<<22,p=1<<23,m=1<<27,h=1<<26,g=Symbol(`$state`),_=Symbol(`component`),v=Symbol(`legacy props`),y=Symbol(``),b=Symbol(`attributes`),x=Symbol(`class`),ee=Symbol(`style`),S=Symbol(`text`),te=Symbol(`form reset`),ne=new class"
+      },
+      {
+        "id": "chunk-7",
+        "name": "chunks/BPOYmvnD.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/BPOYmvnD.js",
+        "kind": "js",
+        "bytes": 4209,
+        "estimatedTokens": 1316,
+        "minifiedScore": 1,
+        "preview": "import{payload as e}from\"../entry/payload.DSmR2FwN.js\";function t(e){throw Error(`https://svelte.dev/e/kit/invalid_export`)}function n(e){throw Error(`https://svelte.dev/e/kit/invalid_export_location`)}function r(e){throw Error(`https://svelte.dev/e/kit/param_matcher_async`)}function i(e){throw Error(`https://svelte.de"
+      },
+      {
+        "id": "chunk-8",
+        "name": "entry/app.GEGLDFCl.js",
+        "source": "https://mermaid.live/_app/immutable/entry/app.GEGLDFCl.js",
+        "kind": "js",
+        "bytes": 3280,
+        "estimatedTokens": 1025,
+        "minifiedScore": 0.95,
+        "preview": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"../nodes/0.D8oIqiBF.js\",\"../chunks/BLXQ4ufn.js\",\"../chunks/D30hWLwX.js\",\"../assets/0.bD8fKHqC.css\",\"../nodes/1.C_i8L2v0.js\",\"../chunks/CpSWf6ug.js\",\"../chunks/CXvyF9gx.js\",\"./payload.DSmR2FwN.js\",\"../chunks/BPOYmvnD.js\",\"../chunks/DYrviY11.js\",\"../chunks/DUSG9gg"
+      },
+      {
+        "id": "chunk-9",
+        "name": "nodes/0.D8oIqiBF.js",
+        "source": "https://mermaid.live/_app/immutable/nodes/0.D8oIqiBF.js",
+        "kind": "js",
+        "bytes": 284,
+        "estimatedTokens": 89,
+        "minifiedScore": 0.97,
+        "preview": "import{n as e}from\"../chunks/BLXQ4ufn.js\";import{$ as t,B as n,N as r,V as i}from\"../chunks/D30hWLwX.js\";var a=e({csr:()=>!0,prerender:()=>!0,ssr:()=>!1,trailingSlash:()=>o}),o=`ignore`;function s(e,a){var o=i(),s=t(o);r(s,()=>a.children),n(e,o)}export{s as component,a as universal};"
+      },
+      {
+        "id": "chunk-10",
+        "name": "chunks/BLXQ4ufn.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/BLXQ4ufn.js",
+        "kind": "js",
+        "bytes": 779,
+        "estimatedTokens": 244,
+        "minifiedScore": 1,
+        "preview": "var e=Object.create,t=Object.defineProperty,n=Object.getOwnPropertyDescriptor,r=Object.getOwnPropertyNames,i=Object.getPrototypeOf,a=Object.prototype.hasOwnProperty,o=(e,t)=>()=>(t||(e((t={exports:{}}).exports,t,t.exports),e=null),t.exports),s=(e,n)=>{let r=Object.setPrototypeOf({},null);for(var i in e)t(r,i,{get:e[i],"
+      },
+      {
+        "id": "chunk-11",
+        "name": "nodes/2.CkhgR0bD.js",
+        "source": "https://mermaid.live/_app/immutable/nodes/2.CkhgR0bD.js",
+        "kind": "js",
+        "bytes": 23457,
+        "estimatedTokens": 7331,
+        "minifiedScore": 1,
+        "preview": "import{$ as e,A as t,At as n,B as r,Ct as i,D as a,Dt as o,G as s,H as c,I as l,J as u,K as d,Lt as f,M as p,N as m,Pt as h,Q as g,S as _,T as ee,U as v,V as y,Y as b,_ as te,d as x,et as S,ft as C,gt as w,i as ne,it as T,jt as re,kt as E,n as D,nt as ie,o as ae,p as O,pt as k,q as A,r as oe,st as se,tt as j,u as ce,v "
+      },
+      {
+        "id": "chunk-12",
+        "name": "chunks/DAUdnmqz.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DAUdnmqz.js",
+        "kind": "js",
+        "bytes": 3931,
+        "estimatedTokens": 1229,
+        "minifiedScore": 1,
+        "preview": "import{Ct as e,gt as t,it as n,nt as r,st as i,vt as a}from\"./D30hWLwX.js\";function o(...e){return e.filter(Boolean).join(` `)}var s=typeof document<`u`,c=0;function l(e){return typeof e?.id==`number`||typeof e?.id==`string`&&e.id.length>0?e.id:c++}var u=class{#e=a(r([]));get toasts(){return n(this.#e)}set toasts(e){t("
+      },
+      {
+        "id": "chunk-13",
+        "name": "chunks/CmH_6IGY.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/CmH_6IGY.js",
+        "kind": "js",
+        "bytes": 55137,
+        "estimatedTokens": 17231,
+        "minifiedScore": 1,
+        "preview": "import{t as e}from\"./BLXQ4ufn.js\";import{t}from\"./DUTjbZNf.js\";import{$ as n,A as r,At as i,B as a,Ct as o,Dt as s,H as c,M as l,Ot as u,V as d,Y as f,_t as p,bt as m,ct as ee,dt as h,ft as g,gt as _,ht as v,it as y,jt as te,kt as ne,mt as b,n as x,nt as S,p as re,pt as ie,st as C,tt as ae,vt as w,w as oe,wt as se,y as"
+      },
+      {
+        "id": "chunk-14",
+        "name": "chunks/UFBO1aG5.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/UFBO1aG5.js",
+        "kind": "js",
+        "bytes": 236622,
+        "estimatedTokens": 73935,
+        "minifiedScore": 1,
+        "preview": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"./DpZifu6h.js\",\"./BLXQ4ufn.js\",\"./DZIv0dGV.js\",\"./CprRibLF.js\",\"./Cri-LPQL.js\",\"./yUbMA7wf.js\",\"./Cr08mdsB.js\",\"./C2GDXz9v.js\",\"./CdeSziJb.js\",\"./CzwjFa9w.js\",\"./Dq5Bh__8.js\",\"./Dqg2PuUM.js\",\"./Cckkklf1.js\",\"./CURhYdAI.js\",\"./z3JQsyvr.js\",\"./6EXy9Wp9.js\",\"./DNxo"
+      },
+      {
+        "id": "chunk-15",
+        "name": "chunks/C8mGu46o.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/C8mGu46o.js",
+        "kind": "js",
+        "bytes": 6511,
+        "estimatedTokens": 2035,
+        "minifiedScore": 1,
+        "preview": "import{a as e,c as t,i as n,o as r,r as i,s as a,t as o}from\"./CTzDi8jk.js\";function s(e){if(typeof e==`object`&&e&&!Object.isFrozen(e)){Object.freeze(e);for(let t of Object.values(e))s(t)}return e}var c={theme:`default`,layout:`layered`,lineHops:!1,maxTextSize:5e4,maxEdges:5e3,darkMode:!1,imageLabels:!1,fontFamily:`Ar"
+      },
+      {
+        "id": "chunk-16",
+        "name": "chunks/CTzDi8jk.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/CTzDi8jk.js",
+        "kind": "js",
+        "bytes": 15335,
+        "estimatedTokens": 4793,
+        "minifiedScore": 1,
+        "preview": "var e={useWidth:0,useMaxWidth:0,theme:0,look:0,layout:0,markdownAlwaysOn:0},t={...e,titleTopMargin:0,subGraphTitleMargin:{top:0,bottom:0},groupTitlePosition:0,arrowMarkerAbsolute:0,diagramPadding:0,htmlLabels:`removed`,nodeSpacing:0,rankSpacing:0,curve:0,padding:0,wrappingWidth:0,minNodeWidth:0,stepDuration:0,stepNumbe"
+      },
+      {
+        "id": "chunk-17",
+        "name": "chunks/B1lx3ndu.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/B1lx3ndu.js",
+        "kind": "js",
+        "bytes": 674,
+        "estimatedTokens": 211,
+        "minifiedScore": 1,
+        "preview": "var e=[`http`,`https`,`mailto`],t=new Set([`antiscript`,`sandbox`,`default`]);function n(e,t){return e===void 0||e===`strict`?`strict`:e===`loose`||e===`stricter`?e:(t?.({code:`SECURITY_LEVEL`,message:r(e)}),`strict`)}function r(e){return t.has(String(e))?`securityLevel \"${String(e)}\" is no longer supported and is trea"
+      },
+      {
+        "id": "chunk-18",
+        "name": "chunks/C2GDXz9v.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/C2GDXz9v.js",
+        "kind": "js",
+        "bytes": 2104,
+        "estimatedTokens": 658,
+        "minifiedScore": 1,
+        "preview": "var e=15e5,t=Object.freeze({maxSourceLength:5e4,maxEdges:5e3,maxNodes:1e4,maxDepth:100,maxOutputLength:4e6,maxLayoutWork:e}),n=Object.keys(t),r=Object.freeze({maxSourceLength:`SOURCE_LIMIT`,maxEdges:`EDGE_LIMIT`,maxNodes:`NODE_LIMIT`,maxDepth:`DEPTH_LIMIT`,maxOutputLength:`OUTPUT_LIMIT`,maxLayoutWork:`LAYOUT_LIMIT`}),i"
+      },
+      {
+        "id": "chunk-19",
+        "name": "chunks/CdeSziJb.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/CdeSziJb.js",
+        "kind": "js",
+        "bytes": 1474,
+        "estimatedTokens": 461,
+        "minifiedScore": 1,
+        "preview": "import{i as e}from\"./CzwjFa9w.js\";function t(e,t,n){let r=t;for(;r<e.length&&n(e.charCodeAt(r));)r++;return r}function n(e,t){let n=t;for(;n<e.length;){let t=e.charCodeAt(n);if(t===10||t===13)break;n++}return n}function r(e,t){let n=e.charCodeAt(t);return n===10?1:n===13?e.charCodeAt(t+1)===10?2:1:0}var i=class{list=[]"
+      },
+      {
+        "id": "chunk-20",
+        "name": "chunks/CzwjFa9w.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/CzwjFa9w.js",
+        "kind": "js",
+        "bytes": 346,
+        "estimatedTokens": 109,
+        "minifiedScore": 1,
+        "preview": "function e(e){return e<128?e===32||e>=9&&e<=13:e===160||e===5760||e>=8192&&e<=8202||e===8232||e===8233||e===8239||e===8287||e===12288||e===65279}function t(e){return e>=48&&e<=57}function n(e){return e>=65&&e<=90||e>=97&&e<=122}function r(e){return n(e)||t(e)||e===95}function i(e){return e===32||e===9}export{r as a,e a"
+      },
+      {
+        "id": "chunk-21",
+        "name": "chunks/Cr08mdsB.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/Cr08mdsB.js",
+        "kind": "js",
+        "bytes": 2987,
+        "estimatedTokens": 934,
+        "minifiedScore": 1,
+        "preview": "import{n as e,r as t,u as n}from\"./C2GDXz9v.js\";import{n as r,r as i}from\"./CdeSziJb.js\";import{t as a}from\"./Dq5Bh__8.js\";function o(e,t,n,r){let{line:i,column:a}=t.position(n.start),o=t.offset(i,0),s=e.slice(o,t.offset(i,2**53-1)).replace(/\\t/g,` `),c=Math.max(1,Math.min(n.end,o+s.length)-n.start);return[`${String(i+"
+      },
+      {
+        "id": "chunk-22",
+        "name": "chunks/Dq5Bh__8.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/Dq5Bh__8.js",
+        "kind": "js",
+        "bytes": 688,
+        "estimatedTokens": 215,
+        "minifiedScore": 1,
+        "preview": "var e=class{src;starts=[0];constructor(e){this.src=e;for(let t=0;t<e.length;t++){let n=e.charCodeAt(t);n===13&&e.charCodeAt(t+1)===10&&t++,(n===10||n===13)&&this.starts.push(t+1)}}get lineCount(){return this.starts.length}position(e){let t=Math.max(0,Math.min(e,this.src.length)),n=0,r=this.starts.length-1;for(;n<r;){le"
+      },
+      {
+        "id": "chunk-23",
+        "name": "chunks/rIRjWx2-.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/rIRjWx2-.js",
+        "kind": "js",
+        "bytes": 990,
+        "estimatedTokens": 310,
+        "minifiedScore": 1,
+        "preview": "var e=`\\\\x00-\\\\x08\\\\x0b\\\\x0c\\\\x0e-\\\\x1f\\\\x7f\\\\ud800-\\\\udfff\\\\ufffe\\\\uffff`,t=RegExp(`[${e}]`,`u`),n=RegExp(`[&<>\"${e}]`,`u`),r=RegExp(`[&<>\"\\\\t\\\\n\\\\r${e}]`,`u`),i=RegExp(`[&<>\"]|[${e}]+`,`gu`),a=RegExp(`[&<>\"\\\\t\\\\n\\\\r]|[${e}]+`,`gu`),o={\"&\":`&amp;`,\"<\":`&lt;`,\">\":`&gt;`,'\"':`&quot;`,\"\t\":`&#9;`,\"\\n\":`&#10;`,\"\\r\":`&#13;`"
+      },
+      {
+        "id": "chunk-24",
+        "name": "chunks/CfQCXhzi.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/CfQCXhzi.js",
+        "kind": "js",
+        "bytes": 2784,
+        "estimatedTokens": 870,
+        "minifiedScore": 1,
+        "preview": "import{r as e}from\"./rIRjWx2-.js\";var t=e=>e.split(` `),n=new Set(t(`svg g path rect circle ellipse polygon polyline line text tspan a title desc image animate animateMotion defs linearGradient stop`)),r=new Set(t(`xmlns viewBox width height preserveAspectRatio class id role aria-roledescription aria-labelledby aria-de"
+      },
+      {
+        "id": "chunk-25",
+        "name": "chunks/DnbHlA89.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DnbHlA89.js",
+        "kind": "js",
+        "bytes": 928,
+        "estimatedTokens": 290,
+        "minifiedScore": 1,
+        "preview": "import{i as e}from\"./rIRjWx2-.js\";var t=[``,``,``,``],n=0;function r(e){return t[n=n+1&3]=e}function i(e){return t[n]===e||t.includes(e)}var a=class{#e=``;moveTo(t,n){return this.#e+=`M`+e(t)+`,`+e(n),this}lineTo(t,n){return this.#e+=`L`+e(t)+`,`+e(n),this}curveTo(t,n,r,i,a,o){return this.#e+=`C`+e(t)+`,`+e(n)+` `+e(r)"
+      },
+      {
+        "id": "chunk-26",
+        "name": "chunks/gFsS20FS.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/gFsS20FS.js",
+        "kind": "js",
+        "bytes": 4793,
+        "estimatedTokens": 1498,
+        "minifiedScore": 1,
+        "preview": "var e=/^#([0-9a-f]{3,4}|[0-9a-f]{6}|[0-9a-f]{8})$/i,t=/^(rgba?|hsla?)\\(([^()]{1,100})\\)$/i,n=/^([+-]?(?:\\d{1,10}(?:\\.\\d{1,10})?|\\.\\d{1,10}))(%|deg)?$/i,r;function i(e){if(!r){r=new Map;for(let e of`alicebluef0f8ff antiquewhitefaebd7 aqua00ffff aquamarine7fffd4 azuref0ffff beigef5f5dc bisqueffe4c4 black000000 blanchedal"
+      },
+      {
+        "id": "chunk-27",
+        "name": "chunks/DG7m6Rj4.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DG7m6Rj4.js",
+        "kind": "js",
+        "bytes": 7118,
+        "estimatedTokens": 2224,
+        "minifiedScore": 1,
+        "preview": "import{u as e}from\"./gFsS20FS.js\";import{i as t,r as n,t as r}from\"./rIRjWx2-.js\";var i=/url\\s*\\(|expression\\s*\\(|javascript:|@import|image-set|\\/\\*|[<>{};\\\\]/i,a=/^#(?:[0-9a-f]{3,4}|[0-9a-f]{6}|[0-9a-f]{8})$/i,o=/^[a-z]{3,30}$/i,s=/^[a-z0-9_#.,%()\\s+\\-/]+$/i,c=/[a-z-]*$/i,ee=new Set([`rgb`,`rgba`,`hsl`,`hsla`,`hwb`,`l"
+      },
+      {
+        "id": "chunk-28",
+        "name": "chunks/z3JQsyvr.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/z3JQsyvr.js",
+        "kind": "js",
+        "bytes": 2275,
+        "estimatedTokens": 711,
+        "minifiedScore": 1,
+        "preview": "var e=e=>e.split(` `),t=e(`#e879f9 #2dd4bf #fb923c #22d3ee #4ade80 #a78bfa #f87171 #facc15 #818cf8 #a3e635 #38bdf8 #fb7185`),n=e(`#fdf4ff #f0fdfa #fff7ed #ecfeff #f0fdf4 #f5f3ff #fef2f2 #fefce8 #eef2ff #f7fee7 #f0f9ff #fff1f2`),r=e(`#f4a8ff #46ecd5 #ffb86a #dab2ff #7bf1a8 #c4b4ff #ffa2a2 #ffdf20 #a3b3ff #bbf451 #74d4ff"
+      },
+      {
+        "id": "chunk-29",
+        "name": "chunks/CPMQszgE.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/CPMQszgE.js",
+        "kind": "js",
+        "bytes": 207,
+        "estimatedTokens": 65,
+        "minifiedScore": 0.8,
+        "preview": "var e=[`borderColorArray`,`bkgColorArray`,`cScale`,`cScaleInv`,`cScaleLabel`,`seriesColorArray`,`plotColorArray`,`git`,`gitInv`,`gitBranchLabel`],t=RegExp(`^(${e.join(`|`)})(0|[1-9]\\\\d?)$`);export{e as n,t};"
+      },
+      {
+        "id": "chunk-30",
+        "name": "chunks/DQTCtt3m.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DQTCtt3m.js",
+        "kind": "js",
+        "bytes": 23698,
+        "estimatedTokens": 7406,
+        "minifiedScore": 1,
+        "preview": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"./o96TgAiZ.js\",\"./CglfaJbH.js\",\"./CMaZemlT.js\",\"./BwWTaQTQ.js\",\"./BLXQ4ufn.js\",\"./BSq0fY2a.js\",\"./CprRibLF.js\",\"./ByxCWa_4.js\",\"./BuEffVoM.js\"])))=>i.map(i=>d[i]);\nimport{t as e}from\"./Cr08mdsB.js\";import{n as t}from\"./CTzDi8jk.js\";import\"./BuEffVoM.js\";import{r"
+      },
+      {
+        "id": "chunk-31",
+        "name": "chunks/BuEffVoM.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/BuEffVoM.js",
+        "kind": "js",
+        "bytes": 133,
+        "estimatedTokens": 42,
+        "minifiedScore": 0.64,
+        "preview": "var e=`@mermaid-js/core/cell-layout`;function t(e,t,n){return(t.units[`@mermaid-js/core/cell-layout`]??n)(e,t)}export{t as n,e as t};"
+      },
+      {
+        "id": "chunk-32",
+        "name": "chunks/DZIv0dGV.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DZIv0dGV.js",
+        "kind": "js",
+        "bytes": 78484,
+        "estimatedTokens": 24527,
+        "minifiedScore": 1,
+        "preview": "import{r as e}from\"./CprRibLF.js\";var t={Top:0,Right:1,Bottom:2,Left:3};function n(e,t,n,r){return{nodes:e.map(({x:e,y:t,w:n,h:r})=>({x:e,y:t,w:n,h:r})),edges:t.map(({route:e,labelX:t,labelY:n})=>({route:e,labelX:t,labelY:n})),levels:n.map(({x:e,y:t,ports:n})=>({x:e,y:t,ports:n.map(({px:e,py:t})=>({px:e,py:t}))})),tota"
+      },
+      {
+        "id": "chunk-33",
+        "name": "chunks/CprRibLF.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/CprRibLF.js",
+        "kind": "js",
+        "bytes": 1454,
+        "estimatedTokens": 455,
+        "minifiedScore": 1,
+        "preview": "var e=e=>{for(let t of Object.values(e))t&&typeof t==`object`&&Object.freeze(t);return Object.freeze(e)},t=e({portPitch:16,minPitch:8,portSep:20,trackMargin:18,trackPitch:10,trackSpread:14,levelMargin:28,levelPitch:12,levelLead:12,levelClear:8,levelTouch:4,snap:12,bendSnap:24,leanClear:40,fan:24,loop:26,loopGap:6,loopL"
+      },
+      {
+        "id": "chunk-34",
+        "name": "chunks/BKXZVs5C.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/BKXZVs5C.js",
+        "kind": "js",
+        "bytes": 511,
+        "estimatedTokens": 160,
+        "minifiedScore": 0.72,
+        "preview": "function e(e,t,n,r={}){let i=``,a=t;for(let{range:t}of n.directives)t.end<=a||(i+=e.slice(a,Math.max(a,t.start)),a=t.end);i+=e.slice(a);let o=``,s=0;for(let e=i.indexOf(`%%`);e>=0;e=i.indexOf(`%%`,s)){let t=i.indexOf(`\n`,e);if(t<0&&r.keepLastLineComment)break;let n=i.lastIndexOf(`\n`,e)+1;o+=i.slice(s,n)+i.slice(n,e).tr"
+      },
+      {
+        "id": "chunk-35",
+        "name": "chunks/BOykALZX.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/BOykALZX.js",
+        "kind": "js",
+        "bytes": 503,
+        "estimatedTokens": 158,
+        "minifiedScore": 0.89,
+        "preview": "import{i as e}from\"./CzwjFa9w.js\";import{t}from\"./BxF_9t2w.js\";function n(t,n,r){let i=n;for(;;){for(;e(t.charCodeAt(i));)i++;if(!t.startsWith(`%%`,i)||t[i+2]===`{`&&r.has(i))return i;let n=t.indexOf(`\n`,i);if(n===-1)return t.length;i=n}}function r(e,t,r){let i=new Set(r.directives.map(e=>e.range.start)),a=n(e,t,i);for"
+      },
+      {
+        "id": "chunk-36",
+        "name": "chunks/BxF_9t2w.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/BxF_9t2w.js",
+        "kind": "js",
+        "bytes": 19999,
+        "estimatedTokens": 6248,
+        "minifiedScore": 1,
+        "preview": "import\"./asfiTfOe.js\";import{i as e}from\"./CzwjFa9w.js\";import{o as t,s as n,t as r}from\"./CdeSziJb.js\";var i=/^ {2}([A-Za-z][A-Za-z0-9]*): +([A-Za-z][A-Za-z0-9_-]*) *$/,a=/^(?:null|Null|NULL|true|True|TRUE|false|False|FALSE)$/,o=/^(?:constructor|prototype)$/;function s(e,r,s){let c=t(e,r);if(c>=s||e.slice(r,c)!==`conf"
+      },
+      {
+        "id": "chunk-37",
+        "name": "chunks/asfiTfOe.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/asfiTfOe.js",
+        "kind": "js",
+        "bytes": 117,
+        "estimatedTokens": 37,
+        "minifiedScore": 0.6,
+        "preview": "var e=55296,t=56319,n=56320,r=57343,i=65279,a=65534,o=65535;export{n as a,t as i,i as n,r as o,e as r,a as s,o as t};"
+      },
+      {
+        "id": "chunk-38",
+        "name": "chunks/DNxoSee3.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DNxoSee3.js",
+        "kind": "js",
+        "bytes": 466,
+        "estimatedTokens": 146,
+        "minifiedScore": 1,
+        "preview": "var e=`Arimo, Arial, \"Liberation Sans\", Helvetica, sans-serif`,t=`\"Recursive Variable\", Recursive, ${e}`;function n(e){let t=e.length;for(;e[t-1]===`;`;)t--;return e.slice(0,t)}var r=e=>e===void 0?``:n(e.trim()).trim();function i(e,t){return r(t)||r(e)||`Arimo, Arial, \"Liberation Sans\", Helvetica, sans-serif`}function "
+      },
+      {
+        "id": "chunk-39",
+        "name": "chunks/DIP8ctFI.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DIP8ctFI.js",
+        "kind": "js",
+        "bytes": 1719,
+        "estimatedTokens": 538,
+        "minifiedScore": 1,
+        "preview": "import{n as e}from\"./DNxoSee3.js\";import{g as t,h as n,i as r,o as i,s as a,u as o}from\"./z3JQsyvr.js\";import{n as s,t as c}from\"./pgcknpuz.js\";var l=e=>({cScale:n(()=>`darkenHsl(mainBkg, ${e}%)`),cScaleInv:n(()=>`invert(darkenHsl(mainBkg, ${e}%))`)}),u=r(`#ececfe`,`#e9e9f1`,`lightenHsl(adjustHue(#ececfe, 180), 5%)`),d"
+      },
+      {
+        "id": "chunk-40",
+        "name": "chunks/pgcknpuz.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/pgcknpuz.js",
+        "kind": "js",
+        "bytes": 598,
+        "estimatedTokens": 187,
+        "minifiedScore": 0.81,
+        "preview": "var e={arrowheadGap:4,arrowheadLength:10.5,arrowheadWidth:12.78,circleArrowheadSize:14,circleArrowheadGap:3.15,crossArrowheadSize:10.4,crossArrowheadGap:2.96,crossArrowheadStrokeWidth:2},t={nodePaddingX:16,nodePaddingY:12,stadiumPaddingX:40,stadiumPaddingY:24,hexagonPaddingX:70,hexagonPaddingY:32,hexagonSlant:3.5,doubl"
+      },
+      {
+        "id": "chunk-41",
+        "name": "nodes/3.Dj7XJx65.js",
+        "source": "https://mermaid.live/_app/immutable/nodes/3.Dj7XJx65.js",
+        "kind": "js",
+        "bytes": 445,
+        "estimatedTokens": 140,
+        "minifiedScore": 1,
+        "preview": "import{At as e,M as t,a as n,kt as r}from\"../chunks/D30hWLwX.js\";import\"../chunks/CpSWf6ug.js\";import{t as i}from\"../chunks/CXvyF9gx.js\";import{n as a}from\"../chunks/BPOYmvnD.js\";import\"../chunks/DUSG9ggG.js\";var o=e=>{let t=e.hash.split(`/`),n=`edit`,r=``;return t.length>2&&(n=t[1],r=`#${t[2]}`),`${a(`/(app)`)}${n}${e"
+      },
+      {
+        "id": "chunk-42",
+        "name": "assets/0.bD8fKHqC.css",
+        "source": "https://mermaid.live/_app/immutable/assets/0.bD8fKHqC.css",
+        "kind": "js",
+        "bytes": 58729,
+        "estimatedTokens": 18353,
+        "minifiedScore": 0.78,
+        "preview": "/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */\n@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:block))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-translate-x:0;--tw-translate-y:0;--tw-translate-z:0;--tw-rotate-x:initia"
+      },
+      {
+        "id": "chunk-43",
+        "name": "assets/2.CxSwxK4v.css",
+        "source": "https://mermaid.live/_app/immutable/assets/2.CxSwxK4v.css",
+        "kind": "js",
+        "bytes": 14495,
+        "estimatedTokens": 4530,
+        "minifiedScore": 0.71,
+        "preview": "html[dir=ltr],[data-sonner-toaster][dir=ltr]{--toast-icon-margin-start:-3px;--toast-icon-margin-end:4px;--toast-svg-margin-start:-1px;--toast-svg-margin-end:0px;--toast-button-margin-start:auto;--toast-button-margin-end:0;--toast-close-button-start:0;--toast-close-button-end:unset;--toast-close-button-transform:transla"
+      },
+      {
+        "id": "chunk-44",
+        "name": "chunks/DXouYDen.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DXouYDen.js",
+        "kind": "js",
+        "bytes": 94183,
+        "estimatedTokens": 29387,
+        "minifiedScore": 1,
+        "preview": "import{$ as e,A as t,At as n,B as r,Ct as i,D as a,H as o,Lt as s,N as c,O as l,Pt as u,Q as d,S as f,U as p,V as m,W as h,d as g,ft as _,gt as v,i as y,it as b,j as x,kt as S,n as C,nt as w,o as T,p as E,r as D,st as O,tt as k,v as A,vt as ee}from\"./D30hWLwX.js\";import{t as j}from\"./BPOYmvnD.js\";import\"./DUSG9ggG.js\";"
+      },
+      {
+        "id": "chunk-45",
+        "name": "chunks/oZVRAYS6.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/oZVRAYS6.js",
+        "kind": "js",
+        "bytes": 371772,
+        "estimatedTokens": 116153,
+        "minifiedScore": 0.98,
+        "preview": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"./BdTTgriD.js\",\"./DfzzdlYD.js\",\"./BUyznhrY.js\",\"./q04qANlI.js\",\"./BxWg2pby.js\",\"./CzwjFa9w.js\",\"./C9TNRena.js\",\"./BtBwGwKO.js\",\"./BDMmWo1-.js\",\"./C2GDXz9v.js\",\"./BxF_9t2w.js\",\"./asfiTfOe.js\",\"./CdeSziJb.js\",\"./DKDLZriW.js\",\"./UFBO1aG5.js\",\"./BLXQ4ufn.js\",\"./DUTj"
+      },
+      {
+        "id": "chunk-46",
+        "name": "chunks/CMWu6vdS.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/CMWu6vdS.js",
+        "kind": "js",
+        "bytes": 1064,
+        "estimatedTokens": 333,
+        "minifiedScore": 0.93,
+        "preview": "function e(e,t){let n=e.lastIndexOf(`{`,t-1),r=e.lastIndexOf(`\n`,n)+1;for(;e[r]===` `||e[r]===`\t`;)r++;return{start:r,end:n+1}}function t(t,n,r){return{severity:`error`,code:`EMBED_DEPTH`,message:`The \\`mermaid ${n}\\` block is nested more than 4 deep.`,range:e(t,r)}}var n=e=>e;function r(e){let t=0;for(;e[t]===` `||e[t"
+      },
+      {
+        "id": "chunk-47",
+        "name": "chunks/DPUJS8sJ.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DPUJS8sJ.js",
+        "kind": "js",
+        "bytes": 27084,
+        "estimatedTokens": 8464,
+        "minifiedScore": 1,
+        "preview": "var e=1024,t=0,n=class{constructor(e,t){this.from=e,this.to=t}},r=class{constructor(e={}){this.id=t++,this.perNode=!!e.perNode,this.deserialize=e.deserialize||(()=>{throw Error(`This node type doesn't define a deserialize function`)}),this.combine=e.combine||null}add(e){if(this.perNode)throw RangeError(`Can't add per-n"
+      },
+      {
+        "id": "chunk-48",
+        "name": "chunks/DATSQaG1.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/DATSQaG1.js",
+        "kind": "js",
+        "bytes": 2823192,
+        "estimatedTokens": 882134,
+        "minifiedScore": 1,
+        "preview": "function e(){return globalThis._VSCODE_NLS_MESSAGES}function t(){return globalThis._VSCODE_NLS_LANGUAGE}var n=t()===`pseudo`||typeof document<`u`&&document.location&&typeof document.location.hash==`string`&&document.location.hash.indexOf(`pseudo=true`)>=0;function r(e,t){let r;return r=t.length===0?e:e.replace(/\\{(\\d+)"
+      },
+      {
+        "id": "chunk-49",
+        "name": "chunks/0ogMXexr.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/0ogMXexr.js",
+        "kind": "js",
+        "bytes": 1212801,
+        "estimatedTokens": 378995,
+        "minifiedScore": 1,
+        "preview": "import{$ as e,$a as t,$c as n,$d as r,$i as i,$l as a,$n as o,$o as s,$r as c,$s as l,$t as u,$u as d,A as f,Aa as p,Ac as m,Ad as h,Af as g,Ai as _,Al as v,An as y,Ao as b,Ar as x,As as ee,At as te,Au as ne,B as re,Ba as ie,Bc as ae,Bd as oe,Bi as se,Bl as ce,Bn as le,Bo as ue,Br as de,Bs as fe,Bt as pe,Bu as me,C as "
+      },
+      {
+        "id": "chunk-50",
+        "name": "chunks/3vfUk8B1.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/3vfUk8B1.js",
+        "kind": "js",
+        "bytes": 4699,
+        "estimatedTokens": 1469,
+        "minifiedScore": 1,
+        "preview": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"./ZrylpABW.js\",\"./DATSQaG1.js\",\"../assets/editor.Du0LJb0O.css\",\"./DvXzQW7P.js\",\"./0ogMXexr.js\",\"../assets/toggleHighContrast.COLAmg2G.css\"])))=>i.map(i=>d[i]);\nimport{n as e}from\"./BLXQ4ufn.js\";import{m as t,n}from\"./DATSQaG1.js\";import{t as r}from\"./DUTjbZNf.js"
+      },
+      {
+        "id": "chunk-51",
+        "name": "chunks/BbwAY-L6.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/BbwAY-L6.js",
+        "kind": "js",
+        "bytes": 26416,
+        "estimatedTokens": 8255,
+        "minifiedScore": 1,
+        "preview": "import{a as e,c as t,d as n,l as r,o as i,s as a,u as o}from\"./DPUJS8sJ.js\";var s=class e{constructor(e,t,n,r,i,a,o,s,c,l=0,u){this.p=e,this.stack=t,this.state=n,this.reducePos=r,this.pos=i,this.score=a,this.buffer=o,this.bufferBase=s,this.curContext=c,this.lookAhead=l,this.parent=u}toString(){return`[${this.stack.filt"
+      },
+      {
+        "id": "chunk-52",
+        "name": "chunks/Ddbg28cB.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/Ddbg28cB.js",
+        "kind": "js",
+        "bytes": 3743,
+        "estimatedTokens": 1170,
+        "minifiedScore": 1,
+        "preview": "import{At as e,Ct as t,M as n,gt as r,it as i,kt as a,n as o,vt as s}from\"./D30hWLwX.js\";import{C as c,D as l,E as u,F as d,H as f,M as p,T as m,b as h,j as g,k as _}from\"./CmH_6IGY.js\";import{Y as v}from\"./UFBO1aG5.js\";import{n as y,t as b}from\"./CN4h-gCV.js\";var x=/^(?:[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab]["
+      },
+      {
+        "id": "chunk-53",
+        "name": "chunks/CN4h-gCV.js",
+        "source": "https://mermaid.live/_app/immutable/chunks/CN4h-gCV.js",
+        "kind": "js",
+        "bytes": 148127,
+        "estimatedTokens": 46290,
+        "minifiedScore": 1,
+        "preview": "import{r as e,t}from\"./BLXQ4ufn.js\";import{At as n,B as r,D as i,H as a,Lt as o,Q as s,ft as c,gt as l,it as u,kt as d,n as f,o as p,p as m,pt as h,v as g,vt as _}from\"./D30hWLwX.js\";import{G as v,g as y}from\"./UFBO1aG5.js\";var b=0;function ee(e){var t=++b;return v(e)+t}function te(e,t,n){if(e&&e.length){let[r,i]=t,a=M"
+      }
+    ]
+  },
+  "summary": {
+    "appName": "Mermaid Live Editor (mermaid.live)",
+    "overview": "A SvelteKit single-page editor for Mermaid diagrams. It keeps the diagram source, Mermaid config, history stacks and migration version in localStorage, renders diagrams through a lazily loaded Mermaid 13 engine (often in a worker), and offers pan/zoom, themes, hand-drawn look, embed/view links, GitHub Gist loading, and optional Mermaid Chart account links.",
+    "detectedStack": [
+      "SvelteKit",
+      "Svelte 5",
+      "Vite",
+      "Tailwind CSS v4",
+      "Mermaid 13",
+      "CodeMirror 6",
+      "Monaco Editor",
+      "Hammer.js",
+      "panzoom",
+      "pako",
+      "plausible analytics client"
+    ],
+    "authMechanism": "No application authentication or authorization exists in this bundle: there are no login forms, token stores, cookies or auth interceptors. Editor state is anonymous and stored in localStorage; account flows (sign-up, billing) are plain external links to mermaid.ai. GitHub Gist loading calls the public GitHub API with no embedded credentials.",
+    "stateManagement": "Svelte 5 signals/runes wrap localStorage-backed observables (`R` in chunks/CmH_6IGY.js): `codeStore` is the current diagram state, `autoHistoryStore` and `manualHistoryStore` are capped history stacks, `autoHistoryMode` chooses which stack the UI reads, and `migrations` records schema version. Derived values (`B`, `xn`, `Sn`) recompute from those stores, and rendering is debounced through `q`.",
+    "minifiedDensityNote": "53 artifacts, 5.4 MB, roughly 1.69M tokens. Symbols are single letters (`R`, `q`, `on`, `$n`, `dr`) and cross-file references are encoded as Vite chunk indices in `__vite__mapDeps`, so chunked RAG loses the distant call sites that give each symbol meaning."
+  },
+  "architecture": {
+    "nodes": [
+      {
+        "id": "n1",
+        "label": "SvelteKit bootstrap",
+        "kind": "entry",
+        "description": "Loads start.BJiW1Sfp.js, initializes SvelteKit with base path and build version, then imports app.GEGLDFCl.js.",
+        "sourceFile": "index.html"
+      },
+      {
+        "id": "n2",
+        "label": "Route table",
+        "kind": "module",
+        "description": "Declares /(app), /(app)/edit, /(app)/view and /embed routes plus lazy node loaders.",
+        "sourceFile": "entry/app.GEGLDFCl.js"
+      },
+      {
+        "id": "n3",
+        "label": "Editor state stores",
+        "kind": "state",
+        "description": "localStorage-backed observables for code, auto/manual history, history mode and migrations.",
+        "sourceFile": "chunks/CmH_6IGY.js"
+      },
+      {
+        "id": "n4",
+        "label": "Mermaid renderer",
+        "kind": "api",
+        "description": "Full Mermaid 13 engine bundled with diagram-specific lazy chunks and parse/render entry points.",
+        "sourceFile": "chunks/DATSQaG1.js"
+      },
+      {
+        "id": "n5",
+        "label": "Editor UI",
+        "kind": "module",
+        "description": "CodeMirror 6 and Monaco-based editing surfaces, find widgets, suggestions, hover, code actions and inlay hints.",
+        "sourceFile": "chunks/0ogMXexr.js"
+      },
+      {
+        "id": "n6",
+        "label": "Preview PanZoom",
+        "kind": "state",
+        "description": "Renders Mermaid SVG into the preview and manages pan/zoom via panzoom/Hammer.js gestures and a ResizeObserver.",
+        "sourceFile": "chunks/CN4h-gCV.js"
+      },
+      {
+        "id": "n7",
+        "label": "Live preview channel",
+        "kind": "api",
+        "description": "BroadcastChannel protocol exchanging serialized diagram state and viewport with an embedded preview.",
+        "sourceFile": "chunks/Ddbg28cB.js"
+      },
+      {
+        "id": "n8",
+        "label": "External services",
+        "kind": "external",
+        "description": "GitHub Gist API, mermaid.ink image renderer, Kroki, Mermaid Chart pages and plausible analytics.",
+        "sourceFile": "chunks/CmH_6IGY.js"
+      },
+      {
+        "id": "n9",
+        "label": "Browser persistence",
+        "kind": "storage",
+        "description": "localStorage keys codeStore, autoHistoryStore, manualHistoryStore, autoHistoryMode and migrations.",
+        "sourceFile": "chunks/CmH_6IGY.js"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "boots SvelteKit app"
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "renders editor route"
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "code + config passed to parse/render"
+      },
+      {
+        "from": "n4",
+        "to": "n6",
+        "label": "SVG output"
+      },
+      {
+        "from": "n6",
+        "to": "n7",
+        "label": "viewport + serialized state broadcast"
+      },
+      {
+        "from": "n3",
+        "to": "n9",
+        "label": "read/write state and history"
+      },
+      {
+        "from": "n8",
+        "to": "n3",
+        "label": "gist / URL state loads"
+      },
+      {
+        "from": "n2",
+        "to": "n8",
+        "label": "Mermaid Chart links"
+      },
+      {
+        "from": "n5",
+        "to": "n3",
+        "label": "code edits"
+      }
+    ]
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "https://api.github.com/gists/{gistId}{/{version}}",
+      "baseUrl": "https://api.github.com",
+      "summary": "Loads a GitHub Gist (optionally a specific revision) containing code.mmd and config.json.",
+      "auth": "None",
+      "requestShape": "none (path params gistId, optional version)",
+      "responseShape": "{ html_url: string; files: Record<string, { filename: string; content?: string; raw_url?: string; truncated?: boolean }>; history: Array<{ url: string; version: string; committed_at: string; user: { login: string } }> }",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "https://api.github.com/gists/${a}${o?`/`+o:``}",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 49916,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.ink/img/{serializedState}?type=png",
+      "baseUrl": "https://mermaid.ink",
+      "summary": "Builds a PNG image URL for the serialized diagram state.",
+      "auth": "None",
+      "requestShape": "none",
+      "responseShape": "image/png",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "img/${t}?type=png",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 16733,
+      "foundInRag64k": true
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.ink/svg/{serializedState}",
+      "baseUrl": "https://mermaid.ink",
+      "summary": "Builds an SVG image URL for the serialized diagram state.",
+      "auth": "None",
+      "requestShape": "none",
+      "responseShape": "image/svg+xml",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "svg:r?`${r}/svg/${t}`:``",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 17138,
+      "foundInRag64k": true
+    },
+    {
+      "method": "GET",
+      "path": "https://kroki.io/mermaid/svg/{serializedCode}",
+      "baseUrl": "https://kroki.io",
+      "summary": "Builds a Kroki SVG URL for the Mermaid code.",
+      "auth": "None",
+      "requestShape": "none",
+      "responseShape": "image/svg+xml",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "mermaid/svg/${we.serialize(e)}",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 16776,
+      "foundInRag64k": true
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.ai/app/plugin/save",
+      "baseUrl": "https://mermaid.ai",
+      "summary": "Opens Mermaid Chart's save flow with the encoded editor state and UTM parameters.",
+      "auth": "Unknown",
+      "requestShape": "{ state: string; utm_source: string; utm_medium: string }",
+      "responseShape": "text/html",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "Bo=e=>`${P}/app/plugin/save?state=${encodeURIComponent(e)}&utm_source=${F.utmSource}&utm_medium=embed`",
+      "verified": true,
+      "matchedFile": "chunks/DXouYDen.js",
+      "matchedOffset": 93581,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.ai/plugins",
+      "baseUrl": "https://mermaid.ai",
+      "summary": "Opens the Mermaid Chart plugins page with UTM attribution.",
+      "auth": "Unknown",
+      "requestShape": "{ utm_source?: string; utm_medium?: string; utm_campaign?: string }",
+      "responseShape": "text/html",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "plugins:`${E}/plugins?${r}`",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 17054,
+      "foundInRag64k": true
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.ai/",
+      "baseUrl": "https://mermaid.ai",
+      "summary": "Opens the Mermaid Chart home page with UTM attribution.",
+      "auth": "Unknown",
+      "requestShape": "{ utm_source?: string; utm_medium?: string; utm_campaign?: string }",
+      "responseShape": "text/html",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "home:`${E}/?${r}`",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 17082,
+      "foundInRag64k": true
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.ai/app/user/billing/checkout",
+      "baseUrl": "https://mermaid.ai",
+      "summary": "Opens the paid-plan checkout with coupon and tier parameters.",
+      "auth": "Unknown",
+      "requestShape": "{ utm_campaign: string; utm_medium: string; utm_source: string; coupon: string; tier: string }",
+      "responseShape": "text/html",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "return`${E}/app/user/billing/checkout?${t.toString()}`",
+      "verified": false,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.ai/app/sign-up",
+      "baseUrl": "https://mermaid.ai",
+      "summary": "Opens the Mermaid Chart sign-up page with a redirect back to /flow/new.",
+      "auth": "Unknown",
+      "requestShape": "{ utm_campaign: string; utm_medium: string; utm_source: string; redirect: string }",
+      "responseShape": "text/html",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "return`${E}/app/sign-up?${t.toString()}`",
+      "verified": false,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.ai/app/diagrams/new",
+      "baseUrl": "https://mermaid.ai",
+      "summary": "Creates a new Mermaid Chart diagram through onboarding entry point.",
+      "auth": "Unknown",
+      "requestShape": "{ utm_campaign: string; utm_medium: string; utm_source: string; entryPoint: string }",
+      "responseShape": "text/html",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "return`${E}/app/diagrams/new?${t.toString()}`",
+      "verified": false,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.ai/contact-us",
+      "baseUrl": "https://mermaid.ai",
+      "summary": "Opens the contact-sales page with contact and UTM parameters.",
+      "auth": "Unknown",
+      "requestShape": "{ contactSubject: string; utm_campaign: string; utm_medium: string; utm_source: string }",
+      "responseShape": "text/html",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "return`${E}/contact-us?${e.toString()}`",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 54371,
+      "foundInRag64k": true
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.js.org",
+      "baseUrl": "https://mermaid.js.org",
+      "summary": "Documentation link configured in the site settings.",
+      "auth": "None",
+      "requestShape": "none",
+      "responseShape": "text/html",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "docsUrl:`https://mermaid.js.org`",
+      "verified": true,
+      "matchedFile": "chunks/UFBO1aG5.js",
+      "matchedOffset": 20181,
+      "foundInRag64k": true
+    },
+    {
+      "method": "GET",
+      "path": "/_app/version.json",
+      "baseUrl": "https://mermaid.live",
+      "summary": "Polls the deployed app version to detect updates.",
+      "auth": "None",
+      "requestShape": "none (cache-control: no-cache)",
+      "responseShape": "{ version: string }",
+      "sourceFile": "chunks/CXvyF9gx.js",
+      "evidenceQuote": "fetch(`${le}/_app/version.json`",
+      "verified": true,
+      "matchedFile": "chunks/CXvyF9gx.js",
+      "matchedOffset": 17283,
+      "foundInRag64k": true
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.live/edit",
+      "baseUrl": "https://mermaid.live",
+      "summary": "Opens the editor with a serialized diagram state in the URL hash.",
+      "auth": "None",
+      "requestShape": "hash: #{pako|base64}:{serializedState}",
+      "responseShape": "text/html (SvelteKit app)",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "new:`${ue(`edit`)}#${ge(de)}`",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 17102,
+      "foundInRag64k": true
+    },
+    {
+      "method": "GET",
+      "path": "https://mermaid.live/view",
+      "baseUrl": "https://mermaid.live",
+      "summary": "Opens the read-only viewer with a serialized diagram state in the URL hash.",
+      "auth": "None",
+      "requestShape": "hash: #{pako|base64}:{serializedState}",
+      "responseShape": "text/html (SvelteKit app)",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "view:`${ue(`view`)}#${t}`",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 17163,
+      "foundInRag64k": true
+    }
+  ],
+  "symbols": [
+    {
+      "minifiedSymbol": "R",
+      "semanticName": "persistedLocalStorageState",
+      "role": "Creates a Svelte observable backed by a localStorage key and writes each mutation back to storage.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "connectedFiles": [
+        "chunks/CmH_6IGY.js",
+        "chunks/D30hWLwX.js"
+      ],
+      "minifiedSnippet": "R=(e,t)=>{let n=w(Gt(e,t));return{get value(){return y(n)},set value(t){_(n,t),Kt(e,t)}}}",
+      "reconstructedCode": "function persistedState<T>(key: string, fallback: T) {\n  const value = observable(readStorage(key, fallback));\n  return {\n    get value() { return value.get(); },\n    set value(next: T) {\n      value.set(next, undefined);\n      writeStorage(key, next);\n    }\n  };\n}",
+      "whyLongContextNeeded": "The same helper creates codeStore, autoHistoryStore, manualHistoryStore, autoHistoryMode and migrations at call sites spread across the app, so only the whole bundle shows what it means.",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 15076,
+      "foundInRag64k": true
+    },
+    {
+      "minifiedSymbol": "q",
+      "semanticName": "dispatchEditorStateUpdate",
+      "role": "Applies a mutation to the code store, increments a version counter, persists it, and schedules a debounced re-render.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "connectedFiles": [
+        "chunks/CmH_6IGY.js",
+        "chunks/D30hWLwX.js",
+        "chunks/BPOYmvnD.js"
+      ],
+      "minifiedSnippet": "q=(e,t={})=>{C(()=>{e(z),V++,Yt()&&Kt(qt,se(z));let n=t.debounce?_n():0;n>0?(hn=Date.now(),bn(n)):(yn(),cn())})}",
+      "reconstructedCode": "function updateEditorState(\n  mutate: (state: EditorState) => void,\n  opts: { debounce?: boolean } = {}\n) {\n  runInAction(() => {\n    mutate(codeStore);\n    version++;\n    if (shouldPersist()) writeStorage('codeStore', toRaw(codeStore));\n    const delay = opts.debounce ? computeDebounceDelay() : 0;\n    if (delay > 0) { lastChange = Date.now(); scheduleRender(delay); }\n    else { cancelScheduledRender(); renderNow(); }\n  });\n}",
+      "whyLongContextNeeded": "q is called for code edits, config edits, theme changes and URL loads, while the version counters and debounce machinery are defined hundreds of lines away.",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 16473,
+      "foundInRag64k": true
+    },
+    {
+      "minifiedSymbol": "on",
+      "semanticName": "parseAndNormalizeEditorState",
+      "role": "Serializes state, parses its Mermaid config JSON, asks Mermaid for the diagram type, and collects errors.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "connectedFiles": [
+        "chunks/CmH_6IGY.js",
+        "chunks/UFBO1aG5.js",
+        "chunks/D30hWLwX.js"
+      ],
+      "minifiedSnippet": "on=async e=>{let t=Zt(e,``);try{t.serialized=ge(e);let{config:n,error:r}=an(e.mermaid)",
+      "reconstructedCode": "async function parseState(state: EditorState): Promise<ParsedState> {\n  const parsed = normalize(state, '');\n  try {\n    parsed.serialized = serialize(state);\n    const { config, error } = parseConfig(state.mermaid);\n    const { diagramType } = await mermaid.parse(state.code, config);\n    parsed.diagramType = diagramType;\n    if (error !== undefined) throw error;\n  } catch (e) {\n    parsed.error = e;\n    console.error(e);\n  }\n  return parsed;\n}",
+      "whyLongContextNeeded": "It depends on `an` (JSON config parser), `ye` (Mermaid parse wrapper) and `ge` (state serializer) imported from different chunks; the surrounding debounce code explains why parse results are versioned.",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 15827,
+      "foundInRag64k": true
+    },
+    {
+      "minifiedSymbol": "$n",
+      "semanticName": "generateUuid",
+      "role": "Generates a UUID v4 with crypto.randomUUID when available, otherwise a random-byte fallback.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "connectedFiles": [
+        "chunks/CmH_6IGY.js"
+      ],
+      "minifiedSnippet": "function $n(e,t,n){return!t&&!e&&crypto.randomUUID?crypto.randomUUID():er(e,t,n)}",
+      "reconstructedCode": "function generateUuid(\n  options?: UuidOptions,\n  buffer?: Uint8Array,\n  offset?: number\n): string {\n  if (!buffer && !options && crypto.randomUUID) return crypto.randomUUID();\n  return uuidFromRandomBytes(options, buffer, offset);\n}",
+      "whyLongContextNeeded": "It is invoked by the history-entry factory `dr` and by restoration code, so the same symbol means different things at each call site.",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 47507,
+      "foundInRag64k": false
+    },
+    {
+      "minifiedSymbol": "dr",
+      "semanticName": "createHistoryEntry",
+      "role": "Builds a history record with a fresh UUID, a two-word slug name, the diagram state, a timestamp and a type.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "connectedFiles": [
+        "chunks/CmH_6IGY.js"
+      ],
+      "minifiedSnippet": "dr=(e,t)=>({id:$n(),name:(0,tr.generateSlug)(2),state:e,time:Date.now(),type:t})",
+      "reconstructedCode": "const createHistoryEntry = (\n  state: EditorState,\n  type: 'auto' | 'manual'\n): HistoryEntry => ({\n  id: generateUuid(),\n  name: generateSlug(2),\n  state,\n  time: Date.now(),\n  type,\n});",
+      "whyLongContextNeeded": "`tr` is the generated-slug module and `$n` is the UUID helper; both are one-letter symbols, and the resulting entry is consumed by the history memento/restore path.",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 48344,
+      "foundInRag64k": false
+    },
+    {
+      "minifiedSymbol": "P",
+      "semanticName": "createLivePreviewPublisher",
+      "role": "Creates a BroadcastChannel for a session, answers state requests, and publishes serialized state plus viewport only when it changes.",
+      "sourceFile": "chunks/Ddbg28cB.js",
+      "connectedFiles": [
+        "chunks/Ddbg28cB.js",
+        "chunks/CN4h-gCV.js"
+      ],
+      "minifiedSnippet": "let e=A(),t=new BroadcastChannel(D(e)),n,r=!1,i=!1",
+      "reconstructedCode": "function createLivePreviewPublisher() {\n  if (typeof BroadcastChannel === 'undefined') return;\n  const sessionId = getOrCreateSessionId();\n  const channel = new BroadcastChannel(channelName(sessionId));\n  let last: LivePreviewMessage | undefined;\n  let scheduled = false;\n  let closed = false;\n  const publish = () => { scheduled = false; if (last && !closed) channel.postMessage(last); };\n  channel.addEventListener('message', e => {\n    if (isLivePreviewMessage(e.data) && e.data.type === 'request-state') publish();\n  });\n  return {\n    close() { closed = true; channel.close(); },\n    publish(serialized: string, viewport?: Viewport) {\n      if (last?.serialized === serialized && viewportEquals(last.viewport, viewport)) return;\n      last = { serialized, type: 'state', viewport };\n      if (!scheduled) { scheduled = true; queueMicrotask(publish); }\n    },\n    sessionId,\n  };\n}",
+      "whyLongContextNeeded": "The channel name builder `D`, message guard `k`, and viewport comparator `j` live in other modules; only the full file shows that the empty-string return means 'feature unsupported' rather than an error.",
+      "verified": true,
+      "matchedFile": "chunks/Ddbg28cB.js",
+      "matchedOffset": 3063,
+      "foundInRag64k": false
+    }
+  ],
+  "hiddenSurfaces": [
+    {
+      "category": "feature-flag",
+      "name": "Embed query options",
+      "severity": "info",
+      "description": "The embed view accepts theme, look, mode, controls, grid, pan and zoom query parameters; controls=0 and grid=0 disable them.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "t===!1&&a.set(`grid`,`0`)",
+      "verified": true,
+      "matchedFile": "chunks/DXouYDen.js",
+      "matchedOffset": 92355,
+      "foundInRag64k": false
+    },
+    {
+      "category": "feature-flag",
+      "name": "Editor themes enum",
+      "severity": "info",
+      "description": "Ten built-in Mermaid themes are selectable in the live editor.",
+      "sourceFile": "chunks/UFBO1aG5.js",
+      "evidenceQuote": "[`default`,`neutral`,`forest`,`dark`,`neo`,`neo-dark`,`redux`,`redux-dark`,`redux-color`,`redux-dark-color`]",
+      "verified": true,
+      "matchedFile": "chunks/UFBO1aG5.js",
+      "matchedOffset": 6738,
+      "foundInRag64k": false
+    },
+    {
+      "category": "feature-flag",
+      "name": "Hand-drawn look",
+      "severity": "info",
+      "description": "Look can be classic or handDrawn; choosing handDrawn also forces config.handDrawn=true.",
+      "sourceFile": "chunks/UFBO1aG5.js",
+      "evidenceQuote": "Dt=[`classic`,`handDrawn`]",
+      "verified": true,
+      "matchedFile": "chunks/UFBO1aG5.js",
+      "matchedOffset": 6847,
+      "foundInRag64k": false
+    },
+    {
+      "category": "internal-route",
+      "name": "App route table",
+      "severity": "info",
+      "description": "Four SvelteKit routes exist: app shell, edit, embed and view.",
+      "sourceFile": "entry/app.GEGLDFCl.js",
+      "evidenceQuote": "i={\"/(app)\":[3,[2]],\"/(app)/edit\":[4,[2]],\"/embed\":[6],\"/(app)/view\":[5,[2]]}",
+      "verified": true,
+      "matchedFile": "entry/app.GEGLDFCl.js",
+      "matchedOffset": 2689,
+      "foundInRag64k": false
+    },
+    {
+      "category": "config-key",
+      "name": "localStorage codeStore",
+      "severity": "info",
+      "description": "Current diagram state is persisted under the codeStore key.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "qt=`codeStore`",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 15166,
+      "foundInRag64k": true
+    },
+    {
+      "category": "config-key",
+      "name": "Auto/manual history stores",
+      "severity": "info",
+      "description": "Two separate history stacks exist; the auto stack is capped at 30 entries and saved every 60 seconds.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "ir=R(`autoHistoryStore`,[])",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 47930,
+      "foundInRag64k": false
+    },
+    {
+      "category": "config-key",
+      "name": "History mode",
+      "severity": "info",
+      "description": "Controls whether the history UI reads the auto or manual stack.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "Q=R(`autoHistoryMode`,`manual`)",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 47988,
+      "foundInRag64k": false
+    },
+    {
+      "category": "config-key",
+      "name": "Migration version",
+      "severity": "info",
+      "description": "Schema migration marker; migrations run on startup and can rewrite editor theme config and history IDs.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "zr=R(`migrations`,{version:-1})",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 52908,
+      "foundInRag64k": true
+    },
+    {
+      "category": "config-key",
+      "name": "Live preview session",
+      "severity": "info",
+      "description": "Session id shared with the embedded live preview through sessionStorage and BroadcastChannel.",
+      "sourceFile": "chunks/UFBO1aG5.js",
+      "evidenceQuote": "livePreviewSessionKey:`mermaid-live-preview-session`",
+      "verified": true,
+      "matchedFile": "chunks/UFBO1aG5.js",
+      "matchedOffset": 6649,
+      "foundInRag64k": false
+    },
+    {
+      "category": "config-key",
+      "name": "Editor chooser dismissal",
+      "severity": "info",
+      "description": "Persists whether the code/config editor chooser was dismissed.",
+      "sourceFile": "chunks/UFBO1aG5.js",
+      "evidenceQuote": "editorChooserDismissedKey:`mermaid-editor-chooser-dismissed`",
+      "verified": true,
+      "matchedFile": "chunks/UFBO1aG5.js",
+      "matchedOffset": 6564,
+      "foundInRag64k": false
+    },
+    {
+      "category": "auth-guard",
+      "name": "Account flows are external",
+      "severity": "info",
+      "description": "Paid upgrade is delegated to mermaid.ai checkout; no credentials, tokens or auth state are handled in this bundle.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "t.set(`coupon`,`arDfyFT8`),t.set(`tier`,`plus`)",
+      "verified": true,
+      "matchedFile": "chunks/CmH_6IGY.js",
+      "matchedOffset": 53941,
+      "foundInRag64k": true
+    },
+    {
+      "category": "config-key",
+      "name": "Public service hosts",
+      "severity": "info",
+      "description": "All discovered service URLs are public hosts; no API keys or secrets are embedded.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "analyticsUrl:`https://p.mermaid.live`",
+      "verified": true,
+      "matchedFile": "chunks/UFBO1aG5.js",
+      "matchedOffset": 20143,
+      "foundInRag64k": true
+    },
+    {
+      "category": "feature-flag",
+      "name": "Mermaid Chart links enabled",
+      "severity": "info",
+      "description": "When enabled, links point to mermaid.ai; otherwise they fall back to example.com.",
+      "sourceFile": "chunks/CmH_6IGY.js",
+      "evidenceQuote": "isEnabledMermaidChartLinks:!0",
+      "verified": true,
+      "matchedFile": "chunks/UFBO1aG5.js",
+      "matchedOffset": 20257,
+      "foundInRag64k": true
+    },
+    {
+      "category": "internal-route",
+      "name": "Service worker scope",
+      "severity": "info",
+      "description": "Registers service-worker.js only for the /(app) route subtree for offline/PWA support.",
+      "sourceFile": "chunks/2.CkhgR0bD.js",
+      "evidenceQuote": "navigator.serviceWorker.register(L(`service-worker.js`),{scope:I(`/(app)`)})",
+      "verified": true,
+      "matchedFile": "nodes/2.CkhgR0bD.js",
+      "matchedOffset": 22888,
+      "foundInRag64k": false
+    },
+    {
+      "category": "config-key",
+      "name": "Mermaid render limits",
+      "severity": "medium",
+      "description": "Default Mermaid limits are 50,000 source characters and 5,000 edges, bounding untrusted diagram input.",
+      "sourceFile": "chunks/C8mGu46o.js",
+      "evidenceQuote": "maxTextSize:5e4,maxEdges:5e3",
+      "verified": true,
+      "matchedFile": "chunks/C8mGu46o.js",
+      "matchedOffset": 250,
+      "foundInRag64k": false
+    }
+  ],
+  "openapiYaml": "openapi: 3.1.0\ninfo:\n  title: Mermaid Live Editor surface\n  version: 13.0.0\n  description: >\n    The mermaid.live deployment is a static SvelteKit SPA. The paths below are the\n    browser routes served by the app; diagram state travels in the URL hash and is\n    never sent to the server. External service calls discovered in the bundle are\n    listed under x-external-endpoints.\nservers:\n  - url: https://mermaid.live\n    description: Production Mermaid Live Editor\npaths:\n  /:\n    get:\n      operationId: openLiveEditor\n      summary: Open the main editor shell\n      responses:\n        '200':\n          description: SvelteKit app shell\n          content:\n            text/html:\n              schema:\n                type: string\n  /edit:\n    get:\n      operationId: openEditor\n      summary: Open the editor with state in the URL hash\n      parameters:\n        - name: state\n          in: query\n          required: false\n          description: Serialized state in the hash fragment (#pako:... or #base64:...)\n          schema:\n            type: string\n      responses:\n        '200':\n          description: Editor page\n          content:\n            text/html:\n              schema:\n                type: string\n  /view:\n    get:\n      operationId: openViewer\n      summary: Open the read-only viewer with state in the URL hash\n      responses:\n        '200':\n          description: Viewer page\n          content:\n            text/html:\n              schema:\n                type: string\n  /embed:\n    get:\n      operationId: openEmbed\n      summary: Open the embeddable preview\n      parameters:\n        - name: theme\n          in: query\n          schema: { type: string }\n        - name: look\n          in: query\n          schema: { type: string, enum: [classic, handDrawn] }\n        - name: mode\n          in: query\n          schema: { type: string, enum: [light, dark] }\n        - name: controls\n          in: query\n          schema: { type: string, enum: ['0'] }\n        - name: grid\n          in: query\n          schema: { type: string, enum: ['0'] }\n        - name: pan\n          in: query\n          schema: { type: string, example: '0,0' }\n        - name: zoom\n          in: query\n          schema: { type: string, example: '0.875' }\n      responses:\n        '200':\n          description: Embed page\n          content:\n            text/html:\n              schema:\n                type: string\n  /app/plugin/save:\n    get:\n      operationId: openPluginSave\n      summary: Redirect to Mermaid Chart save flow\n      parameters:\n        - { name: state, in: query, required: true, schema: { type: string } }\n        - { name: utm_source, in: query, schema: { type: string } }\n        - { name: utm_medium, in: query, schema: { type: string } }\n      responses:\n        '200':\n          description: Mermaid Chart page\n          content:\n            text/html:\n              schema: { type: string }\n  /app/user/billing/checkout:\n    get:\n      operationId: openBillingCheckout\n      summary: Redirect to Mermaid Chart checkout\n      responses:\n        '200':\n          description: Checkout page\n          content:\n            text/html:\n              schema: { type: string }\n  /app/sign-up:\n    get:\n      operationId: openSignUp\n      summary: Redirect to Mermaid Chart sign-up\n      responses:\n        '200':\n          description: Sign-up page\n          content:\n            text/html:\n              schema: { type: string }\n  /app/diagrams/new:\n    get:\n      operationId: createDiagram\n      summary: Redirect to Mermaid Chart new-diagram flow\n      responses:\n        '200':\n          description: New diagram page\n          content:\n            text/html:\n              schema: { type: string }\n  /contact-us:\n    get:\n      operationId: openContactSales\n      summary: Redirect to Mermaid Chart contact page\n      responses:\n        '200':\n          description: Contact page\n          content:\n            text/html:\n              schema: { type: string }\n  /plugins:\n    get:\n      operationId: openPlugins\n      summary: Redirect to Mermaid Chart plugins page\n      responses:\n        '200':\n          description: Plugins page\n          content:\n            text/html:\n              schema: { type: string }\n  /_app/version.json:\n    get:\n      operationId: getAppVersion\n      summary: Version probe used to detect deployments\n      responses:\n        '200':\n          description: Current app version\n          content:\n            application/json:\n              schema:\n                type: object\n                required: [version]\n                properties:\n                  version: { type: string }\ncomponents: {}\nx-external-endpoints:\n  - method: GET\n    url: https://api.github.com/gists/{gistId}{/{version}}\n    summary: GitHub Gist contents and revision history\n  - method: GET\n    url: https://mermaid.ink/img/{serializedState}?type=png\n    summary: PNG render of a diagram\n  - method: GET\n    url: https://mermaid.ink/svg/{serializedState}\n    summary: SVG render of a diagram\n  - method: GET\n    url: https://kroki.io/mermaid/svg/{serializedCode}\n    summary: Kroki SVG render of Mermaid code\n  - method: POST\n    url: https://p.mermaid.live\n    summary: Plausible-compatible analytics collector; the exact request path is supplied at runtime by the plausible client\n  - method: GET\n    url: https://mermaid.js.org\n    summary: Documentation",
+  "typescriptSdk": "/* client.ts - strongly typed client for the Mermaid Live Editor state / sharing surface */\n\nexport type MermaidLook = 'classic' | 'handDrawn';\nexport type MermaidTheme =\n  | 'default' | 'neutral' | 'forest' | 'dark' | 'neo' | 'neo-dark'\n  | 'redux' | 'redux-dark' | 'redux-color' | 'redux-dark-color';\nexport type ColorMode = 'light' | 'dark';\nexport type HistoryType = 'auto' | 'manual' | 'loader';\n\nexport interface Vec2 { x: number; y: number }\n\nexport interface DiagramState {\n  code: string;\n  mermaid: string;\n  grid: boolean;\n  panZoom: boolean;\n  rough: boolean;\n  theme?: MermaidTheme;\n  look?: MermaidLook;\n  mode?: ColorMode;\n  controls?: boolean;\n  pan?: Vec2;\n  zoom?: number;\n  editorMode?: 'code' | 'config';\n  loader?: { type: 'gist' | 'files'; config: { url: string; codeURL?: string; configURL?: string } };\n}\n\nexport const DEFAULT_CODE = `flowchart TD\n    A[Christmas] -->|Get money| B(Go shopping)\n    B --> C{Let me think}\n    C -->|One| D[Laptop]\n    C -->|Two| E[iPhone]\n    C -->|Three| F[fa:fa-car Car]`;\n\nexport const DEFAULT_STATE: DiagramState = {\n  code: DEFAULT_CODE,\n  grid: true,\n  mermaid: '{}',\n  panZoom: true,\n  rough: false,\n};\n\nexport interface HistoryEntry {\n  id: string;\n  name: string;\n  state: DiagramState;\n  time: number;\n  type: HistoryType;\n}\n\nexport interface StateCodec {\n  readonly id: string;\n  encode(value: string): string;\n  decode(value: string): string;\n}\n\nconst encoder = new TextEncoder();\nconst decoder = new TextDecoder();\n\nfunction bytesToBase64(bytes: Uint8Array): string {\n  let binary = '';\n  const chunk = 0x8000;\n  for (let i = 0; i < bytes.length; i += chunk) {\n    binary += String.fromCharCode(...bytes.subarray(i, i + chunk));\n  }\n  return btoa(binary);\n}\n\nfunction base64ToBytes(data: string): Uint8Array {\n  const binary = atob(data);\n  const bytes = new Uint8Array(binary.length);\n  for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);\n  return bytes;\n}\n\nexport const base64Codec: StateCodec = {\n  id: 'base64',\n  encode: value => bytesToBase64(encoder.encode(value)),\n  decode: data => decoder.decode(base64ToBytes(data)),\n};\n\nexport interface DeflateEngine {\n  deflate(input: Uint8Array): Uint8Array;\n  inflate(input: Uint8Array): Uint8Array;\n}\n\nexport function createDeflateCodec(engine: DeflateEngine, id = 'pako'): StateCodec {\n  return {\n    id,\n    encode: value => bytesToBase64(engine.deflate(encoder.encode(value))),\n    decode: data => decoder.decode(engine.inflate(base64ToBytes(data))),\n  };\n}\n\nexport function serializeState(state: DiagramState, codec: StateCodec = base64Codec): string {\n  return `${codec.id}:${codec.encode(JSON.stringify(state))}`;\n}\n\nexport function deserializeState(\n  serialized: string,\n  codecs: readonly StateCodec[] = [base64Codec]\n): DiagramState {\n  let codec: StateCodec | undefined;\n  let payload = serialized;\n  const separator = serialized.indexOf(':');\n  if (separator >= 0) {\n    const id = serialized.slice(0, separator);\n    codec = codecs.find(c => c.id === id);\n    if (!codec) throw new Error(`Unknown serde type: ${id}`);\n    payload = serialized.slice(separator + 1);\n  } else {\n    codec = codecs.find(c => c.id === 'base64');\n  }\n  if (!codec) throw new Error('No base64 codec available');\n  const parsed: unknown = JSON.parse(codec.decode(payload));\n  if (!parsed || typeof parsed !== 'object') throw new Error('Invalid diagram state');\n  return { ...DEFAULT_STATE, ...(parsed as Partial<DiagramState>) };\n}\n\nexport interface EmbedOptions {\n  theme?: string;\n  look?: MermaidLook;\n  mode?: ColorMode;\n  controls?: boolean;\n  grid?: boolean;\n  pan?: Vec2;\n  zoom?: number;\n}\n\nexport function buildEmbedQuery(options: EmbedOptions): string {\n  const params = new URLSearchParams();\n  if (options.theme) params.set('theme', options.theme);\n  if (options.look) params.set('look', options.look);\n  if (options.mode) params.set('mode', options.mode);\n  if (options.controls === false) params.set('controls', '0');\n  if (options.grid === false) params.set('grid', '0');\n  if (options.pan) params.set('pan', `${options.pan.x},${options.pan.y}`);\n  if (options.zoom !== undefined) params.set('zoom', String(options.zoom));\n  return params.toString();\n}\n\nexport interface ParsedEmbed {\n  settings: EmbedOptions;\n  state?: DiagramState;\n}\n\nexport function parseEmbedOptions(input: string | URL): ParsedEmbed {\n  const url = typeof input === 'string' ? new URL(input, 'https://mermaid.live') : input;\n  const params = url.searchParams;\n  const hash = url.hash.replace(/^#/, '');\n  let state: DiagramState | undefined;\n  if (hash) {\n    if (hash.startsWith('code:')) {\n      state = { ...DEFAULT_STATE, code: decodeURIComponent(hash.slice(5)) };\n    } else {\n      try { state = deserializeState(hash); } catch { /* keep undefined */ }\n    }\n  }\n  const pan = params.get('pan')?.split(',').map(Number);\n  const zoom = params.get('zoom');\n  const hasPan = pan?.length === 2 && pan.every(Number.isFinite);\n  const settings: EmbedOptions = {\n    theme: params.get('theme') ?? state?.theme ?? 'default',\n    look: (params.get('look') as MermaidLook | null) ?? state?.look ?? 'classic',\n    mode: (params.get('mode') as ColorMode | null) ?? state?.mode ?? 'light',\n    controls: params.get('controls') !== '0',\n    grid: params.get('grid') !== '0' && state?.grid !== false,\n    ...(hasPan ? { pan: { x: pan![0]!, y: pan![1]! } } : {}),\n    ...(zoom && Number.isFinite(Number(zoom)) ? { zoom: Number(zoom) } : {}),\n  };\n  return { settings, state };\n}\n\nexport function buildEditorUrl(\n  base: string,\n  state: DiagramState,\n  mode: 'edit' | 'view' = 'edit',\n  codec: StateCodec = base64Codec\n): string {\n  return `${base.replace(/\\/$/, '')}/${mode}#${serializeState(state, codec)}`;\n}\n\nexport function buildEmbedUrl(\n  base: string,\n  state: DiagramState,\n  options: EmbedOptions = {},\n  codec: StateCodec = base64Codec\n): string {\n  const merged: EmbedOptions = {\n    theme: state.theme ?? 'default',\n    look: state.look ?? 'classic',\n    mode: state.mode ?? 'light',\n    controls: state.controls ?? true,\n    grid: state.grid,\n    ...(state.pan ? { pan: state.pan } : {}),\n    ...(state.zoom !== undefined ? { zoom: state.zoom } : {}),\n    ...options,\n  };\n  const query = buildEmbedQuery(merged);\n  return `${base.replace(/\\/$/, '')}/embed${query ? `?${query}` : ''}#${serializeState(state, codec)}`;\n}\n\nexport interface GistFile {\n  filename: string;\n  content?: string;\n  raw_url?: string;\n  truncated?: boolean;\n}\n\nexport interface GistRevision {\n  url: string;\n  version: string;\n  committed_at: string;\n  user: { login: string };\n}\n\nexport interface GistResponse {\n  html_url: string;\n  files: Record<string, GistFile>;\n  history: GistRevision[];\n}\n\nexport type FetchText = (url: string) => Promise<string>;\n\nexport interface GistSource { gistId: string; version?: string }\n\nexport interface LoadedGist {\n  author: string;\n  code: string;\n  config: string;\n  time: number;\n  url: string;\n  version: string;\n}\n\nexport function parseGistUrl(input: string): GistSource | undefined {\n  let url: URL;\n  try { url = new URL(input); } catch { return; }\n  if (url.hostname !== 'gist.github.com' && url.hostname !== 'api.github.com') return;\n  const parts = url.pathname.split('/').filter(Boolean);\n  if (url.hostname === 'api.github.com') {\n    if (parts[0] !== 'gists' || !parts[1]) return;\n    return { gistId: parts[1], ...(parts[2] ? { version: parts[2] } : {}) };\n  }\n  const gistId = parts[1];\n  return gistId ? { gistId, ...(parts[2] ? { version: parts[2] } : {}) } : undefined;\n}\n\nexport async function fetchGist(source: GistSource, fetchText: FetchText): Promise<GistResponse> {\n  const url = `https://api.github.com/gists/${source.gistId}${source.version ? `/${source.version}` : ''}`;\n  return JSON.parse(await fetchText(url)) as GistResponse;\n}\n\nasync function readGistFile(file: GistFile, fetchText: FetchText): Promise<string> {\n  return file.truncated && file.raw_url ? fetchText(file.raw_url) : file.content ?? '';\n}\n\nexport async function loadGist(source: GistSource, fetchText: FetchText): Promise<LoadedGist> {\n  const { html_url, files, history } = await fetchGist(source, fetchText);\n  const codeFile = files['code.mmd'];\n  if (!codeFile) throw new Error('Invalid gist provided');\n  const code = await readGistFile(codeFile, fetchText);\n  const config = files['config.json'] ? await readGistFile(files['config.json'], fetchText) : '{}';\n  const first = history[0];\n  if (!first) throw new Error('Gist has no revision history');\n  return {\n    author: first.user.login,\n    code,\n    config,\n    time: new Date(first.committed_at).getTime(),\n    url: `${html_url}/${first.version}`,\n    version: first.version.slice(-7),\n  };\n}\n\nexport async function loadGistRevisions(\n  source: GistSource,\n  fetchText: FetchText\n): Promise<{ state: DiagramState; revisions: HistoryEntry[] }> {\n  const { history } = await fetchGist(source, fetchText);\n  const revisions: HistoryEntry[] = [];\n  for (const rev of history) {\n    try {\n      const loaded = await loadGist({ ...source, version: rev.version }, fetchText);\n      revisions.push({\n        id: rev.version,\n        name: `${loaded.author} v${loaded.version}`,\n        state: {\n          ...DEFAULT_STATE,\n          code: loaded.code,\n          mermaid: loaded.config,\n          loader: { type: 'gist', config: { url: rev.url } },\n        },\n        time: loaded.time,\n        type: 'loader',\n      });\n    } catch (e) {\n      console.error(e);\n    }\n  }\n  const first = revisions[0]?.state ?? DEFAULT_STATE;\n  return { state: first, revisions };\n}\n\nexport const AUTO_HISTORY_LIMIT = 30;\n\nconst ADJECTIVES = ['brave', 'calm', 'clever', 'eager', 'gentle', 'happy', 'kind', 'lively', 'proud', 'quick', 'silent', 'witty'];\nconst NOUNS = ['artist', 'baker', 'cactus', 'dragon', 'eagle', 'forest', 'garden', 'harbor', 'island', 'jungle', 'kettle', 'lantern'];\n\nexport function generateSlug(parts = 2, random: () => number = Math.random): string {\n  const words: string[] = [];\n  for (let i = 0; i < parts; i++) {\n    const pool = i % 2 ? NOUNS : ADJECTIVES;\n    words.push(pool[Math.floor(random() * pool.length)] ?? 'diagram');\n  }\n  return words.join('-').toLowerCase();\n}\n\nexport function createUuid(): string {\n  if (crypto.randomUUID) return crypto.randomUUID();\n  return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\n    const r = Math.random() * 16 | 0;\n    return (c === 'x' ? r : (r & 0x3 | 0x8)).toString(16);\n  });\n}\n\nexport function createHistoryEntry(state: DiagramState, type: HistoryType): HistoryEntry {\n  return { id: createUuid(), name: generateSlug(2), state, time: Date.now(), type };\n}\n\nexport function statesEqual(a: DiagramState, b: DiagramState): boolean {\n  return JSON.stringify({ code: a.code, mermaid: a.mermaid }) ===\n    JSON.stringify({ code: b.code, mermaid: b.mermaid });\n}\n\nexport class PersistentHistory {\n  constructor(\n    private readonly storage: Storage,\n    private readonly key: string,\n    private readonly limit: number = Infinity\n  ) {}\n\n  read(): HistoryEntry[] {\n    try {\n      const raw = this.storage.getItem(this.key);\n      return raw ? JSON.parse(raw) as HistoryEntry[] : [];\n    } catch {\n      return [];\n    }\n  }\n\n  write(entries: HistoryEntry[]): void {\n    this.storage.setItem(this.key, JSON.stringify(entries.slice(0, this.limit)));\n  }\n\n  add(state: DiagramState, type: HistoryType): HistoryEntry | undefined {\n    const entries = this.read();\n    if (entries[0] && statesEqual(entries[0].state, state)) return;\n    const entry = createHistoryEntry(state, type);\n    this.write([entry, ...entries]);\n    return entry;\n  }\n\n  remove(id: string): void { this.write(this.read().filter(e => e.id !== id)); }\n  rename(id: string, name: string): void { this.write(this.read().map(e => e.id === id ? { ...e, name } : e)); }\n  clear(): void { this.storage.removeItem(this.key); }\n}\n\nexport interface HistoryStores {\n  auto: PersistentHistory;\n  manual: PersistentHistory;\n  mode(): 'auto' | 'manual';\n  setMode(mode: 'auto' | 'manual'): void;\n}\n\nexport function historyStores(storage: Storage): HistoryStores {\n  return {\n    auto: new PersistentHistory(storage, 'autoHistoryStore', AUTO_HISTORY_LIMIT),\n    manual: new PersistentHistory(storage, 'manualHistoryStore'),\n    mode: () => storage.getItem('autoHistoryMode') === 'auto' ? 'auto' : 'manual',\n    setMode: mode => storage.setItem('autoHistoryMode', mode),\n  };\n}\n\nexport const STORAGE_KEYS = {\n  code: 'codeStore',\n  autoHistory: 'autoHistoryStore',\n  manualHistory: 'manualHistoryStore',\n  autoHistoryMode: 'autoHistoryMode',\n  migrations: 'migrations',\n  editorChooserDismissed: 'mermaid-editor-chooser-dismissed',\n  livePreviewSession: 'mermaid-live-preview-session',\n} as const;\n\nexport const SITE = {\n  analyticsUrl: 'https://p.mermaid.live',\n  docsUrl: 'https://mermaid.js.org',\n  domain: 'mermaid.live',\n  krokiRendererUrl: 'https://kroki.io',\n  rendererUrl: 'https://mermaid.ink',\n  mermaidChartBase: 'https://mermaid.ai',\n} as const;",
+  "verification": {
+    "totalClaims": 36,
+    "verifiedClaims": 33,
+    "verificationRate": 91.7
+  },
+  "ragAblation": {
+    "chunkSizeTokens": 4000,
+    "totalChunks": 463,
+    "ragBudgetTokens": 64000,
+    "ragSelectedChunks": 16,
+    "savantVerifiedEndpoints": 12,
+    "ragRecoveredEndpoints": 10,
+    "ragMissedEndpoints": 2,
+    "savantVerifiedSymbols": 6,
+    "ragRecoveredSymbols": 3,
+    "ragMissedSymbols": 3,
+    "savantVerifiedHidden": 15,
+    "ragRecoveredHidden": 5,
+    "ragMissedHidden": 10,
+    "explanation": "Across 463 chunks (~1.690.056 tokens), a 64K-token RAG window (top-16 BM25 chunks) missed 15 of 33 deterministically verified findings because minified symbols (e.g. a, e, n.r) lack semantic keywords and cross-chunk call chains span distant files."
+  },
+  "usage": {
+    "promptTokens": 1879185,
+    "completionTokens": 62767,
+    "reasoningTokens": 29622,
+    "cachedTokens": 0,
+    "totalTokens": 1941952,
+    "latencyMs": 889474,
+    "model": "subq-savant-1.4"
+  },
+  "rebuild": {
+    "analysisId": "1ce0e2f488d9",
+    "createdAt": "2026-12-17T10:05:30.612Z",
+    "projectTitle": "Mermaid Live Editor - Clean Room Rebuild",
+    "architectureNotes": "The production bundle was reconstructed as a small SvelteKit-style module graph: a SPA router, localStorage-backed state stores, a Mermaid render pipeline, an editor surface, a pan/zoom preview, and a BroadcastChannel bridge for embedded previews. The interactive clone keeps the real visual tokens and UI concepts while replacing the 5.4 MB Mermaid engine with a compact flowchart renderer so it runs offline in a sandboxed iframe.",
+    "files": [
+      {
+        "path": "package.json",
+        "language": "json",
+        "description": "Project manifest and scripts",
+        "content": "{\n  \"name\": \"mermaid-live-editor-rebuilt\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"type\": \"module\",\n  \"scripts\": {\n    \"dev\": \"vite dev\",\n    \"build\": \"vite build\",\n    \"preview\": \"vite preview\",\n    \"check\": \"tsc --noEmit\",\n    \"test\": \"vitest run\"\n  },\n  \"dependencies\": {\n    \"mermaid\": \"^13.0.0\",\n    \"pako\": \"^2.1.0\",\n    \"panzoom\": \"^9.4.3\",\n    \"hammerjs\": \"^2.0.8\",\n    \"@codemirror/state\": \"^6.5.0\",\n    \"@codemirror/view\": \"^6.35.0\",\n    \"@codemirror/commands\": \"^6.7.0\",\n    \"@codemirror/language\": \"^6.10.0\",\n    \"@codemirror/autocomplete\": \"^6.18.0\",\n    \"monaco-editor\": \"^0.52.0\"\n  },\n  \"devDependencies\": {\n    \"@sveltejs/kit\": \"^2.0.0\",\n    \"@sveltejs/vite-plugin-svelte\": \"^5.0.0\",\n    \"@types/hammerjs\": \"^2.0.46\",\n    \"@types/pako\": \"^2.0.3\",\n    \"svelte\": \"^5.0.0\",\n    \"tailwindcss\": \"^4.0.0\",\n    \"typescript\": \"^5.6.0\",\n    \"vite\": \"^6.0.0\",\n    \"vitest\": \"^2.0.0\"\n  }\n}"
+      },
+      {
+        "path": "tsconfig.json",
+        "language": "json",
+        "description": "Strict TypeScript configuration",
+        "content": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\",\n    \"module\": \"ESNext\",\n    \"moduleResolution\": \"Bundler\",\n    \"lib\": [\"ES2022\", \"DOM\", \"DOM.Iterable\"],\n    \"strict\": true,\n    \"noUncheckedIndexedAccess\": true,\n    \"exactOptionalPropertyTypes\": true,\n    \"skipLibCheck\": true,\n    \"esModuleInterop\": true,\n    \"allowSyntheticDefaultImports\": true,\n    \"resolveJsonModule\": true,\n    \"isolatedModules\": true,\n    \"noEmit\": true,\n    \"types\": [\"vite/client\"]\n  },\n  \"include\": [\"src/**/*.ts\", \"src/**/*.svelte\"]\n}"
+      },
+      {
+        "path": "src/types.ts",
+        "language": "typescript",
+        "description": "Domain types for editor state, history and gists",
+        "content": "export type MermaidLook = 'classic' | 'handDrawn';\n\nexport type MermaidTheme =\n  | 'default' | 'neutral' | 'forest' | 'dark' | 'neo' | 'neo-dark'\n  | 'redux' | 'redux-dark' | 'redux-color' | 'redux-dark-color';\n\nexport type ColorMode = 'light' | 'dark';\nexport type HistoryType = 'auto' | 'manual' | 'loader';\nexport type EditorMode = 'code' | 'config';\n\nexport interface Vec2 {\n  x: number;\n  y: number;\n}\n\nexport interface LoaderConfig {\n  type: 'gist' | 'files';\n  config: {\n    url: string;\n    codeURL?: string;\n    configURL?: string;\n  };\n}\n\nexport interface DiagramState {\n  code: string;\n  mermaid: string;\n  grid: boolean;\n  panZoom: boolean;\n  rough: boolean;\n  theme?: MermaidTheme;\n  look?: MermaidLook;\n  mode?: ColorMode;\n  controls?: boolean;\n  pan?: Vec2;\n  zoom?: number;\n  editorMode?: EditorMode;\n  loader?: LoaderConfig;\n}\n\nexport interface ParsedDiagramState extends DiagramState {\n  serialized: string;\n  diagramType?: string;\n  error?: unknown;\n}\n\nexport interface HistoryEntry {\n  id: string;\n  name: string;\n  state: DiagramState;\n  time: number;\n  type: HistoryType;\n}\n\nexport interface Viewport {\n  center: Vec2;\n  zoom: number;\n}\n\nexport interface LivePreviewStateMessage {\n  type: 'state';\n  serialized: string;\n  viewport?: Viewport;\n}\n\nexport interface LivePreviewRequestMessage {\n  type: 'request-state';\n}\n\nexport type LivePreviewMessage = LivePreviewStateMessage | LivePreviewRequestMessage;\n\nexport interface GistFile {\n  filename: string;\n  content?: string;\n  raw_url?: string;\n  truncated?: boolean;\n}\n\nexport interface GistRevision {\n  url: string;\n  version: string;\n  committed_at: string;\n  user: { login: string };\n}\n\nexport interface GistResponse {\n  html_url: string;\n  files: Record<string, GistFile>;\n  history: GistRevision[];\n}\n\nexport interface EmbedOptions {\n  theme?: string;\n  look?: MermaidLook;\n  mode?: ColorMode;\n  controls?: boolean;\n  grid?: boolean;\n  pan?: Vec2;\n  zoom?: number;\n}\n\nexport interface CodeMarker {\n  resource: string;\n  owner: string;\n  severity: 'error' | 'warning' | 'info' | 'hint';\n  message: string;\n  startLineNumber: number;\n  startColumn: number;\n  endLineNumber: number;\n  endColumn: number;\n}"
+      },
+      {
+        "path": "src/config/flags.ts",
+        "language": "typescript",
+        "description": "Site constants, storage keys and defaults recovered from the bundle",
+        "content": "import type { DiagramState, MermaidLook, MermaidTheme } from '../types';\n\nexport const SITE = {\n  analyticsUrl: 'https://p.mermaid.live',\n  docsUrl: 'https://mermaid.js.org',\n  domain: 'mermaid.live',\n  hidePrivacyPolicy: false,\n  isEnabledMermaidChartLinks: true,\n  krokiRendererUrl: 'https://kroki.io',\n  privacyPolicyUrl: '',\n  rendererUrl: 'https://mermaid.ink',\n} as const;\n\nexport const MERMAID_CHART_BASE = SITE.isEnabledMermaidChartLinks\n  ? 'https://mermaid.ai'\n  : 'https://example.com';\n\nexport const EDITOR_KEYS = {\n  editorChooserDismissed: 'mermaid-editor-chooser-dismissed',\n  livePreviewParam: 'live',\n  livePreviewSession: 'mermaid-live-preview-session',\n  utmSource: 'mermaid_live_editor',\n} as const;\n\nexport const STORAGE_KEYS = {\n  code: 'codeStore',\n  autoHistory: 'autoHistoryStore',\n  manualHistory: 'manualHistoryStore',\n  autoHistoryMode: 'autoHistoryMode',\n  migrations: 'migrations',\n  peekViewLayout: 'peekViewLayout',\n} as const;\n\nexport const THEMES: readonly MermaidTheme[] = [\n  'default', 'neutral', 'forest', 'dark', 'neo', 'neo-dark',\n  'redux', 'redux-dark', 'redux-color', 'redux-dark-color',\n];\n\nexport const LOOKS: readonly MermaidLook[] = ['classic', 'handDrawn'];\n\nexport const DEFAULT_DIAGRAM: DiagramState = {\n  code: `flowchart TD\n    A[Christmas] -->|Get money| B(Go shopping)\n    B --> C{Let me think}\n    C -->|One| D[Laptop]\n    C -->|Two| E[iPhone]\n    C -->|Three| F[fa:fa-car Car]\n  `,\n  grid: true,\n  mermaid: '{}',\n  panZoom: true,\n  rough: false,\n};\n\nexport const DEFAULT_RENDER_LIMITS = {\n  maxTextSize: 50_000,\n  maxEdges: 5_000,\n} as const;\n\nexport const AUTO_HISTORY_LIMIT = 30;\nexport const AUTO_HISTORY_INTERVAL_MS = 60_000;\n\nexport function isDarkTheme(theme: string): boolean {\n  return /dark/i.test(theme);\n}\n\nexport function toDarkTheme(theme: string): string {\n  if (isDarkTheme(theme)) return theme;\n  if (theme.startsWith('redux')) return theme.replace('redux', 'redux-dark');\n  return 'dark';\n}"
+      },
+      {
+        "path": "src/state/serialization.ts",
+        "language": "typescript",
+        "description": "State serialization compatible with the bundle's serde format",
+        "content": "import type { DiagramState } from '../types';\nimport { DEFAULT_DIAGRAM } from '../config/flags';\n\nexport interface StateCodec {\n  readonly id: string;\n  encode(value: string): string;\n  decode(value: string): string;\n}\n\nconst encoder = new TextEncoder();\nconst decoder = new TextDecoder();\n\nfunction bytesToBase64(bytes: Uint8Array): string {\n  let binary = '';\n  const chunk = 0x8000;\n  for (let i = 0; i < bytes.length; i += chunk) {\n    binary += String.fromCharCode(...bytes.subarray(i, i + chunk));\n  }\n  return btoa(binary);\n}\n\nfunction base64ToBytes(data: string): Uint8Array {\n  const binary = atob(data);\n  const bytes = new Uint8Array(binary.length);\n  for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);\n  return bytes;\n}\n\nexport const base64Codec: StateCodec = {\n  id: 'base64',\n  encode: value => bytesToBase64(encoder.encode(value)),\n  decode: data => decoder.decode(base64ToBytes(data)),\n};\n\nexport interface DeflateEngine {\n  deflate(input: Uint8Array): Uint8Array;\n  inflate(input: Uint8Array): Uint8Array;\n}\n\nexport function createDeflateCodec(engine: DeflateEngine, id = 'pako'): StateCodec {\n  return {\n    id,\n    encode: value => bytesToBase64(engine.deflate(encoder.encode(value))),\n    decode: data => decoder.decode(engine.inflate(base64ToBytes(data))),\n  };\n}\n\nexport function serializeState(state: DiagramState, codec: StateCodec = base64Codec): string {\n  return `${codec.id}:${codec.encode(JSON.stringify(state))}`;\n}\n\nexport function deserializeState(\n  serialized: string,\n  codecs: readonly StateCodec[] = [base64Codec]\n): DiagramState {\n  let payload = serialized;\n  let codec: StateCodec | undefined;\n  const separator = serialized.indexOf(':');\n  if (separator >= 0) {\n    const id = serialized.slice(0, separator);\n    codec = codecs.find(candidate => candidate.id === id);\n    if (!codec) throw new Error(`Unknown serde type: ${id}`);\n    payload = serialized.slice(separator + 1);\n  } else {\n    codec = codecs.find(candidate => candidate.id === 'base64');\n  }\n  if (!codec) throw new Error('No codec available for this state');\n  const parsed: unknown = JSON.parse(codec.decode(payload));\n  if (!parsed || typeof parsed !== 'object') throw new Error('Invalid diagram state');\n  return { ...DEFAULT_DIAGRAM, ...(parsed as Partial<DiagramState>) };\n}"
+      },
+      {
+        "path": "src/state/history.ts",
+        "language": "typescript",
+        "description": "Persistent auto/manual history stacks and entry factory",
+        "content": "import type { DiagramState, HistoryEntry, HistoryType } from '../types';\nimport { AUTO_HISTORY_LIMIT, STORAGE_KEYS } from '../config/flags';\n\nconst ADJECTIVES = ['brave', 'calm', 'clever', 'eager', 'gentle', 'happy', 'kind', 'lively', 'proud', 'quick', 'silent', 'witty'];\nconst NOUNS = ['artist', 'baker', 'cactus', 'dragon', 'eagle', 'forest', 'garden', 'harbor', 'island', 'jungle', 'kettle', 'lantern'];\n\nexport function generateSlug(parts = 2, random: () => number = Math.random): string {\n  const words: string[] = [];\n  for (let i = 0; i < parts; i++) {\n    const pool = i % 2 ? NOUNS : ADJECTIVES;\n    words.push(pool[Math.floor(random() * pool.length)] ?? 'diagram');\n  }\n  return words.join('-').toLowerCase();\n}\n\nexport function createUuid(): string {\n  if (crypto.randomUUID) return crypto.randomUUID();\n  return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, char => {\n    const random = Math.random() * 16 | 0;\n    return (char === 'x' ? random : (random & 0x3 | 0x8)).toString(16);\n  });\n}\n\nexport function createHistoryEntry(state: DiagramState, type: HistoryType): HistoryEntry {\n  return { id: createUuid(), name: generateSlug(2), state, time: Date.now(), type };\n}\n\nexport function statesEqual(a: DiagramState, b: DiagramState): boolean {\n  return JSON.stringify({ code: a.code, mermaid: a.mermaid }) ===\n    JSON.stringify({ code: b.code, mermaid: b.mermaid });\n}\n\nexport class PersistentHistory {\n  constructor(\n    private readonly storage: Storage,\n    private readonly key: string,\n    private readonly limit: number = Infinity\n  ) {}\n\n  read(): HistoryEntry[] {\n    try {\n      const raw = this.storage.getItem(this.key);\n      return raw ? JSON.parse(raw) as HistoryEntry[] : [];\n    } catch {\n      return [];\n    }\n  }\n\n  write(entries: HistoryEntry[]): void {\n    this.storage.setItem(this.key, JSON.stringify(entries.slice(0, this.limit)));\n  }\n\n  add(state: DiagramState, type: HistoryType): HistoryEntry | undefined {\n    const entries = this.read();\n    if (entries[0] && statesEqual(entries[0].state, state)) return;\n    const entry = createHistoryEntry(state, type);\n    this.write([entry, ...entries]);\n    return entry;\n  }\n\n  remove(id: string): void {\n    this.write(this.read().filter(entry => entry.id !== id));\n  }\n\n  rename(id: string, name: string): void {\n    this.write(this.read().map(entry => entry.id === id ? { ...entry, name } : entry));\n  }\n\n  clear(): void {\n    this.storage.removeItem(this.key);\n  }\n}\n\nexport interface HistoryStores {\n  auto: PersistentHistory;\n  manual: PersistentHistory;\n  mode(): 'auto' | 'manual';\n  setMode(mode: 'auto' | 'manual'): void;\n}\n\nexport function historyStores(storage: Storage): HistoryStores {\n  return {\n    auto: new PersistentHistory(storage, STORAGE_KEYS.autoHistory, AUTO_HISTORY_LIMIT),\n    manual: new PersistentHistory(storage, STORAGE_KEYS.manualHistory),\n    mode: () => storage.getItem(STORAGE_KEYS.autoHistoryMode) === 'auto' ? 'auto' : 'manual',\n    setMode: mode => storage.setItem(STORAGE_KEYS.autoHistoryMode, mode),\n  };\n}"
+      },
+      {
+        "path": "src/api/gist.ts",
+        "language": "typescript",
+        "description": "GitHub Gist loader and revision mapper",
+        "content": "import type { DiagramState, GistFile, GistResponse, HistoryEntry } from '../types';\nimport { DEFAULT_DIAGRAM } from '../config/flags';\n\nexport type FetchText = (url: string) => Promise<string>;\n\nexport interface GistSource {\n  gistId: string;\n  version?: string;\n}\n\nexport interface LoadedGist {\n  author: string;\n  code: string;\n  config: string;\n  time: number;\n  url: string;\n  version: string;\n}\n\nexport function parseGistUrl(input: string): GistSource | undefined {\n  let url: URL;\n  try {\n    url = new URL(input);\n  } catch {\n    return;\n  }\n  if (url.hostname !== 'gist.github.com' && url.hostname !== 'api.github.com') return;\n  const parts = url.pathname.split('/').filter(Boolean);\n  if (url.hostname === 'api.github.com') {\n    if (parts[0] !== 'gists' || !parts[1]) return;\n    return { gistId: parts[1], ...(parts[2] ? { version: parts[2] } : {}) };\n  }\n  const gistId = parts[1];\n  return gistId ? { gistId, ...(parts[2] ? { version: parts[2] } : {}) } : undefined;\n}\n\nexport async function fetchGist(source: GistSource, fetchText: FetchText): Promise<GistResponse> {\n  const url = `https://api.github.com/gists/${source.gistId}${source.version ? `/${source.version}` : ''}`;\n  return JSON.parse(await fetchText(url)) as GistResponse;\n}\n\nasync function readGistFile(file: GistFile, fetchText: FetchText): Promise<string> {\n  return file.truncated && file.raw_url ? fetchText(file.raw_url) : file.content ?? '';\n}\n\nexport async function loadGist(source: GistSource, fetchText: FetchText): Promise<LoadedGist> {\n  const { html_url, files, history } = await fetchGist(source, fetchText);\n  const codeFile = files['code.mmd'];\n  if (!codeFile) throw new Error('Invalid gist provided');\n  const code = await readGistFile(codeFile, fetchText);\n  const config = files['config.json'] ? await readGistFile(files['config.json'], fetchText) : '{}';\n  const first = history[0];\n  if (!first) throw new Error('Gist has no revision history');\n  return {\n    author: first.user.login,\n    code,\n    config,\n    time: new Date(first.committed_at).getTime(),\n    url: `${html_url}/${first.version}`,\n    version: first.version.slice(-7),\n  };\n}\n\nexport async function loadGistRevisions(\n  source: GistSource,\n  fetchText: FetchText\n): Promise<{ state: DiagramState; revisions: HistoryEntry[] }> {\n  const { history } = await fetchGist(source, fetchText);\n  const revisions: HistoryEntry[] = [];\n  for (const revision of history) {\n    try {\n      const loaded = await loadGist({ ...source, version: revision.version }, fetchText);\n      revisions.push({\n        id: revision.version,\n        name: `${loaded.author} v${loaded.version}`,\n        state: {\n          ...DEFAULT_DIAGRAM,\n          code: loaded.code,\n          mermaid: loaded.config,\n          loader: { type: 'gist', config: { url: revision.url } },\n        },\n        time: loaded.time,\n        type: 'loader',\n      });\n    } catch (error) {\n      console.error(error);\n    }\n  }\n  return { state: revisions[0]?.state ?? DEFAULT_DIAGRAM, revisions };\n}"
+      },
+      {
+        "path": "src/embed.ts",
+        "language": "typescript",
+        "description": "Embed/view URL construction and parsing",
+        "content": "import type { ColorMode, DiagramState, EmbedOptions, MermaidLook, Vec2 } from './types';\nimport { DEFAULT_DIAGRAM } from './config/flags';\nimport { base64Codec, deserializeState, serializeState, type StateCodec } from './state/serialization';\n\nexport function buildEmbedQuery(options: EmbedOptions): string {\n  const params = new URLSearchParams();\n  if (options.theme) params.set('theme', options.theme);\n  if (options.look) params.set('look', options.look);\n  if (options.mode) params.set('mode', options.mode);\n  if (options.controls === false) params.set('controls', '0');\n  if (options.grid === false) params.set('grid', '0');\n  if (options.pan) params.set('pan', `${options.pan.x},${options.pan.y}`);\n  if (options.zoom !== undefined) params.set('zoom', String(options.zoom));\n  return params.toString();\n}\n\nexport interface ParsedEmbed {\n  settings: EmbedOptions;\n  state?: DiagramState;\n}\n\nexport function parseEmbedOptions(input: string | URL): ParsedEmbed {\n  const url = typeof input === 'string' ? new URL(input, 'https://mermaid.live') : input;\n  const params = url.searchParams;\n  const hash = url.hash.replace(/^#/, '');\n  let state: DiagramState | undefined;\n  if (hash) {\n    if (hash.startsWith('code:')) {\n      state = { ...DEFAULT_DIAGRAM, code: decodeURIComponent(hash.slice(5)) };\n    } else {\n      try {\n        state = deserializeState(hash);\n      } catch {\n        state = undefined;\n      }\n    }\n  }\n  const pan = params.get('pan')?.split(',').map(Number);\n  const zoom = params.get('zoom');\n  const hasPan = pan?.length === 2 && pan.every(Number.isFinite);\n  const settings: EmbedOptions = {\n    theme: params.get('theme') ?? state?.theme ?? 'default',\n    look: (params.get('look') as MermaidLook | null) ?? state?.look ?? 'classic',\n    mode: (params.get('mode') as ColorMode | null) ?? state?.mode ?? 'light',\n    controls: params.get('controls') !== '0',\n    grid: params.get('grid') !== '0' && state?.grid !== false,\n    ...(hasPan ? { pan: { x: pan![0]!, y: pan![1]! } } : {}),\n    ...(zoom && Number.isFinite(Number(zoom)) ? { zoom: Number(zoom) } : {}),\n  };\n  return { settings, state };\n}\n\nexport function buildEditorUrl(\n  base: string,\n  state: DiagramState,\n  mode: 'edit' | 'view' = 'edit',\n  codec: StateCodec = base64Codec\n): string {\n  return `${base.replace(/\\/$/, '')}/${mode}#${serializeState(state, codec)}`;\n}\n\nexport function buildEmbedUrl(\n  base: string,\n  state: DiagramState,\n  options: EmbedOptions = {},\n  codec: StateCodec = base64Codec\n): string {\n  const merged: EmbedOptions = {\n    theme: state.theme ?? 'default',\n    look: state.look ?? 'classic',\n    mode: state.mode ?? 'light',\n    controls: state.controls ?? true,\n    grid: state.grid,\n    ...(state.pan ? { pan: state.pan } : {}),\n    ...(state.zoom !== undefined ? { zoom: state.zoom } : {}),\n    ...options,\n  };\n  const query = buildEmbedQuery(merged);\n  return `${base.replace(/\\/$/, '')}/embed${query ? `?${query}` : ''}#${serializeState(state, codec)}`;\n}\n\nexport function viewportToQuery(viewport: { center: Vec2; zoom: number }): string {\n  return new URLSearchParams({\n    pan: `${viewport.center.x},${viewport.center.y}`,\n    zoom: String(viewport.zoom),\n  }).toString();\n}"
+      },
+      {
+        "path": "src/styles.css",
+        "language": "css",
+        "description": "Design tokens recovered from the production stylesheet",
+        "content": ":root {\n  --background: #fff;\n  --foreground: #020817;\n  --card: #fff;\n  --card-foreground: #020817;\n  --popover: #fff;\n  --popover-foreground: #020817;\n  --primary: #e6e6ea;\n  --primary-foreground: #221f2e;\n  --toggle-on: #d3d3d9;\n  --secondary: #f1f5f9;\n  --secondary-foreground: #0f172a;\n  --muted: #f2f3f7;\n  --muted-foreground: #64748b;\n  --accent: #e0004b;\n  --accent-foreground: #f8fafc;\n  --destructive: #dc2626;\n  --destructive-foreground: #f8fafc;\n  --border: #e2e8f0;\n  --border-dark: #c0cddf;\n  --input: #e2e8f0;\n  --ring: #020817;\n  --radius: .75rem;\n}\n\n.dark {\n  --background: #020817;\n  --foreground: #f8fafc;\n  --card: #020817;\n  --card-foreground: #f8fafc;\n  --popover: #020817;\n  --popover-foreground: #f8fafc;\n  --primary: #2e4d6b;\n  --primary-foreground: #d9e1f2;\n  --toggle-on: #3a6188;\n  --secondary: #1e293b;\n  --secondary-foreground: #f8fafc;\n  --muted: #1e293b;\n  --muted-foreground: #94a3b8;\n  --accent: #e0004b;\n  --accent-foreground: #f8fafc;\n  --destructive: #7f1d1d;\n  --destructive-foreground: #f8fafc;\n  --border: #1e293b;\n  --border-dark: #2f415d;\n  --input: #1e293b;\n  --ring: #cbd5e1;\n}\n\n* {\n  border-color: var(--border);\n}\n\nbody {\n  background-color: var(--background);\n  width: 100vw;\n  height: 100vh;\n  color: var(--foreground);\n  overflow: hidden;\n  font-family: \"Recursive Variable\", Recursive, sans-serif;\n}\n\n.grid-bg-light {\n  background-image: radial-gradient(circle, #e4e4e48c 2px, #0000 2px);\n  background-size: 30px 30px;\n}\n\n.grid-bg-dark {\n  background-image: radial-gradient(circle, #46464646 2px, #0000 2px);\n  background-size: 30px 30px;\n}\n\n.source-range {\n  background: color-mix(in srgb, var(--accent) 16%, transparent);\n}\n\n#container [data-source-highlight] {\n  filter: drop-shadow(0 0 3px color-mix(in srgb, var(--accent) 55%, transparent));\n  cursor: pointer;\n}\n\n#container [data-source-highlight] > :is(rect, polygon, ellipse, path, line) {\n  stroke: var(--accent);\n  stroke-width: 2.5px;\n}"
+      },
+      {
+        "path": "README.md",
+        "language": "markdown",
+        "description": "Rebuild notes, architecture and security findings",
+        "content": "# Mermaid Live Editor - Clean Room Rebuild\n\nThis repository is a deobfuscated reconstruction of the production bundle served at\n`mermaid.live`. It keeps the observable behavior and data formats, while replacing the\n5.4 MB bundled Mermaid engine with the public `mermaid` package and a small local preview\nrenderer for the interactive clone.\n\n## What the original app does\n\n- SvelteKit SPA with four routes: `/(app)`, `/(app)/edit`, `/(app)/view`, `/embed`.\n- Stores the diagram, Mermaid config, history and migration version in `localStorage`\n  (`codeStore`, `autoHistoryStore`, `manualHistoryStore`, `autoHistoryMode`, `migrations`).\n- Renders Mermaid 13 diagrams lazily, including diagram-specific chunks and an editor worker.\n- Supports pan/zoom, themes, hand-drawn look, embed/view links, GitHub Gist loading and\n  optional Mermaid Chart account links.\n- Uses a BroadcastChannel protocol (`mermaid-live-preview:`) to sync state and viewport with an\n  embedded live preview.\n\n## Recovered constants\n\n| Constant | Value |\n| --- | --- |\n| Accent color | `#e0004b` |\n| Theme color meta | `#ff3670` |\n| Renderer | `https://mermaid.ink` |\n| Kroki | `https://kroki.io` |\n| Analytics | `https://p.mermaid.live` |\n| Docs | `https://mermaid.js.org` |\n| Mermaid Chart | `https://mermaid.ai` |\n| Auto history limit | 30 entries |\n| Auto history interval | 60 seconds |\n| Default render limits | 50,000 chars, 5,000 edges |\n\n## Project layout\n\n```\nsrc/\n  api/gist.ts             GitHub Gist loader and revision mapper\n  config/flags.ts         site constants, storage keys, defaults\n  embed.ts                embed/view URL building and parsing\n  state/history.ts        persistent auto/manual history stacks\n  state/serialization.ts  base64/pako-compatible state serde\n  styles.css              design tokens recovered from the bundle\n  types.ts                domain types\n```\n\n## Development\n\n```bash\nnpm install\nnpm run dev\nnpm run check\nnpm test\n```\n\n## Notes\n\n- The real bundle defaults to `pako` compression for shared state. This rebuild exposes the\n  codec as an injectable `StateCodec`; `base64` is the dependency-free default and a `pako`\n  codec can be created with `createDeflateCodec`.\n- Account, billing and plugin pages are outside this SPA and are represented as links only.\n- No credentials, API keys or auth tokens were found in the bundle."
+      }
+    ],
+    "liveAppHtml": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Mermaid Live Editor - Rebuild</title>\n<style>\n  :root {\n    --background:#fff; --foreground:#020817; --card:#fff; --card-foreground:#020817;\n    --primary:#e6e6ea; --primary-foreground:#221f2e; --toggle-on:#d3d3d9;\n    --secondary:#f1f5f9; --secondary-foreground:#0f172a; --muted:#f2f3f7;\n    --muted-foreground:#64748b; --accent:#e0004b; --accent-foreground:#f8fafc;\n    --destructive:#dc2626; --border:#e2e8f0; --border-dark:#c0cddf;\n    --input:#e2e8f0; --radius:.75rem;\n    --font-sans: \"Recursive Variable\", Recursive, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace;\n  }\n  .dark {\n    --background:#020817; --foreground:#f8fafc; --card:#020817; --card-foreground:#f8fafc;\n    --primary:#2e4d6b; --primary-foreground:#d9e1f2; --toggle-on:#3a6188;\n    --secondary:#1e293b; --secondary-foreground:#f8fafc; --muted:#1e293b;\n    --muted-foreground:#94a3b8; --border:#1e293b; --border-dark:#2f415d; --input:#1e293b;\n  }\n  * { box-sizing: border-box; border-color: var(--border); }\n  html, body { height: 100%; }\n  body {\n    margin: 0; background: var(--background); color: var(--foreground);\n    font-family: var(--font-sans); font-size: 13px; overflow: hidden;\n  }\n  button, select, input, textarea { font: inherit; color: inherit; }\n  button { cursor: pointer; }\n  .app { display: flex; flex-direction: column; height: 100dvh; }\n  .topbar {\n    display: flex; align-items: center; gap: 12px; height: 48px; padding: 0 12px;\n    border-bottom: 1px solid var(--border); background: var(--background); flex: none;\n  }\n  .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; letter-spacing: -.02em; }\n  .brand svg { width: 22px; height: 22px; }\n  .brand span { color: var(--accent); font-size: 17px; }\n  .tabs { display: flex; gap: 2px; margin-left: 12px; }\n  .tab {\n    border: 0; background: transparent; padding: 6px 12px; border-radius: 6px;\n    color: var(--muted-foreground); font-weight: 500;\n  }\n  .tab.active { background: var(--muted); color: var(--foreground); }\n  .top-actions { margin-left: auto; display: flex; align-items: center; gap: 6px; }\n  .tool-btn, .icon-btn {\n    border: 1px solid var(--border); background: var(--card); border-radius: 6px;\n    padding: 5px 10px; font-size: 12px; line-height: 1;\n  }\n  .tool-btn:hover, .icon-btn:hover { background: var(--muted); }\n  .icon-btn { width: 30px; height: 30px; padding: 0; display: grid; place-items: center; font-size: 15px; }\n  .workspace { display: flex; min-height: 0; flex: 1; }\n  .editor-pane, .preview-pane { display: flex; flex-direction: column; min-width: 0; }\n  .editor-pane { width: 46%; min-width: 320px; border-right: 1px solid var(--border); }\n  .preview-pane { flex: 1; }\n  .pane-toolbar {\n    display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 10px;\n    border-bottom: 1px solid var(--border); flex: none; background: var(--background);\n  }\n  .pane-toolbar select {\n    border: 1px solid var(--border); background: var(--card); border-radius: 6px;\n    padding: 4px 6px; font-size: 12px; max-width: 210px;\n  }\n  .badge {\n    font-size: 11px; padding: 3px 8px; border-radius: 999px;\n    background: color-mix(in srgb, var(--accent) 12%, transparent);\n    color: var(--accent); font-weight: 600;\n  }\n  .status-text { color: var(--muted-foreground); font-size: 11px; margin-left: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }\n  .editor-wrap { display: flex; flex: 1; min-height: 0; position: relative; background: var(--background); }\n  .gutter {\n    width: 46px; padding: 12px 8px 12px 0; margin: 0; text-align: right; user-select: none;\n    color: var(--muted-foreground); background: var(--background); border-right: 1px solid var(--border);\n    font-family: var(--font-mono); font-size: 12.5px; line-height: 20px; overflow: hidden;\n  }\n  #code, #config {\n    flex: 1; resize: none; border: 0; outline: none; padding: 12px;\n    background: var(--background); color: var(--foreground);\n    font-family: var(--font-mono); font-size: 12.5px; line-height: 20px;\n    tab-size: 4; white-space: pre; overflow: auto;\n  }\n  #config { width: 100%; height: 100%; display: block; }\n  .hidden { display: none !important; }\n  .preview-toolbar { justify-content: space-between; }\n  .zoom-controls { display: flex; align-items: center; gap: 4px; margin-left: auto; }\n  .zoom-controls button { width: 26px; height: 26px; border: 1px solid var(--border); background: var(--card); border-radius: 5px; }\n  #zoom-reset { width: auto; min-width: 50px; padding: 0 6px; font-size: 11px; }\n  .preview {\n    flex: 1; position: relative; overflow: hidden; cursor: grab;\n    background-color: var(--background);\n  }\n  .preview.grid-bg-light {\n    background-image: radial-gradient(circle, #e4e4e48c 2px, #0000 2px);\n    background-size: 30px 30px;\n  }\n  .preview.grid-bg-dark {\n    background-image: radial-gradient(circle, #46464646 2px, #0000 2px);\n    background-size: 30px 30px;\n  }\n  .preview:active { cursor: grabbing; }\n  #canvas { width: 100%; height: 100%; display: block; }\n  .node rect, .node polygon { fill: #ececfe; stroke: #9370db; stroke-width: 1.5; }\n  .node .node-label { fill: #333; font-size: 12px; font-family: var(--font-sans); pointer-events: none; }\n  .edge-path { fill: none; stroke: #333; stroke-width: 1.4; }\n  .edge-label { fill: #333; font-size: 10.5px; font-family: var(--font-sans); }\n  .edge-label-bg { fill: var(--background); opacity: .92; }\n  .dark .node rect, .dark .node polygon { fill: #1f2240; stroke: #c9cbf5; }\n  .dark .node .node-label { fill: #f8fafc; }\n  .dark .edge-path { stroke: #c9cbf5; }\n  .dark .edge-label { fill: #f8fafc; }\n  .statusbar {\n    display: flex; align-items: center; gap: 14px; height: 24px; padding: 0 10px;\n    border-top: 1px solid var(--border); color: var(--muted-foreground); font-size: 11px; flex: none;\n    background: var(--background);\n  }\n  .statusbar .right { margin-left: auto; display: flex; align-items: center; gap: 10px; }\n  .dot { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; display: inline-block; }\n  .drawer {\n    position: fixed; top: 48px; right: 0; bottom: 24px; width: 340px; z-index: 40;\n    background: var(--card); border-left: 1px solid var(--border); box-shadow: -12px 0 30px rgba(0,0,0,.14);\n    display: flex; flex-direction: column; transform: translateX(0); transition: transform .18s ease;\n  }\n  .drawer.closed { transform: translateX(105%); }\n  .drawer-header { display: flex; align-items: center; gap: 8px; padding: 12px; border-bottom: 1px solid var(--border); font-weight: 600; }\n  .drawer-header button { margin-left: auto; border: 0; background: transparent; font-size: 18px; }\n  .drawer-body { padding: 10px 12px; overflow: auto; flex: 1; }\n  .segmented { display: flex; background: var(--muted); padding: 3px; border-radius: 7px; margin-bottom: 10px; }\n  .segmented button { flex: 1; border: 0; background: transparent; padding: 5px 8px; border-radius: 5px; font-size: 12px; }\n  .segmented button.active { background: var(--card); box-shadow: 0 1px 2px rgba(0,0,0,.12); font-weight: 600; }\n  .history-item {\n    display: flex; align-items: center; gap: 8px; padding: 8px; border: 1px solid var(--border);\n    border-radius: 7px; margin-bottom: 7px; background: var(--background);\n  }\n  .hi-main { min-width: 0; flex: 1; }\n  .hi-name { font-weight: 600; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }\n  .hi-meta { color: var(--muted-foreground); font-size: 10.5px; margin-top: 2px; }\n  .history-item button { border: 1px solid var(--border); background: var(--card); border-radius: 5px; padding: 3px 7px; font-size: 10.5px; }\n  .history-item button.danger { color: var(--destructive); border-color: color-mix(in srgb, var(--destructive) 35%, var(--border)); }\n  .empty { color: var(--muted-foreground); text-align: center; font-size: 12px; padding: 24px 0; }\n  .trace {\n    position: fixed; left: 0; right: 0; bottom: 24px; height: 210px; z-index: 35;\n    background: var(--card); border-top: 1px solid var(--border); box-shadow: 0 -10px 30px rgba(0,0,0,.12);\n    display: flex; flex-direction: column; transition: transform .18s ease;\n  }\n  .trace.closed { transform: translateY(105%); }\n  .trace-header { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-bottom: 1px solid var(--border); font-weight: 600; }\n  .trace-header button { margin-left: auto; border: 0; background: transparent; font-size: 16px; }\n  .trace-list { overflow: auto; padding: 6px 12px; font-family: var(--font-mono); font-size: 11px; }\n  .trace-entry { display: flex; gap: 8px; padding: 3px 0; border-bottom: 1px dashed color-mix(in srgb, var(--border) 70%, transparent); }\n  .trace-time { color: var(--muted-foreground); flex: none; }\n  .trace-kind { color: var(--accent); min-width: 52px; flex: none; font-weight: 700; }\n  .trace-msg { white-space: pre-wrap; word-break: break-word; }\n  .trace-data { color: var(--muted-foreground); }\n  .modal-backdrop {\n    position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.45);\n    display: grid; place-items: center; padding: 16px;\n  }\n  .modal {\n    width: min(680px, 100%); max-height: 82dvh; overflow: auto;\n    background: var(--card); color: var(--card-foreground); border: 1px solid var(--border);\n    border-radius: 12px; box-shadow: 0 24px 70px rgba(0,0,0,.35);\n  }\n  .modal-header { display: flex; align-items: center; padding: 12px 14px; border-bottom: 1px solid var(--border); font-weight: 600; }\n  .modal-header button { margin-left: auto; border: 0; background: transparent; font-size: 18px; }\n  .modal-body { padding: 14px; display: grid; gap: 10px; }\n  .modal-body label { display: flex; align-items: center; gap: 6px; color: var(--muted-foreground); font-size: 12px; }\n  .modal-body textarea {\n    width: 100%; min-height: 90px; resize: vertical; padding: 8px;\n    border: 1px solid var(--border); border-radius: 7px; background: var(--background);\n    color: var(--foreground); font-family: var(--font-mono); font-size: 11.5px;\n  }\n  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }\n  .row button { border: 1px solid var(--border); background: var(--background); border-radius: 6px; padding: 5px 10px; }\n  .row button.primary { background: var(--accent); color: var(--accent-foreground); border-color: var(--accent); }\n  #toast {\n    position: fixed; left: 50%; bottom: 44px; transform: translateX(-50%) translateY(10px);\n    background: #17151f; color: #fff; padding: 7px 12px; border-radius: 6px; font-size: 12px;\n    opacity: 0; pointer-events: none; transition: opacity .18s, transform .18s; z-index: 80;\n  }\n  #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }\n  .error-box { fill: #552222; }\n  .error-text { fill: #ffdddd; font: 12px var(--font-mono); }\n  @media (max-width: 760px) {\n    .editor-pane { width: 50%; min-width: 0; }\n    .tool-btn { padding: 5px 7px; }\n    .brand span { display: none; }\n  }\n</style>\n</head>\n<body>\n<div class=\"app\">\n  <header class=\"topbar\">\n    <div class=\"brand\" aria-label=\"Mermaid\">\n      <svg viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\">\n        <path d=\"M3 18c3-9 6-12 9-12s6 3 9 12\" stroke=\"#e0004b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n        <path d=\"M6 18c2-5 4-7 6-7s4 2 6 7\" stroke=\"#e0004b\" stroke-width=\"2.4\" stroke-linecap=\"round\" opacity=\".65\"/>\n        <circle cx=\"12\" cy=\"6\" r=\"2.4\" fill=\"#e0004b\"/>\n      </svg>\n      <span>mermaid</span>\n    </div>\n    <div class=\"tabs\" role=\"tablist\">\n      <button class=\"tab active\" data-tab=\"code\" role=\"tab\" aria-selected=\"true\">Code</button>\n      <button class=\"tab\" data-tab=\"config\" role=\"tab\" aria-selected=\"false\">Config</button>\n    </div>\n    <div class=\"top-actions\">\n      <select id=\"theme-select\" title=\"Theme\" aria-label=\"Theme\">\n        <option value=\"default\">default</option>\n        <option value=\"neutral\">neutral</option>\n        <option value=\"forest\">forest</option>\n        <option value=\"dark\">dark</option>\n        <option value=\"neo\">neo</option>\n        <option value=\"redux-color\">redux-color</option>\n      </select>\n      <select id=\"look-select\" title=\"Look\" aria-label=\"Look\">\n        <option value=\"classic\">classic</option>\n        <option value=\"handDrawn\">handDrawn</option>\n      </select>\n      <button class=\"icon-btn\" id=\"btn-theme\" title=\"Toggle light/dark mode\" aria-label=\"Toggle light/dark mode\">◐</button>\n      <button class=\"tool-btn\" id=\"btn-gist\" title=\"Load a GitHub Gist\">Load Gist</button>\n      <button class=\"tool-btn\" id=\"btn-history\" title=\"Open history\">History</button>\n      <button class=\"tool-btn\" id=\"btn-embed\" title=\"Create embed link\">Embed</button>\n      <button class=\"tool-btn\" id=\"btn-trace\" title=\"Show API trace\">API Trace</button>\n    </div>\n  </header>\n\n  <main class=\"workspace\">\n    <section class=\"editor-pane\" aria-label=\"Diagram source editor\">\n      <div class=\"pane-toolbar\">\n        <select id=\"samples\" aria-label=\"Sample diagram\">\n          <option value=\"\">Samples…</option>\n        </select>\n        <button class=\"tool-btn\" id=\"btn-format\" title=\"Format diagram source\">Format</button>\n        <button class=\"tool-btn\" id=\"btn-copy\" title=\"Copy diagram source\">Copy</button>\n        <span class=\"status-text\" id=\"editor-status\">flowchart TD</span>\n      </div>\n      <div class=\"editor-wrap\" id=\"code-wrap\">\n        <pre class=\"gutter\" id=\"gutter\" aria-hidden=\"true\">1</pre>\n        <textarea id=\"code\" spellcheck=\"false\" aria-label=\"Mermaid diagram code\"></textarea>\n      </div>\n      <textarea id=\"config\" class=\"hidden\" spellcheck=\"false\" aria-label=\"Mermaid configuration JSON\">{}</textarea>\n    </section>\n\n    <section class=\"preview-pane\" aria-label=\"Diagram preview\">\n      <div class=\"pane-toolbar preview-toolbar\">\n        <span class=\"badge\" id=\"diagram-type\">Flowchart</span>\n        <span class=\"status-text\" id=\"preview-status\"></span>\n        <div class=\"zoom-controls\">\n          <button id=\"zoom-out\" title=\"Zoom out\" aria-label=\"Zoom out\">−</button>\n          <button id=\"zoom-reset\" title=\"Reset view\">100%</button>\n          <button id=\"zoom-in\" title=\"Zoom in\" aria-label=\"Zoom in\">+</button>\n          <button id=\"btn-grid\" title=\"Toggle grid\" aria-pressed=\"true\">▦</button>\n        </div>\n      </div>\n      <div class=\"preview grid-bg-light\" id=\"preview\">\n        <svg id=\"canvas\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rendered diagram\"></svg>\n      </div>\n    </section>\n  </main>\n\n  <footer class=\"statusbar\">\n    <span><span class=\"dot\"></span> Ready</span>\n    <span id=\"autosave\">Auto-save idle</span>\n    <span id=\"render-time\"></span>\n    <span class=\"right\">\n      <span id=\"state-size\"></span>\n      <span>Mermaid 13 clone</span>\n    </span>\n  </footer>\n</div>\n\n<aside class=\"drawer closed\" id=\"history-drawer\" aria-label=\"History\">\n  <div class=\"drawer-header\">\n    <span>History</span>\n    <button id=\"history-close\" aria-label=\"Close history\">×</button>\n  </div>\n  <div class=\"drawer-body\">\n    <div class=\"segmented\" id=\"history-mode\">\n      <button data-mode=\"manual\" class=\"active\">Manual</button>\n      <button data-mode=\"auto\">Auto</button>\n    </div>\n    <div class=\"row\" style=\"margin-bottom:10px\">\n      <button id=\"history-save\" class=\"primary\">Save snapshot</button>\n      <button id=\"history-clear\">Clear</button>\n    </div>\n    <div id=\"history-list\"></div>\n  </div>\n</aside>\n\n<aside class=\"trace closed\" id=\"trace-drawer\" aria-label=\"API trace\">\n  <div class=\"trace-header\">\n    <span>API Trace</span>\n    <span style=\"font-weight:400;color:var(--muted-foreground);font-size:11px\">live requests and storage writes from this clone</span>\n    <button id=\"trace-close\" aria-label=\"Close API trace\">×</button>\n  </div>\n  <div class=\"trace-list\" id=\"trace-list\"></div>\n</aside>\n\n<div class=\"modal-backdrop hidden\" id=\"embed-modal\">\n  <div class=\"modal\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Embed diagram\">\n    <div class=\"modal-header\">\n      <span>Embed diagram</span>\n      <button id=\"embed-close\" aria-label=\"Close embed dialog\">×</button>\n    </div>\n    <div class=\"modal-body\">\n      <div class=\"row\">\n        <label><input type=\"checkbox\" id=\"embed-controls\" checked> Controls</label>\n        <label><input type=\"checkbox\" id=\"embed-grid\" checked> Grid</label>\n        <label><input type=\"checkbox\" id=\"embed-panzoom\" checked> Pan &amp; Zoom state</label>\n      </div>\n      <label for=\"embed-url\">Embed URL (state is serialized in the hash)</label>\n      <textarea id=\"embed-url\" readonly></textarea>\n      <div class=\"row\">\n        <button class=\"primary\" id=\"embed-copy\">Copy embed URL</button>\n        <button id=\"embed-view\">Copy view URL</button>\n      </div>\n    </div>\n  </div>\n</div>\n\n<div id=\"toast\" role=\"status\" aria-live=\"polite\"></div>\n\n<script>\n(() => {\n  'use strict';\n  const $ = (sel, root = document) => root.querySelector(sel);\n  const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];\n  const clamp = (v, min, max) => Math.min(max, Math.max(min, v));\n  const SVG_NS = 'http://www.w3.org/2000/svg';\n\n  const CODE_KEY = 'codeStore';\n  const AUTO_KEY = 'autoHistoryStore';\n  const MANUAL_KEY = 'manualHistoryStore';\n  const MODE_KEY = 'autoHistoryMode';\n  const MIGRATIONS_KEY = 'migrations';\n\n  const DEFAULT_CODE = `flowchart TD\n    A[Christmas] -->|Get money| B(Go shopping)\n    B --> C{Let me think}\n    C -->|One| D[Laptop]\n    C -->|Two| E[iPhone]\n    C -->|Three| F[fa:fa-car Car]`;\n\n  const SAMPLES = {\n    'Christmas flowchart': DEFAULT_CODE,\n    'CI/CD pipeline': `flowchart LR\n    subgraph dev[Development]\n        Code[Write code] --> PR[Open pull request]\n    end\n    subgraph ci[Continuous Integration]\n        Build[Build] --> Test[Run tests]\n        Test --> Gate{Tests pass?}\n    end\n    subgraph cd[Deployment]\n        Stage[Deploy to staging] --> Approve[Manual approval]\n        Approve --> Prod[Deploy to production]\n    end\n    PR --> Build\n    Gate -->|Yes| Stage\n    Gate -->|No| Code`,\n    'Order lifecycle': `flowchart TD\n    Start([Visit online store]) --> Browse[Browse products]\n    Browse --> Cart[Add items to cart]\n    Cart --> Decide{Ready to check out?}\n    Decide -->|Keep shopping| Browse\n    Decide -->|Yes| Pay[Enter payment details]\n    Pay --> Valid{Payment accepted?}\n    Valid -->|No| Retry[Show error message]\n    Retry --> Pay\n    Valid -->|Yes| Confirm[Order confirmed]\n    Confirm --> Done([Email receipt])`,\n    'Expanded shapes': `flowchart TD\n    Form@{ shape: manual-input, label: \"User fills in form\" }\n    Docs@{ shape: docs, label: \"Uploaded documents\" }\n    Check@{ shape: procs, label: \"Automated checks\" }\n    Decision@{ shape: diam, label: \"Application approved?\" }\n    DB@{ shape: cyl, label: \"Customer database\" }\n    Letter@{ shape: stadium, label: \"Send welcome email\" }\n    Form --> Docs\n    Docs --> Check\n    Check --> Decision\n    Decision -->|Yes| DB\n    Decision -->|No| Form\n    DB --> Letter`\n  };\n\n  const SLUG_ADJ = ['brave','calm','clever','eager','gentle','happy','kind','lively','proud','quick','silent','witty'];\n  const SLUG_NOUN = ['artist','baker','cactus','dragon','eagle','forest','garden','harbor','island','jungle','kettle','lantern'];\n\n  const traces = [];\n  const traceList = $('#trace-list');\n\n  function trace(kind, message, data) {\n    const time = new Date().toISOString().slice(11, 23);\n    traces.unshift({ time, kind, message, data });\n    if (traces.length > 200) traces.pop();\n    renderTrace();\n  }\n\n  function renderTrace() {\n    traceList.replaceChildren(...traces.map(t => {\n      const row = document.createElement('div');\n      row.className = 'trace-entry';\n      const time = document.createElement('span');\n      time.className = 'trace-time';\n      time.textContent = t.time;\n      const kind = document.createElement('span');\n      kind.className = 'trace-kind';\n      kind.textContent = t.kind;\n      const msg = document.createElement('span');\n      msg.className = 'trace-msg';\n      msg.textContent = t.message + (t.data === undefined ? '' : ' ' + JSON.stringify(t.data));\n      row.append(time, kind, msg);\n      return row;\n    }));\n  }\n\n  function toast(message) {\n    const el = $('#toast');\n    el.textContent = message;\n    el.classList.add('show');\n    clearTimeout(toast._timer);\n    toast._timer = setTimeout(() => el.classList.remove('show'), 1800);\n  }\n\n  function readJson(key, fallback) {\n    try {\n      const raw = localStorage.getItem(key);\n      return raw === null ? fallback : JSON.parse(raw) ?? fallback;\n    } catch { return fallback; }\n  }\n\n  function writeJson(key, value) {\n    const text = JSON.stringify(value);\n    localStorage.setItem(key, text);\n    trace('LOCAL', `localStorage.setItem(${key})`, { bytes: text.length });\n  }\n\n  function uuid() {\n    if (crypto.randomUUID) return crypto.randomUUID();\n    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {\n      const r = Math.random() * 16 | 0;\n      return (c === 'x' ? r : (r & 0x3 | 0x8)).toString(16);\n    });\n  }\n\n  function slug(parts = 2) {\n    const words = [];\n    for (let i = 0; i < parts; i++) {\n      const pool = i % 2 ? SLUG_NOUN : SLUG_ADJ;\n      words.push(pool[Math.floor(Math.random() * pool.length)]);\n    }\n    return words.join('-').toLowerCase();\n  }\n\n  function createEntry(state, type) {\n    return { id: uuid(), name: slug(2), state, time: Date.now(), type };\n  }\n\n  function statesEqual(a, b) {\n    return JSON.stringify({ code: a.code, mermaid: a.mermaid }) ===\n      JSON.stringify({ code: b.code, mermaid: b.mermaid });\n  }\n\n  const codeEl = $('#code');\n  const configEl = $('#config');\n  const gutter = $('#gutter');\n  const preview = $('#preview');\n  const canvas = $('#canvas');\n  const editorStatus = $('#editor-status');\n  const previewStatus = $('#preview-status');\n  const diagramTypeEl = $('#diagram-type');\n  const stateSizeEl = $('#state-size');\n  const autosaveEl = $('#autosave');\n  const renderTimeEl = $('#render-time');\n\n  let state = loadState();\n  let theme = state.theme ?? 'default';\n  let look = state.look ?? 'classic';\n  let mode = state.mode ?? 'light';\n  let grid = state.grid !== false;\n  let controls = state.controls !== false;\n  let panZoomEnabled = state.panZoom !== false;\n\n  function loadState() {\n    const stored = readJson(CODE_KEY, null);\n    return { code: DEFAULT_CODE, grid: true, mermaid: '{}', panZoom: true, rough: false, ...(stored || {}) };\n  }\n\n  function currentState() {\n    return {\n      code: codeEl.value,\n      grid,\n      mermaid: configEl.value || '{}',\n      panZoom: panZoomEnabled,\n      rough: look === 'handDrawn',\n      theme,\n      look,\n      mode,\n      controls,\n      pan: { x: Math.round(pan.x), y: Math.round(pan.y) },\n      zoom: Number(zoom.toFixed(3)),\n    };\n  }\n\n  function persist() {\n    state = currentState();\n    writeJson(CODE_KEY, state);\n    stateSizeEl.textContent = `${JSON.stringify(state).length} B state`;\n  }\n\n  function setCode(code) {\n    codeEl.value = code;\n    syncGutter();\n    render();\n  }\n\n  function syncGutter() {\n    const count = codeEl.value.split('\\n').length;\n    let out = '';\n    for (let i = 1; i <= count; i++) out += i + '\\n';\n    gutter.textContent = out;\n    gutter.scrollTop = codeEl.scrollTop;\n  }\n\n  // ---- mini Mermaid flowchart renderer ----\n  function parseNode(raw, nodes) {\n    const text = raw.trim();\n    if (!text) return null;\n    const match = text.match(/^([A-Za-z0-9_]+)\\s*(?:(\\[\\[|\\[|\\(\\(|\\(|\\{\\{|{|>)\\s*([^\\]\\)\\}]*?)\\s*(?:\\]\\]|\\]|\\)\\)|\\)|\\}\\}|})?)?$/);\n    if (!match) return null;\n    const id = match[1];\n    const shape = match[2] || '';\n    const label = (match[3] || id).trim();\n    let node = nodes.get(id);\n    if (!node) {\n      node = { id, text: label, shape };\n      nodes.set(id, node);\n    } else if (label !== id) {\n      node.text = label;\n      node.shape = shape || node.shape;\n    }\n    return node;\n  }\n\n  function parseMermaid(source) {\n    const nodes = new Map();\n    const edges = [];\n    let dir = 'TD';\n    const lines = source.split(/\\r?\\n/);\n    for (const raw of lines) {\n      const line = raw.trim();\n      if (!line || line.startsWith('%%')) continue;\n      const type = line.match(/^(?:flowchart|graph)\\s+(TD|TB|LR|RL|BT)?/i);\n      if (type) { dir = (type[1] || 'TD').toUpperCase(); continue; }\n      if (/^(subgraph|end|style|classDef|class|click|linkStyle|direction)\\b/.test(line)) continue;\n      const parts = line.split(/\\s*-->\\s*/);\n      if (parts.length > 1) {\n        for (let i = 0; i < parts.length - 1; i++) {\n          const from = parseNode(parts[i], nodes);\n          let rest = parts[i + 1];\n          let label = '';\n          const lm = rest.match(/^\\|([^|]*)\\|\\s*(.*)$/);\n          if (lm) { label = lm[1]; rest = lm[2]; }\n          const to = parseNode(rest, nodes);\n          if (from && to) edges.push({ from: from.id, to: to.id, label });\n        }\n      } else {\n        parseNode(line, nodes);\n      }\n    }\n    return { nodes, edges, dir: dir === 'BT' ? 'BT' : dir === 'RL' ? 'RL' : dir };\n  }\n\n  function layout(nodes, edges, dir) {\n    const rank = new Map([...nodes.keys()].map(id => [id, 0]));\n    for (let pass = 0; pass < nodes.size; pass++) {\n      let changed = false;\n      for (const edge of edges) {\n        if (!nodes.has(edge.from) || !nodes.has(edge.to)) continue;\n        const next = (rank.get(edge.from) ?? 0) + 1;\n        if ((rank.get(edge.to) ?? 0) < next && next < 24) {\n          rank.set(edge.to, next);\n          changed = true;\n        }\n      }\n      if (!changed) break;\n    }\n    const groups = new Map();\n    for (const [id, node] of nodes) {\n      const r = rank.get(id) ?? 0;\n      if (!groups.has(r)) groups.set(r, []);\n      groups.get(r).push(node);\n    }\n    for (const group of groups.values()) group.sort((a, b) => a.id.localeCompare(b.id));\n    const horizontal = dir === 'LR' || dir === 'RL';\n    const gap = horizontal ? 70 : 56;\n    let maxCross = 0;\n    for (const group of groups.values()) {\n      const sizes = group.map(node => ({ w: Math.max(90, node.text.length * 7.5 + 30), h: 42 }));\n      const total = sizes.reduce((sum, s) => sum + (horizontal ? s.h : s.w), 0) + gap * (group.length - 1);\n      maxCross = Math.max(maxCross, total);\n    }\n    const positions = new Map();\n    let rankPos = 40;\n    for (const [r, group] of [...groups.entries()].sort((a, b) => a[0] - b[0])) {\n      const sizes = group.map(node => ({ w: Math.max(90, node.text.length * 7.5 + 30), h: 42 }));\n      const total = sizes.reduce((sum, s) => sum + (horizontal ? s.h : s.w), 0) + gap * (group.length - 1);\n      let cross = (maxCross - total) / 2;\n      const rankSize = Math.max(...sizes.map(s => horizontal ? s.w : s.h));\n      group.forEach((node, i) => {\n        const s = sizes[i];\n        if (horizontal) {\n          positions.set(node.id, { x: rankPos, y: cross, w: s.w, h: s.h });\n          cross += s.h + gap;\n        } else {\n          positions.set(node.id, { x: cross, y: rankPos, w: s.w, h: s.h });\n          cross += s.w + gap;\n        }\n      });\n      rankPos += rankSize + (horizontal ? 100 : 82);\n    }\n    return { positions, horizontal };\n  }\n\n  function svgEl(tag, attrs = {}) {\n    const el = document.createElementNS(SVG_NS, tag);\n    for (const [key, value] of Object.entries(attrs)) el.setAttribute(key, String(value));\n    return el;\n  }\n\n  function effectiveTheme(config) {\n    return typeof config.theme === 'string' ? config.theme : theme;\n  }\n\n  function palette(name) {\n    const map = {\n      default: ['#ececfe', '#9370db', '#333333'],\n      neutral: ['#eeeeee', '#999999', '#333333'],\n      forest: ['#cde498', '#13540c', '#1d3b1d'],\n      dark: ['#1f2240', '#c9cbf5', '#f8fafc'],\n      neo: ['#f0f1fe', '#6a6fdc', '#28253d'],\n      'redux-color': ['#f0f1fe', '#6a6fdc', '#28253d'],\n    };\n    return map[name] || map.default;\n  }\n\n  function render() {\n    const started = performance.now();\n    let config = {};\n    try { config = JSON.parse(configEl.value || '{}') || {}; }\n    catch (e) {\n      showError(`Config JSON error: ${e.message}`);\n      editorStatus.textContent = 'config error';\n      return;\n    }\n    const parsed = parseMermaid(codeEl.value);\n    const { nodes, edges, dir } = parsed;\n    if (!nodes.size) {\n      showError('No flowchart nodes found. Try: flowchart TD\\n  A[Start] --> B[Next]');\n      return;\n    }\n    const { positions, horizontal } = layout(nodes, edges, dir);\n\n    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;\n    for (const p of positions.values()) {\n      minX = Math.min(minX, p.x); minY = Math.min(minY, p.y);\n      maxX = Math.max(maxX, p.x + p.w); maxY = Math.max(maxY, p.y + p.h);\n    }\n    maxX += 60; maxY += 60; minX -= 40; minY -= 40;\n\n    const w = Math.max(320, maxX - minX);\n    const h = Math.max(180, maxY - minY);\n    canvas.setAttribute('viewBox', `${minX} ${minY} ${w} ${h}`);\n\n    const defs = svgEl('defs');\n    const marker = svgEl('marker', {\n      id: 'arrow', viewBox: '0 0 10 10', refX: '9', refY: '5',\n      markerWidth: '7', markerHeight: '7', orient: 'auto-start-reverse',\n    });\n    marker.appendChild(svgEl('path', { d: 'M 0 0 L 10 5 L 0 10 z', fill: 'currentColor' }));\n    defs.appendChild(marker);\n    if (look === 'handDrawn') {\n      const filter = svgEl('filter', { id: 'rough', x: '-8%', y: '-8%', width: '116%', height: '116%' });\n      const turb = svgEl('feTurbulence', { type: 'fractalNoise', baseFrequency: '0.04', numOctaves: '3', seed: '3', result: 'noise' });\n      const disp = svgEl('feDisplacementMap', { in: 'SourceGraphic', in2: 'noise', scale: '2.4', xChannelSelector: 'R', yChannelSelector: 'G' });\n      filter.append(turb, disp);\n      defs.appendChild(filter);\n    }\n    canvas.replaceChildren(defs);\n    const scene = svgEl('g', { id: 'scene', filter: look === 'handDrawn' ? 'url(#rough)' : '' });\n    canvas.appendChild(scene);\n\n    const colors = palette(effectiveTheme(config));\n    const edgeLayer = svgEl('g', { class: 'edges' });\n    const nodeLayer = svgEl('g', { class: 'nodes' });\n    scene.append(edgeLayer, nodeLayer);\n\n    for (const edge of edges) {\n      const from = positions.get(edge.from);\n      const to = positions.get(edge.to);\n      if (!from || !to) continue;\n      let x1, y1, x2, y2, d;\n      if (horizontal) {\n        x1 = from.x + from.w; y1 = from.y + from.h / 2;\n        x2 = to.x; y2 = to.y + to.h / 2;\n        const bend = Math.max(40, Math.abs(x2 - x1) / 2);\n        d = x2 >= x1\n          ? `M ${x1} ${y1} C ${x1 + bend} ${y1}, ${x2 - bend} ${y2}, ${x2} ${y2}`\n          : `M ${x1} ${y1} C ${x1 + 80} ${y1}, ${x2 - 80} ${y2}, ${x2} ${y2}`;\n      } else {\n        x1 = from.x + from.w / 2; y1 = from.y + from.h;\n        x2 = to.x + to.w / 2; y2 = to.y;\n        const bend = Math.max(36, Math.abs(y2 - y1) / 2);\n        d = y2 >= y1\n          ? `M ${x1} ${y1} C ${x1} ${y1 + bend}, ${x2} ${y2 - bend}, ${x2} ${y2}`\n          : `M ${x1} ${y1} C ${x1 + 80} ${y1}, ${x2 + 80} ${y2}, ${x2} ${y2}`;\n      }\n      const path = svgEl('path', { d, class: 'edge-path', 'marker-end': 'url(#arrow)', style: `stroke:${colors[2]}` });\n      edgeLayer.appendChild(path);\n      if (edge.label) {\n        const lx = (x1 + x2) / 2;\n        const ly = (y1 + y2) / 2;\n        const text = svgEl('text', { x: lx, y: ly - 3, 'text-anchor': 'middle', class: 'edge-label', style: `fill:${colors[2]}` });\n        text.textContent = edge.label;\n        const bg = svgEl('rect', {\n          x: lx - edge.label.length * 3.1, y: ly - 14,\n          width: edge.label.length * 6.2, height: 14, rx: 2, class: 'edge-label-bg',\n        });\n        edgeLayer.append(bg, text);\n      }\n    }\n\n    for (const node of nodes.values()) {\n      const p = positions.get(node.id);\n      if (!p) continue;\n      const group = svgEl('g', { class: 'node' });\n      const shape = node.shape;\n      if (shape === '{' || shape === '{{') {\n        const cx = p.x + p.w / 2, cy = p.y + p.h / 2;\n        const poly = svgEl('polygon', {\n          points: `${cx},${p.y} ${p.x + p.w},${cy} ${cx},${p.y + p.h} ${p.x},${cy}`,\n          style: `fill:${colors[0]};stroke:${colors[1]}`,\n        });\n        group.appendChild(poly);\n      } else if (shape === '>' ) {\n        const poly = svgEl('polygon', {\n          points: `${p.x},${p.y} ${p.x + p.w - 14},${p.y} ${p.x + p.w},${p.y + p.h / 2} ${p.x + p.w - 14},${p.y + p.h} ${p.x},${p.y + p.h}`,\n          style: `fill:${colors[0]};stroke:${colors[1]}`,\n        });\n        group.appendChild(poly);\n      } else {\n        const rx = shape === '(' || shape === '((' ? p.h / 2 : 4;\n        const rect = svgEl('rect', {\n          x: p.x, y: p.y, width: p.w, height: p.h, rx,\n          style: `fill:${colors[0]};stroke:${colors[1]}`,\n        });\n        group.appendChild(rect);\n      }\n      const label = svgEl('text', { x: p.x + p.w / 2, y: p.y + p.h / 2 + 4, 'text-anchor': 'middle', class: 'node-label', style: `fill:${colors[2]}` });\n      label.textContent = node.text.length > 26 ? node.text.slice(0, 25) + '…' : node.text;\n      group.appendChild(label);\n      nodeLayer.appendChild(group);\n    }\n\n    applyTransform();\n    const elapsed = performance.now() - started;\n    editorStatus.textContent = `${dir.toLowerCase()} · ${nodes.size} nodes`;\n    previewStatus.textContent = `${nodes.size} nodes · ${edges.length} edges`;\n    diagramTypeEl.textContent = detectType(codeEl.value);\n    renderTimeEl.textContent = `${elapsed.toFixed(1)} ms`;\n    persist();\n    scheduleAutoSave();\n    trace('RENDER', 'mermaid.render', { diagramType: detectType(codeEl.value), codeLength: codeEl.value.length, nodes: nodes.size, edges: edges.length });\n  }\n\n  function detectType(code) {\n    const first = code.trim().split(/\\s+/)[0]?.toLowerCase() ?? '';\n    if (/^(flowchart|graph)/.test(first)) return 'Flowchart';\n    if (first.startsWith('sequencediagram')) return 'Sequence';\n    if (first.startsWith('classdiagram')) return 'Class';\n    if (first.startsWith('erdiagram')) return 'ER';\n    if (first.startsWith('gantt')) return 'Gantt';\n    if (first.startsWith('pie')) return 'Pie';\n    if (first.startsWith('gitgraph')) return 'Git Graph';\n    if (first.startsWith('statediagram')) return 'State';\n    if (first.startsWith('journey')) return 'Journey';\n    if (first.startsWith('mindmap')) return 'Mindmap';\n    return 'Mermaid';\n  }\n\n  function showError(message) {\n    const lines = String(message).split('\\n');\n    const width = Math.max(360, Math.min(1000, 40 + Math.max(...lines.map(l => l.length)) * 7.2));\n    const height = 40 + lines.length * 18;\n    canvas.setAttribute('viewBox', `0 0 ${width} ${height}`);\n    const defs = svgEl('defs');\n    canvas.replaceChildren(defs);\n    const rect = svgEl('rect', { x: 0, y: 0, width, height, class: 'error-box' });\n    canvas.appendChild(rect);\n    lines.forEach((line, i) => {\n      const text = svgEl('text', { x: 16, y: 26 + i * 18, class: 'error-text' });\n      text.textContent = line;\n      canvas.appendChild(text);\n    });\n    previewStatus.textContent = 'render error';\n    diagramTypeEl.textContent = 'Error';\n    renderTimeEl.textContent = '';\n  }\n\n  // ---- pan / zoom ----\n  let pan = state.pan ?? { x: 0, y: 0 };\n  let zoom = typeof state.zoom === `number` ? state.zoom : 1;\n  let sceneEl = null;\n  let drag = null;\n\n  function applyTransform() {\n    sceneEl = $('#scene');\n    if (sceneEl) sceneEl.setAttribute('transform', `translate(${pan.x} ${pan.y}) scale(${zoom})`);\n    $('#zoom-reset').textContent = `${Math.round(zoom * 100)}%`;\n  }\n\n  function resetView() {\n    pan = { x: 0, y: 0 };\n    zoom = 1;\n    applyTransform();\n    trace('UI', 'panzoom.reset');\n  }\n\n  preview.addEventListener('wheel', event => {\n    if (!panZoomEnabled) return;\n    event.preventDefault();\n    const rect = preview.getBoundingClientRect();\n    const mx = event.clientX - rect.left;\n    const my = event.clientY - rect.top;\n    const factor = event.deltaY < 0 ? 1.1 : 1 / 1.1;\n    const next = clamp(zoom * factor, 0.25, 4);\n    pan.x = mx - (mx - pan.x) * (next / zoom);\n    pan.y = my - (my - pan.y) * (next / zoom);\n    zoom = next;\n    applyTransform();\n    trace('UI', 'panzoom.change', { pan: { x: Math.round(pan.x), y: Math.round(pan.y) }, zoom: Number(zoom.toFixed(2)) });\n  }, { passive: false });\n\n  preview.addEventListener('pointerdown', event => {\n    if (!panZoomEnabled || event.button !== 0) return;\n    if (event.target.closest('.zoom-controls')) return;\n    drag = { x: event.clientX, y: event.clientY, pan: { ...pan } };\n    preview.setPointerCapture(event.pointerId);\n  });\n  preview.addEventListener('pointermove', event => {\n    if (!drag) return;\n    pan = { x: drag.pan.x + event.clientX - drag.x, y: drag.pan.y + event.clientY - drag.y };\n    applyTransform();\n  });\n  preview.addEventListener('pointerup', () => {\n    if (!drag) return;\n    drag = null;\n    trace('UI', 'panzoom.end', { pan: { x: Math.round(pan.x), y: Math.round(pan.y) }, zoom: Number(zoom.toFixed(2)) });\n  });\n  preview.addEventListener('pointercancel', () => { drag = null; });\n\n  $('#zoom-in').addEventListener('click', () => { zoom = clamp(zoom * 1.15, 0.25, 4); applyTransform(); });\n  $('#zoom-out').addEventListener('click', () => { zoom = clamp(zoom / 1.15, 0.25, 4); applyTransform(); });\n  $('#zoom-reset').addEventListener('click', resetView);\n  $('#btn-grid').addEventListener('click', event => {\n    grid = !grid;\n    preview.classList.toggle('grid-bg-light', grid && mode === 'light');\n    preview.classList.toggle('grid-bg-dark', grid && mode === 'dark');\n    event.currentTarget.setAttribute('aria-pressed', String(grid));\n    persist();\n  });\n\n  // ---- history ----\n  function historyKey(mode) { return mode === 'auto' ? AUTO_KEY : MANUAL_KEY; }\n  function historyMode() { return readJson(MODE_KEY, 'manual') === 'auto' ? 'auto' : 'manual'; }\n\n  function historyEntries(type) {\n    const entries = readJson(historyKey(type), []);\n    return Array.isArray(entries) ? entries : [];\n  }\n\n  function saveHistory(type) {\n    const entries = historyEntries(type);\n    const current = currentState();\n    if (entries[0] && statesEqual(entries[0].state, current)) return;\n    entries.unshift(createEntry(current, type));\n    if (type === 'auto') entries.splice(30);\n    writeJson(historyKey(type), entries);\n    renderHistory();\n    autosaveEl.textContent = `Auto-saved ${new Date().toLocaleTimeString()}`;\n    trace('HISTORY', `${type === 'auto' ? 'autoHistoryStore' : 'manualHistoryStore'} push`, { count: entries.length, limit: type === 'auto' ? 30 : '∞' });\n  }\n\n  let autoSaveTimer = null;\n  function scheduleAutoSave() {\n    clearTimeout(autoSaveTimer);\n    autoSaveTimer = setTimeout(() => saveHistory('auto'), 900);\n  }\n\n  function renderHistory() {\n    const mode = historyMode();\n    $$('#history-mode button').forEach(btn => btn.classList.toggle('active', btn.dataset.mode === mode));\n    const entries = historyEntries(mode);\n    const list = $('#history-list');\n    if (!entries.length) {\n      list.innerHTML = '<p class=\"empty\">No history yet.</p>';\n      return;\n    }\n    list.replaceChildren(...entries.map(entry => {\n      const row = document.createElement('div');\n      row.className = 'history-item';\n      row.innerHTML = `<div class=\"hi-main\"><div class=\"hi-name\"></div><div class=\"hi-meta\"></div></div>\n        <button data-restore=\"${entry.id}\">Restore</button>\n        <button class=\"danger\" data-delete=\"${entry.id}\" aria-label=\"Delete entry\">×</button>`;\n      $('.hi-name', row).textContent = entry.name;\n      $('.hi-meta', row).textContent = `${new Date(entry.time).toLocaleTimeString()} · ${entry.type} · ${entry.state.code.length} chars`;\n      return row;\n    }));\n  }\n\n  $('#history-list').addEventListener('click', event => {\n    const target = event.target.closest('button[data-restore], button[data-delete]');\n    if (!target) return;\n    const mode = historyMode();\n    const entries = historyEntries(mode);\n    if (target.dataset.restore) {\n      const entry = entries.find(e => e.id === target.dataset.restore);\n      if (!entry) return;\n      codeEl.value = entry.state.code;\n      configEl.value = entry.state.mermaid ?? '{}';\n      theme = entry.state.theme ?? theme;\n      look = entry.state.look ?? look;\n      mode = entry.state.mode ?? mode;\n      pan = entry.state.pan ?? { x: 0, y: 0 };\n      zoom = entry.state.zoom ?? 1;\n      $('#theme-select').value = theme;\n      $('#look-select').value = look;\n      syncGutter();\n      render();\n      toast(`Restored ${entry.name}`);\n    } else if (target.dataset.delete) {\n      writeJson(historyKey(mode), entries.filter(e => e.id !== target.dataset.delete));\n      renderHistory();\n    }\n  });\n\n  $('#history-mode').addEventListener('click', event => {\n    const button = event.target.closest('button[data-mode]');\n    if (!button) return;\n    localStorage.setItem(MODE_KEY, button.dataset.mode);\n    trace('LOCAL', `localStorage.setItem(${MODE_KEY})`, { value: button.dataset.mode });\n    renderHistory();\n  });\n  $('#history-save').addEventListener('click', () => saveHistory('manual'));\n  $('#history-clear').addEventListener('click', () => {\n    localStorage.removeItem(historyKey(historyMode()));\n    renderHistory();\n    trace('LOCAL', `localStorage.removeItem(${historyKey(historyMode())})`);\n  });\n  $('#btn-history').addEventListener('click', () => {\n    $('#history-drawer').classList.toggle('closed');\n    renderHistory();\n  });\n  $('#history-close').addEventListener('click', () => $('#history-drawer').classList.add('closed'));\n\n  // ---- tabs ----\n  $$('.tab').forEach(tab => tab.addEventListener('click', () => {\n    $$('.tab').forEach(t => { t.classList.toggle('active', t === tab); t.setAttribute('aria-selected', String(t === tab)); });\n    const isCode = tab.dataset.tab === 'code';\n    $('#code-wrap').classList.toggle('hidden', !isCode);\n    configEl.classList.toggle('hidden', isCode);\n    if (isCode) codeEl.focus(); else configEl.focus();\n  }));\n\n  // ---- samples ----\n  const samplesEl = $('#samples');\n  for (const name of Object.keys(SAMPLES)) {\n    const option = document.createElement('option');\n    option.value = name;\n    option.textContent = name;\n    samplesEl.appendChild(option);\n  }\n  samplesEl.addEventListener('change', () => {\n    const value = samplesEl.value;\n    if (value && SAMPLES[value]) {\n      codeEl.value = SAMPLES[value];\n      syncGutter();\n      render();\n      trace('UI', 'sample.load', { name: value });\n    }\n    samplesEl.value = '';\n  });\n\n  // ---- theme / look / mode ----\n  $('#theme-select').addEventListener('change', event => {\n    theme = event.target.value;\n    render();\n  });\n  $('#look-select').addEventListener('change', event => {\n    look = event.target.value;\n    render();\n  });\n  $('#btn-theme').addEventListener('click', () => {\n    mode = mode === 'dark' ? 'light' : 'dark';\n    applyMode();\n    render();\n  });\n\n  function applyMode() {\n    document.documentElement.classList.toggle('dark', mode === 'dark');\n    preview.classList.toggle('grid-bg-light', grid && mode === 'light');\n    preview.classList.toggle('grid-bg-dark', grid && mode === 'dark');\n  }\n\n  // ---- toolbar actions ----\n  $('#btn-format').addEventListener('click', () => {\n    codeEl.value = codeEl.value.split('\\n').map(line => line.replace(/\\s+$/, '')).join('\\n').replace(/\\n{3,}/g, '\\n\\n').trim() + '\\n';\n    syncGutter();\n    render();\n  });\n  $('#btn-copy').addEventListener('click', () => copyText(codeEl.value));\n  codeEl.addEventListener('input', () => { syncGutter(); scheduleRender(); });\n  codeEl.addEventListener('scroll', () => { gutter.scrollTop = codeEl.scrollTop; });\n  configEl.addEventListener('input', scheduleRender);\n  codeEl.addEventListener('keydown', event => {\n    if (event.key === 'Tab') {\n      event.preventDefault();\n      const start = codeEl.selectionStart;\n      const end = codeEl.selectionEnd;\n      codeEl.setRangeText('  ', start, end, 'end');\n      syncGutter();\n      scheduleRender();\n    }\n  });\n\n  let renderTimer = null;\n  function scheduleRender() {\n    clearTimeout(renderTimer);\n    renderTimer = setTimeout(render, 220);\n  }\n\n  // ---- embed ----\n  function serializeState() {\n    const json = JSON.stringify(currentState());\n    const bytes = new TextEncoder().encode(json);\n    let binary = '';\n    for (const byte of bytes) binary += String.fromCharCode(byte);\n    return 'base64:' + btoa(binary);\n  }\n\n  function appBase() {\n    return (location.origin && location.origin !== 'null') ? location.origin : 'https://mermaid.live';\n  }\n\n  function embedUrl() {\n    const params = new URLSearchParams();\n    params.set('theme', theme);\n    params.set('look', look);\n    params.set('mode', mode);\n    if (!$('#embed-controls').checked) params.set('controls', '0');\n    if (!$('#embed-grid').checked) params.set('grid', '0');\n    if ($('#embed-panzoom').checked) {\n      params.set('pan', `${Math.round(pan.x)},${Math.round(pan.y)}`);\n      params.set('zoom', zoom.toFixed(3));\n    }\n    return `${appBase().replace(/\\/$/, '')}/embed?${params}#${serializeState()}`;\n  }\n\n  function viewUrl() {\n    return `${appBase().replace(/\\/$/, '')}/view#${serializeState()}`;\n  }\n\n  $('#btn-embed').addEventListener('click', () => {\n    $('#embed-modal').classList.remove('hidden');\n    $('#embed-url').value = embedUrl();\n    trace('UI', 'embed.url.create', { length: $('#embed-url').value.length });\n  });\n  $('#embed-close').addEventListener('click', () => $('#embed-modal').classList.add('hidden'));\n  $('#embed-modal').addEventListener('click', event => {\n    if (event.target === $('#embed-modal')) $('#embed-modal').classList.add('hidden');\n  });\n  for (const id of ['embed-controls', 'embed-grid', 'embed-panzoom']) {\n    $('#' + id).addEventListener('change', () => { $('#embed-url').value = embedUrl(); });\n  }\n  $('#embed-copy').addEventListener('click', () => copyText($('#embed-url').value));\n  $('#embed-view').addEventListener('click', () => copyText(viewUrl()));\n\n  async function copyText(text) {\n    try {\n      await navigator.clipboard.writeText(text);\n      toast('Copied to clipboard');\n    } catch {\n      const area = document.createElement('textarea');\n      area.value = text;\n      area.style.position = 'fixed';\n      area.style.left = '-9999px';\n      document.body.appendChild(area);\n      area.select();\n      document.execCommand('copy');\n      area.remove();\n      toast('Copied to clipboard');\n    }\n    trace('CLIPBOARD', 'navigator.clipboard.writeText', { length: text.length });\n  }\n\n  // ---- gist ----\n  $('#btn-gist').addEventListener('click', async () => {\n    const input = prompt('GitHub Gist URL');\n    if (!input) return;\n    const match = input.match(/gist\\.github\\.com\\/(?:[^/]+\\/)?([a-f0-9]+)/i) || input.match(/api\\.github\\.com\\/gists\\/([a-f0-9]+)/i);\n    if (!match) { toast('Invalid gist URL'); return; }\n    const api = `https://api.github.com/gists/${match[1]}`;\n    trace('GET', api);\n    try {\n      const response = await fetch(api);\n      if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);\n      const json = await response.json();\n      const file = json.files['code.mmd'] || Object.values(json.files)[0];\n      let code = file.content;\n      if (file.truncated && file.raw_url) {\n        trace('GET', file.raw_url);\n        code = await (await fetch(file.raw_url)).text();\n      }\n      codeEl.value = code;\n      configEl.value = json.files['config.json'] ? json.files['config.json'].content : '{}';\n      syncGutter();\n      render();\n      toast(`Loaded gist ${match[1]}`);\n    } catch (e) {\n      toast(`Gist load failed: ${e.message}`);\n      trace('ERROR', api, e.message);\n    }\n  });\n\n  // ---- trace drawer ----\n  $('#btn-trace').addEventListener('click', () => $('#trace-drawer').classList.toggle('closed'));\n  $('#trace-close').addEventListener('click', () => $('#trace-drawer').classList.add('closed'));\n\n  // ---- keyboard shortcuts ----\n  document.addEventListener('keydown', event => {\n    const mod = event.ctrlKey || event.metaKey;\n    if (!mod) return;\n    if (event.key === 'f') { event.preventDefault(); document.querySelector('.tab[data-tab=\"code\"]').click(); codeEl.focus(); }\n    if (event.key === 's') { event.preventDefault(); saveHistory('manual'); }\n  });\n\n  // ---- boot ----\n  codeEl.value = state.code;\n  configEl.value = state.mermaid ?? '{}';\n  $('#theme-select').value = theme;\n  $('#look-select').value = look;\n  syncGutter();\n  applyMode();\n  render();\n  renderHistory();\n  trace('INIT', 'Loaded editor state from localStorage(codeStore)', { keys: Object.keys(state) });\n})();\n</script>\n</body>\n</html>",
+    "usage": {
+      "promptTokens": 1879185,
+      "completionTokens": 62767,
+      "reasoningTokens": 29622,
+      "cachedTokens": 0,
+      "totalTokens": 1941952,
+      "latencyMs": 889474,
+      "model": "subq-savant-1.4"
+    }
+  }
+}

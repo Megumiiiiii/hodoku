@@ -13,6 +13,30 @@
       "file": "/showcase/6b6d325eaead.json"
     },
     {
+      "id": "1ce0e2f488d9",
+      "label": "mermaid.live (Web SPA)",
+      "createdAt": "2026-12-17T09:50:41.013Z",
+      "promptTokens": 1879185,
+      "endpoints": 15,
+      "symbols": 6,
+      "verificationRate": 91.7,
+      "hasLiveApp": true,
+      "rebuiltFiles": 10,
+      "file": "/showcase/1ce0e2f488d9.json"
+    },
+    {
+      "id": "0609d3e21ffd",
+      "label": "Discord Desktop (app.asar + core.asar)",
+      "createdAt": "2026-12-17T09:50:36.219Z",
+      "promptTokens": 1818994,
+      "endpoints": 14,
+      "symbols": 7,
+      "verificationRate": 100,
+      "hasLiveApp": true,
+      "rebuiltFiles": 11,
+      "file": "/showcase/0609d3e21ffd.json"
+    },
+    {
       "id": "e0597daea09b",
       "label": "Hermes_Agent_P_ai.nousresearch.hermes.mobile_V_v1.0.0.apk",
       "createdAt": "2026-12-17T04:25:04.591Z",

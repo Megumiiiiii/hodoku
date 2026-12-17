@@ -1,0 +1,870 @@
+{
+  "id": "0609d3e21ffd",
+  "bundle": {
+    "id": "0609d3e21ffd",
+    "label": "2 uploaded files",
+    "inputType": "upload",
+    "createdAt": "2026-12-17T09:50:36.219Z",
+    "totalBytes": 5929973,
+    "estimatedTokens": 1853121,
+    "truncated": false,
+    "artifacts": [
+      {
+        "id": "chunk-1",
+        "name": "bundle.js",
+        "source": "app.asar!/bundle.js",
+        "kind": "electron-asar",
+        "bytes": 3822768,
+        "estimatedTokens": 1194615,
+        "minifiedScore": 0.2,
+        "preview": "(()=>{var leafPrototypes,getProto,__webpack_modules__={24836(module1,__unused_rspack_exports,__webpack_require__){var map={\"./\":\"34295\",\"./darwin\":\"58888\",\"./darwin.js\":\"58888\",\"./index\":\"34295\",\"./index.js\":\"34295\",\"./linux\":\"35845\",\"./linux.js\":\"35845\",\"./win32\":\"40816\",\"./win32.js\":\"40816\"};function __rspack_context"
+      },
+      {
+        "id": "chunk-2",
+        "name": "data/quotes_copy.json",
+        "source": "app.asar!/data/quotes_copy.json",
+        "kind": "electron-asar",
+        "bytes": 410,
+        "estimatedTokens": 129,
+        "minifiedScore": 0.2,
+        "preview": "[\n  \"Upsorbing the Contents\",\n  \"Additive Parsing the Load\",\n  \"Commence Monosaturated Goodening\",\n  \"Kick Off the Multi-Core Widening\",\n  \"Bastening the Game Turkey\",\n  \"Abstracting the Rummage Disc\",\n  \"Undecerealenizing the Process\",\n  \"Postrefragmenting the Widget Layer\",\n  \"Satisfying the Constraints\",\n  \"Abnorama"
+      },
+      {
+        "id": "chunk-3",
+        "name": "package.json",
+        "source": "app.asar!/package.json",
+        "kind": "electron-asar",
+        "bytes": 678,
+        "estimatedTokens": 212,
+        "minifiedScore": 0.2,
+        "preview": "{\r\n    \"name\": \"discord\",\r\n    \"license\": \"UNLICENSED\",\r\n    \"description\": \"Discord Client for Desktop - Bootstrapper\",\r\n    \"main\": \"bundle.js\",\r\n    \"private\": true,\r\n    \"scripts\": {\r\n        \"eslint\": \"eslint . --ext .ts,.tsx --color --quiet\",\r\n        \"prettier\": \"prettier --write .\",\r\n        \"tsc\": \"tsc --prett"
+      },
+      {
+        "id": "chunk-4",
+        "name": "splash/index.css",
+        "source": "app.asar!/splash/index.css",
+        "kind": "electron-asar",
+        "bytes": 3178,
+        "estimatedTokens": 994,
+        "minifiedScore": 0.2,
+        "preview": ":root {\n  --primary-font: 'gg sans', 'Helvetica Neue', Helvetica, Arial, 'Lucida Grande', sans-serif;\n  --monospace-font: Menlo, Consolas, Monaco, monospace;\n  --brand-purple: #5865f2;\n  --hint-purple: #bbc0fb;\n  --dark-purple: #4e59e0;\n\n  --status-red: #ed4245;\n  --status-green: #3ba55c;\n  --status-yellow: #fee75c;\n  "
+      },
+      {
+        "id": "chunk-5",
+        "name": "splash/index.html",
+        "source": "app.asar!/splash/index.html",
+        "kind": "electron-asar",
+        "bytes": 198,
+        "estimatedTokens": 62,
+        "minifiedScore": 0.2,
+        "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\" />\n  <title>Discord Updater</title>\n  <link rel=\"stylesheet\" href=\"index.css\" />\n</head>\n<body>\n  <div id=\"splash-mount\"></div>\n</body>\n</html>\n"
+      },
+      {
+        "id": "chunk-6",
+        "name": "splashScreenPreload.js",
+        "source": "app.asar!/splashScreenPreload.js",
+        "kind": "electron-asar",
+        "bytes": 9110,
+        "estimatedTokens": 2847,
+        "minifiedScore": 0.2,
+        "preview": "(()=>{\"use strict\";var __webpack_modules__={73729(__unused_rspack_module,exports){Object.defineProperty(exports,\"__esModule\",{value:!0}),exports.SplashUpdateProgress=void 0,exports.getStatusText=function(state){switch(state.status){case\"installing-updates\":case\"downloading-updates\":{let active=function(state){let{downl"
+      },
+      {
+        "id": "chunk-7",
+        "name": "bundle.js",
+        "source": "core.asar!/bundle.js",
+        "kind": "electron-asar",
+        "bytes": 493527,
+        "estimatedTokens": 154228,
+        "minifiedScore": 0.2,
+        "preview": "(()=>{var __webpack_modules__={71783(module1,__unused_rspack_exports,__webpack_require__){var map={\"./\":\"3122\",\"./darwin\":\"41595\",\"./darwin.js\":\"41595\",\"./index\":\"3122\",\"./index.js\":\"3122\",\"./linux\":\"54520\",\"./linux.js\":\"54520\",\"./win32\":\"54537\",\"./win32.js\":\"54537\"};function __rspack_context(req){return __webpack_requ"
+      },
+      {
+        "id": "chunk-8",
+        "name": "frameViewPreload.js",
+        "source": "core.asar!/frameViewPreload.js",
+        "kind": "electron-asar",
+        "bytes": 22896,
+        "estimatedTokens": 7155,
+        "minifiedScore": 0.2,
+        "preview": "(()=>{\"use strict\";var __webpack_modules__={95347(__unused_rspack_module,exports,__webpack_require__){var __importDefault=this&&this.__importDefault||function(mod){return mod&&mod.__esModule?mod:{default:mod}};Object.defineProperty(exports,\"__esModule\",{value:!0}),exports.DiscordIPC=exports.IPCEvents=void 0;let electro"
+      },
+      {
+        "id": "chunk-9",
+        "name": "mainScreenPreload.js",
+        "source": "core.asar!/mainScreenPreload.js",
+        "kind": "electron-asar",
+        "bytes": 1575847,
+        "estimatedTokens": 492453,
+        "minifiedScore": 0.2,
+        "preview": "(()=>{var __webpack_modules__={95347(__unused_rspack_module,exports,__webpack_require__){\"use strict\";var __importDefault=this&&this.__importDefault||function(mod){return mod&&mod.__esModule?mod:{default:mod}};Object.defineProperty(exports,\"__esModule\",{value:!0}),exports.DiscordIPC=exports.IPCEvents=void 0;let electro"
+      },
+      {
+        "id": "chunk-10",
+        "name": "package.json",
+        "source": "core.asar!/package.json",
+        "kind": "electron-asar",
+        "bytes": 1361,
+        "estimatedTokens": 426,
+        "minifiedScore": 0.2,
+        "preview": "{\r\n    \"name\": \"discord_desktop_core\",\r\n    \"license\": \"UNLICENSED\",\r\n    \"description\": \"Discord Client for Desktop - Core App\",\r\n    \"main\": \"bundle.js\",\r\n    \"private\": true,\r\n    \"scripts\": {\r\n        \"eslint\": \"eslint . --ext .ts,.tsx --color --quiet\",\r\n        \"prettier\": \"prettier --write .\",\r\n        \"tsc\": \"ts"
+      }
+    ]
+  },
+  "summary": {
+    "appName": "Discord Desktop (Electron host + core)",
+    "overview": "Discord's Electron desktop host: a bootstrapper (bundle.js) launches a splash updater window, drives the native updater, then starts the main window pointing at the Discord web app. The core bundle implements the privileged main-process surface (tray, notifications, clips, frame views/debugger, native modules) and the preload bridges that expose a narrow DiscordNative API to the renderer.",
+    "detectedStack": [
+      "Electron 44.9.3",
+      "Rspack/Webpack module runtime",
+      "Preact-style JSX runtime",
+      "Sentry JavaScript SDK 10.75.0",
+      "@sentry/electron 7.20.2",
+      "electron-log 5.2.0",
+      "OpenTelemetry API",
+      "yauzl",
+      "unbzip2-stream",
+      "lodash 4.17.21",
+      "request 2.88.0"
+    ],
+    "authMechanism": "The host does no user authentication; the web app at WEBAPP_ENDPOINT owns login. Host trust boundaries are a buildOverride session cookie, a hardcoded allowlist for renderer-settable settings and Chromium switches, a signature-verified staff dev-tools bundle (embedded Ed25519 public key), and native-module loading restricted to whitelisted names through a constrained module resolver.",
+    "stateManagement": "Main-process singleton modules backed by a JSON settings store (settings.json) with an mtime-guarded save; IPC events fan out to windows. Renderer state uses Preact hooks, while updater state lives in the native updater plus SplashUpdateProgress.",
+    "minifiedDensityNote": "The 3.8 MB bundle inlines hundreds of vendor modules under numeric ids with one-letter locals; platform dispatch maps, dynamic requires, IPC channel strings, and duplicated Sentry/OTel runtimes can only be disambiguated by tracing distant module ids and repeated exports across the same file."
+  },
+  "architecture": {
+    "nodes": [
+      {
+        "id": "n1",
+        "label": "Bootstrap entry",
+        "kind": "entry",
+        "description": "bundle.js index module selects app vs overlay-host mode, initializes Electron, paths, settings, crash reporting, GPU switches, and starts the core module.",
+        "sourceFile": "bundle.js"
+      },
+      {
+        "id": "n2",
+        "label": "Splash updater window",
+        "kind": "module",
+        "description": "Creates the frameless 300x300 splash BrowserWindow, renders updater state, retries updates with backoff, and fails open to the main app.",
+        "sourceFile": "bundle.js"
+      },
+      {
+        "id": "n3",
+        "label": "Native updater",
+        "kind": "external",
+        "description": "updater.node exposed through the Updater class: updateToLatest, installModule, queryCurrentVersions, commitModules, relaunch/quitAndInstall.",
+        "sourceFile": "bundle.js"
+      },
+      {
+        "id": "n4",
+        "label": "Core host IPC",
+        "kind": "api",
+        "description": "DiscordIPC.main handlers for app, clipboard, window, power, notifications, settings, spellcheck, clips, frame views, and native modules.",
+        "sourceFile": "bundle.js"
+      },
+      {
+        "id": "n5",
+        "label": "Renderer preload bridge",
+        "kind": "module",
+        "description": "Context-isolated preload exposing DiscordNative backed by ipcRenderer invoke/send/sendSync wrappers.",
+        "sourceFile": "mainScreenPreload.js"
+      },
+      {
+        "id": "n6",
+        "label": "Frame view + debugger",
+        "kind": "module",
+        "description": "WebContentsView-based activity frame hosting, CDP debugger relay, shell iframe, input forwarding, and capture.",
+        "sourceFile": "bundle.js"
+      },
+      {
+        "id": "n7",
+        "label": "Native module loader",
+        "kind": "module",
+        "description": "Restricts native module resolution to configured global paths and exposes committed module paths from the updater.",
+        "sourceFile": "mainScreenPreload.js"
+      },
+      {
+        "id": "n8",
+        "label": "Sentry crash reporting",
+        "kind": "state",
+        "description": "Crashpad/minidump ingestion, code-integrity parsing, Sentry envelopes, and blackbox logs shared by main and renderer.",
+        "sourceFile": "bundle.js"
+      },
+      {
+        "id": "n9",
+        "label": "Clips service",
+        "kind": "api",
+        "description": "Verifies Discord-authored MP4 UUID boxes and JPEG comments, serves disclip:// clips with Range support, moves/deletes clips, and renders montage recipes.",
+        "sourceFile": "bundle.js"
+      },
+      {
+        "id": "n10",
+        "label": "Settings store",
+        "kind": "storage",
+        "description": "JSON settings file under userData with obsolete-key cleanup and external-modification detection.",
+        "sourceFile": "bundle.js"
+      },
+      {
+        "id": "n11",
+        "label": "Web app",
+        "kind": "external",
+        "description": "The Discord web application loaded at WEBAPP_ENDPOINT/app (or /conference-mode), represented in the host only by navigation and permission rules.",
+        "sourceFile": "bundle.js"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "splashScreen.initSplash / update()"
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "updateToLatestWithOptions + progress callbacks"
+      },
+      {
+        "from": "n2",
+        "to": "n1",
+        "label": "APP_SHOULD_LAUNCH / APP_SHOULD_SHOW events"
+      },
+      {
+        "from": "n1",
+        "to": "n4",
+        "label": "core.startup(bootstrapModules)"
+      },
+      {
+        "from": "n4",
+        "to": "n5",
+        "label": "ipcMain handlers consumed by preload"
+      },
+      {
+        "from": "n5",
+        "to": "n11",
+        "label": "DiscordNative exposed to web app"
+      },
+      {
+        "from": "n4",
+        "to": "n6",
+        "label": "frame view / frame debugger IPC"
+      },
+      {
+        "from": "n4",
+        "to": "n7",
+        "label": "NATIVE_MODULES_GET_PATHS / GET_MODULE_PATH"
+      },
+      {
+        "from": "n4",
+        "to": "n9",
+        "label": "LOAD_CLIP / MOVE_CLIP / RENDER_MONTAGE_RECIPE"
+      },
+      {
+        "from": "n4",
+        "to": "n10",
+        "label": "SETTINGS_GET / SETTINGS_SET"
+      },
+      {
+        "from": "n8",
+        "to": "n4",
+        "label": "crash metadata and minidump reports"
+      },
+      {
+        "from": "n3",
+        "to": "n7",
+        "label": "committedModulePaths feed native module search paths"
+      }
+    ]
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api",
+      "baseUrl": "https://discord.com",
+      "summary": "Discord API origin used by the host and web app.",
+      "auth": "Unknown",
+      "requestShape": "{}",
+      "responseShape": "unknown",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "https://discord.com/api",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 3100,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "baseUrl": "https://updates.discord.com/",
+      "summary": "Native updater repository endpoint used for manifests and packages.",
+      "auth": "Unknown",
+      "requestShape": "{}",
+      "responseShape": "updater manifest",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "https://updates.discord.com/",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 3192,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "/app",
+      "baseUrl": "https://discord.com",
+      "summary": "Main web application path; /conference-mode is the alternate path when conference mode is enabled.",
+      "auth": "Cookie / web session",
+      "requestShape": "{}",
+      "responseShape": "text/html web app",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "exports.WEBAPP_PATHS={APP:\"/app\",CONFERENCE_MODE:\"/conference-mode\"}",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 2591,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "/popout",
+      "baseUrl": "https://discord.com",
+      "summary": "Internal shell page loaded inside FrameView WebContentsViews for embedded activities.",
+      "auth": "web session",
+      "requestShape": "{}",
+      "responseShape": "text/html shell",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "function shellUrlOf(current){return new URL(\"/popout\",current.webappOrigin).href}",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 89344,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "/assets/content/{path}",
+      "baseUrl": "https://cdn.discordapp.com",
+      "summary": "CDN location for ML model files and clips assets.",
+      "auth": "None",
+      "requestShape": "{ path: string }",
+      "responseShape": "binary asset",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "https://cdn.discordapp.com/assets/content",
+      "verified": true,
+      "matchedFile": "mainScreenPreload.js",
+      "matchedOffset": 36697,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "/__development/staff_dev_tools/version",
+      "baseUrl": "https://discord.com",
+      "summary": "Fetches signed staff dev-tools bundle version metadata using the stored auth token.",
+      "auth": "Bearer token from Local Storage",
+      "requestShape": "{}",
+      "responseShape": "{ version: string; hash: string; signature: string }",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "\"/__development/staff_dev_tools/version\"",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 238213,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "/__development/staff_dev_tools/module",
+      "baseUrl": "https://discord.com",
+      "summary": "Downloads the staff dev-tools zip for a hash, then verifies SHA-256 and Ed25519 signature before loading.",
+      "auth": "Bearer token from Local Storage",
+      "requestShape": "{ hash: string }",
+      "responseShape": "application/zip",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "/__development/staff_dev_tools/module?hash=",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 238857,
+      "foundInRag64k": false
+    },
+    {
+      "method": "POST",
+      "path": "/api/{projectId}/envelope/",
+      "baseUrl": "https://o64374.ingest.sentry.io",
+      "summary": "Sentry envelope ingestion for errors, sessions, logs, metrics, and spans emitted by the host.",
+      "auth": "DSN public key",
+      "requestShape": "Sentry envelope",
+      "responseShape": "{}",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "getBaseApiEndpoint(dsn)}${dsn.projectId}/envelope/?",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 478826,
+      "foundInRag64k": false
+    },
+    {
+      "method": "POST",
+      "path": "/api/{projectId}/minidump/",
+      "baseUrl": "https://o64374.ingest.sentry.io",
+      "summary": "Sentry minidump upload for Discord hook crashes.",
+      "auth": "DSN public key",
+      "requestShape": "multipart/form-data minidump",
+      "responseShape": "{}",
+      "sourceFile": "mainScreenPreload.js",
+      "evidenceQuote": "o64374.ingest.sentry.io/api/4505053715759104/minidump/",
+      "verified": true,
+      "matchedFile": "mainScreenPreload.js",
+      "matchedOffset": 26498,
+      "foundInRag64k": false
+    },
+    {
+      "method": "POST",
+      "path": "/stream",
+      "baseUrl": "http://localhost:8969",
+      "summary": "Spotlight sidecar stream receiving serialized Sentry envelopes in development.",
+      "auth": "None",
+      "requestShape": "Sentry envelope",
+      "responseShape": "{}",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "http://localhost:8969/stream",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 401739,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "/libopenh264-2.7.0-linux64.8.so.bz2",
+      "baseUrl": "https://ciscobinary.openh264.org",
+      "summary": "Pinned OpenH264 binary archive, verified by SHA-256 before use.",
+      "auth": "None",
+      "requestShape": "{}",
+      "responseShape": "application/x-bzip2",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "https://ciscobinary.openh264.org/libopenh264-2.7.0-linux64.8.so.bz2",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 56585,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "/liveclientdata/{endpoint}",
+      "baseUrl": "https://127.0.0.1:2999",
+      "summary": "League of Legends local Live Client Data API queried with the bundled Riot root CA.",
+      "auth": "None",
+      "requestShape": "{ endpoint: string; riotId?: string; eventID?: string }",
+      "responseShape": "JSON",
+      "sourceFile": "mainScreenPreload.js",
+      "evidenceQuote": "https://127.0.0.1:2999/liveclientdata/",
+      "verified": true,
+      "matchedFile": "mainScreenPreload.js",
+      "matchedOffset": 103447,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "disclip://{host}/{path}",
+      "baseUrl": "disclip:",
+      "summary": "Custom protocol serving verified Discord clips with HTTP Range support.",
+      "auth": "None",
+      "requestShape": "{ path: string }",
+      "responseShape": "video/mp4 with Range",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "exports.DISCORD_CLIP_PROTOCOL=\"disclip\"",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 120240,
+      "foundInRag64k": false
+    },
+    {
+      "method": "GET",
+      "path": "/{sdkVersion}/{bundle}.min.js",
+      "baseUrl": "https://browser.sentry-cdn.com",
+      "summary": "Lazy-loads optional Sentry integrations (replay, feedback, profiling, AI instrumentation).",
+      "auth": "None",
+      "requestShape": "{}",
+      "responseShape": "text/javascript",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "baseURL=client?.getOptions()?.cdnBaseUrl||\"https://browser.sentry-cdn.com\"",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 477365,
+      "foundInRag64k": false
+    }
+  ],
+  "symbols": [
+    {
+      "minifiedSymbol": "function __rspack_context(req)",
+      "semanticName": "platformModuleResolver",
+      "role": "Resolves a relative platform module request through a numeric-id map, used for auto-start, first-run, menu, and shell-link modules.",
+      "sourceFile": "bundle.js",
+      "connectedFiles": [
+        "bundle.js"
+      ],
+      "minifiedSnippet": "function __rspack_context(req){return __webpack_require__(__rspack_context_resolve(req))}",
+      "reconstructedCode": "const platformModules = {\n  './': '34295', './darwin': '58888', './linux': '35845', './win32': '40816',\n} as const;\n\nfunction resolvePlatformModule(request: keyof typeof platformModules): string {\n  const id = platformModules[request];\n  if (!id) {\n    const error = new Error(`Cannot find module '${request}'`) as Error & { code: string };\n    error.code = 'MODULE_NOT_FOUND';\n    throw error;\n  }\n  return id;\n}\n\nexport const platformRequire = (request: string) => __webpack_require__(resolvePlatformModule(request));",
+      "whyLongContextNeeded": "The map lives at the top of module 24836 while the call site is in module 34295 far below, so only whole-bundle visibility ties `process.platform` dispatch to the Linux .desktop autostart implementation.",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 295,
+      "foundInRag64k": false
+    },
+    {
+      "minifiedSymbol": "function __webpack_require__(moduleId)",
+      "semanticName": "moduleCacheLoader",
+      "role": "The runtime's CommonJS loader: returns cached module exports or executes the module factory and caches its exports.",
+      "sourceFile": "bundle.js",
+      "connectedFiles": [
+        "bundle.js"
+      ],
+      "minifiedSnippet": "function __webpack_require__(moduleId){var cachedModule=__webpack_module_cache__[moduleId];if(void 0!==cachedModule)return cachedModule.exports;",
+      "reconstructedCode": "interface ModuleRecord { id: number; loaded: boolean; exports: unknown }\nconst cache = new Map<number, ModuleRecord>();\n\nexport function requireModule(id: number): unknown {\n  const cached = cache.get(id);\n  if (cached) return cached.exports;\n  const record: ModuleRecord = { id, loaded: false, exports: {} };\n  cache.set(id, record);\n  factories.get(id)!.call(record.exports, record, record.exports, requireModule);\n  record.loaded = true;\n  return record.exports;\n}",
+      "whyLongContextNeeded": "Hundreds of numeric module ids reference each other; understanding any one subsystem requires following the cache and factory indirection across the entire bundle.",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 3820429,
+      "foundInRag64k": false
+    },
+    {
+      "minifiedSymbol": "__webpack_require__.t",
+      "semanticName": "esModuleInteropNamespace",
+      "role": "Builds a namespace object for dynamic imports and ESM/CJS interop, preserving default and named getters.",
+      "sourceFile": "bundle.js",
+      "connectedFiles": [
+        "bundle.js"
+      ],
+      "minifiedSnippet": "__webpack_require__.t=function(value,mode){if(1&mode&&(value=this(value)),8&mode||\"object\"==typeof value&&value&&(4&mode&&value.__esModule",
+      "reconstructedCode": "function interopNamespace(value: any, mode: number) {\n  if (mode & 1) value = this(value);\n  if (!(mode & 8) && value && (value.__esModule || (mode & 16 && typeof value.then === 'function'))) {\n    return value;\n  }\n  const namespace: Record<string, () => unknown> = {};\n  let current = mode & 2 ? value : value;\n  while (current && !leafPrototypes.includes(current)) {\n    for (const key of Object.getOwnPropertyNames(current)) namespace[key] = () => value[key];\n    current = Object.getPrototypeOf(current);\n  }\n  namespace.default = () => value;\n  return namespace;\n}",
+      "whyLongContextNeeded": "The generated code is called as `__webpack_require__.t.bind(__webpack_require__, 86592, 23)` inside a base64 worker and as dynamic imports elsewhere; recognizing it as interop requires seeing both the helper and its distant call sites.",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 3821080,
+      "foundInRag64k": false
+    },
+    {
+      "minifiedSymbol": "DiscordIPC.main.handle",
+      "semanticName": "ipcMainHandlerRegistration",
+      "role": "Registers a main-process IPC handler under a channel, forwarding variadic arguments to a listener.",
+      "sourceFile": "bundle.js",
+      "connectedFiles": [
+        "bundle.js",
+        "mainScreenPreload.js",
+        "frameViewPreload.js"
+      ],
+      "minifiedSnippet": "static handle(channel,listener){return electron_1.default.ipcMain.handle(channel,(...args)=>listener.apply(this,args))}",
+      "reconstructedCode": "type Listener = (...args: unknown[]) => unknown;\n\nexport const DiscordIPC = {\n  main: {\n    on(channel: string, listener: Listener) {\n      ipcMain.on(channel, (...args) => listener.apply(this, args));\n    },\n    handle(channel: string, listener: Listener) {\n      return ipcMain.handle(channel, (...args) => listener.apply(this, args));\n    },\n  },\n};",
+      "whyLongContextNeeded": "The same wrapper is duplicated in main, preload, and frame-view preload bundles; matching identical method bodies across files reveals which channels are bridged and which are invoked.",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 158746,
+      "foundInRag64k": false
+    },
+    {
+      "minifiedSymbol": "exports.getDiscordIPCEvent",
+      "semanticName": "ipcChannelPrefixNormalizer",
+      "role": "Ensures every IPC channel is prefixed with DISCORD_ exactly once.",
+      "sourceFile": "bundle.js",
+      "connectedFiles": [
+        "bundle.js",
+        "mainScreenPreload.js",
+        "frameViewPreload.js"
+      ],
+      "minifiedSnippet": "exports.getDiscordIPCEvent=function(ev){return discordPrefixRegex.test(ev)?ev:`DISCORD_${ev}`}",
+      "reconstructedCode": "const DISCORD_PREFIX = /^DISCORD_/;\n\nexport function getDiscordIPCEvent(channel: string): string {\n  return DISCORD_PREFIX.test(channel) ? channel : `DISCORD_${channel}`;\n}\n\nexport type DiscordIPCEvent = `DISCORD_${string}`;",
+      "whyLongContextNeeded": "IPCEvents constants sometimes already include DISCORD_ and sometimes do not; the normalizer plus both call styles across preload and main files resolve the duplication.",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 159451,
+      "foundInRag64k": false
+    },
+    {
+      "minifiedSymbol": "class SplashUpdateProgress",
+      "semanticName": "splashUpdateProgressAggregator",
+      "role": "Aggregates host/module download and install task progress into weighted totals for the splash progress bar.",
+      "sourceFile": "splashScreenPreload.js",
+      "connectedFiles": [
+        "splashScreenPreload.js",
+        "bundle.js"
+      ],
+      "minifiedSnippet": "class SplashUpdateProgress{downloads=new TaskProgress;installs=new TaskProgress;downloadTotals=new PhaseTotals;installTotals=new PhaseTotals;record(progress){",
+      "reconstructedCode": "export class SplashUpdateProgress {\n  downloads = new TaskProgress();\n  installs = new TaskProgress();\n  downloadTotals = new PhaseTotals();\n  installTotals = new PhaseTotals();\n\n  record(progress: TaskProgressMessage): void {\n    const download = progress.task.HostDownload ?? progress.task.ModuleDownload;\n    const install = progress.task.HostInstall ?? progress.task.ModuleInstall;\n    if (download) this.downloads.record(progress, download);\n    if (install) this.installs.record(progress, install);\n  }\n\n  snapshot(): SplashSnapshot {\n    const keys = new Set([...this.downloads.tasks.keys(), ...this.installs.tasks.keys()]);\n    const sizes = new Map([...keys].map((key) => [key, this.downloads.tasks.get(key)?.packageSize ?? this.installs.tasks.get(key)?.packageSize]));\n    const useSizes = [...sizes.values()].every((size) => size != null && Number.isFinite(size) && size > 0);\n    let totalWeight = 0, downloadPercent = 0, installPercent = 0, downloaded = 0, installed = 0, pendingDownloads = 0;\n    for (const key of keys) {\n      const weight = useSizes ? sizes.get(key) ?? 1 : 1;\n      totalWeight += weight;\n      const download = this.downloads.tasks.get(key);\n      const install = this.installs.tasks.get(key);\n      downloadPercent += Math.max(download?.percent ?? 0, install?.percent ?? 0) * weight;\n      installPercent += (install?.percent ?? 0) * weight;\n      const isDownloaded = download != null ? download.complete : install?.started === true;\n      if (isDownloaded) downloaded++;\n      if (download != null && !download.complete) pendingDownloads++;\n      if (install != null ? install.complete : isDownloaded) installed++;\n    }\n    const total = keys.size;\n    return {\n      downloads: this.downloadTotals.snapshot(totalWeight > 0 ? downloadPercent / totalWeight : 0, downloaded, total, this.downloads.started || downloaded > 0, total > 0 && pendingDownloads === 0),\n      installs: this.installTotals.snapshot(totalWeight > 0 ? installPercent / totalWeight : 0, installed, total, this.installs.started),\n    };\n  }\n}",
+      "whyLongContextNeeded": "The aggregator is duplicated between the splash preload and the main bundle; the meaning of `back` vs `front` fills only becomes clear when paired with the CSS `.complete.buffered` rule and the updater TaskProgress message shape.",
+      "verified": true,
+      "matchedFile": "splashScreenPreload.js",
+      "matchedOffset": 2345,
+      "foundInRag64k": false
+    },
+    {
+      "minifiedSymbol": "module1.exports=__webpack_require__(71804)(\"./\"+process.platform)",
+      "semanticName": "firstRunPlatformDispatch",
+      "role": "Selects the platform implementation of first-run tasks, which on Windows updates shortcuts and registers the Discord protocol.",
+      "sourceFile": "bundle.js",
+      "connectedFiles": [
+        "bundle.js"
+      ],
+      "minifiedSnippet": "module1.exports=__webpack_require__(71804)(\"./\"+process.platform)",
+      "reconstructedCode": "const firstRun = requirePlatformModule('./' + process.platform);\n\nexport function performFirstRunTasks(updater: Updater): Promise<void> {\n  return firstRun.performFirstRunTasks(updater);\n}",
+      "whyLongContextNeeded": "The exported function is a one-line dispatch, while the actual shortcut/protocol logic is in module 57254 elsewhere in the bundle.",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 41687,
+      "foundInRag64k": false
+    }
+  ],
+  "hiddenSurfaces": [
+    {
+      "category": "feature-flag",
+      "name": "buildOverride cookie",
+      "severity": "medium",
+      "description": "A buildOverride session cookie is decoded client-side (JWT payload) to display a build override id, and can be cleared through IPC. It can steer the client to a non-default build.",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "BUILD_OVERRIDE_COOKIE_NAME=\"buildOverride\"",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 29788,
+      "foundInRag64k": false
+    },
+    {
+      "category": "secret-pattern",
+      "name": "Staff dev-tools signed module key",
+      "severity": "medium",
+      "description": "A hardcoded Ed25519 public key verifies a remotely downloaded staff dev-tools zip. The loader reads the user's auth token from Local Storage and injects a bridge, making it a privileged remote-code path when enabled.",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "MCowBQYDK2VwAyEAIoaTnSgNjloxqzHKGBXIp0F7JX3AaZKZCocqMBpSi/A=",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 233783,
+      "foundInRag64k": false
+    },
+    {
+      "category": "feature-flag",
+      "name": "Dangerous devtools enable",
+      "severity": "medium",
+      "description": "The setting DANGEROUS_ENABLE_DEVTOOLS_ONLY_ENABLE_IF_YOU_KNOW_WHAT_YOURE_DOING enables devtools on the stable channel; otherwise devtools are only enabled on non-stable channels.",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "DANGEROUS_ENABLE_DEVTOOLS_ONLY_ENABLE_IF_YOU_KNOW_WHAT_YOURE_DOING",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 166935,
+      "foundInRag64k": false
+    },
+    {
+      "category": "rpc-graphql",
+      "name": "Frame debugger CDP relay",
+      "severity": "high",
+      "description": "A main-process relay attaches the Chrome DevTools Protocol to activity frames and permits a curated set of Runtime/DOM/Page/Input methods while denying Target, Storage, Network, and Fetch. It can evaluate JavaScript inside the activity frame.",
+      "sourceFile": "mainScreenPreload.js",
+      "evidenceQuote": "FRAME_DEBUGGER_ATTACH=\"DISCORD_FRAME_DEBUGGER_ATTACH\"",
+      "verified": true,
+      "matchedFile": "mainScreenPreload.js",
+      "matchedOffset": 136290,
+      "foundInRag64k": false
+    },
+    {
+      "category": "config-key",
+      "name": "Renderer-settable settings allowlist",
+      "severity": "info",
+      "description": "Only a fixed list of settings may be written by the renderer, including performance/TTI tuning flags. Chromium switch writes are separately limited by an empty allowlist.",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "exports.RENDERER_SET_ALLOWLIST=[\"audioSubsystem\",\"offloadAdmControls\",\"debugLogging\"",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 159728,
+      "foundInRag64k": false
+    },
+    {
+      "category": "auth-guard",
+      "name": "Window content protection",
+      "severity": "info",
+      "description": "Main-process handlers toggle content protection globally and per window; it is supported only on Windows and combines per-window overrides with the global flag.",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "WINDOW_SET_CONTENT_PROTCTION",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 152889,
+      "foundInRag64k": false
+    },
+    {
+      "category": "feature-flag",
+      "name": "Native premap startup",
+      "severity": "medium",
+      "description": "When DESKTOP_NATIVE_PREMAP is set, the app passes --enable-native-premap and pre-maps native modules through discord_premap before requiring them.",
+      "sourceFile": "mainScreenPreload.js",
+      "evidenceQuote": "--enable-native-premap",
+      "verified": true,
+      "matchedFile": "mainScreenPreload.js",
+      "matchedOffset": 127704,
+      "foundInRag64k": false
+    },
+    {
+      "category": "config-key",
+      "name": "Development-host frame trust",
+      "severity": "medium",
+      "description": "In development channels, activity frame origins are allowed from arbitrary dev hosts matching the numeric app-id pattern, and CSP headers are rewritten to permit framing.",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "allowDevHosts:\"development\"===buildInfo.releaseChannel",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 167984,
+      "foundInRag64k": false
+    },
+    {
+      "category": "config-key",
+      "name": "Pinned update manifest",
+      "severity": "medium",
+      "description": "If USE_PINNED_UPDATE_MANIFEST is set, the updater reads pinned_update.json from the user data directory and applies it as the pinned manifest.",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "USE_PINNED_UPDATE_MANIFEST",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 6915,
+      "foundInRag64k": false
+    },
+    {
+      "category": "secret-pattern",
+      "name": "Embedded Sentry DSN keys",
+      "severity": "info",
+      "description": "Multiple Sentry DSN public keys are embedded per platform and channel, including a staff-specific DSN selected at event time.",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "buildSentryDSN(\"384ce4413de74fe0be270abe03b2b35a\")",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 123846,
+      "foundInRag64k": false
+    },
+    {
+      "category": "internal-route",
+      "name": "DNS connectivity telemetry",
+      "severity": "info",
+      "description": "Connectivity check results are encoded into DNS labels and sent by resolving a host under dc-telemetry.net, carrying session nonce, check id, result, duration, error code, and locale.",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "dc-telemetry.net",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 31984,
+      "foundInRag64k": false
+    },
+    {
+      "category": "config-key",
+      "name": "OpenH264 pinned binary",
+      "severity": "info",
+      "description": "The OpenH264 binary URL, filename, and SHA-256 are pinned; the cache is cleaned to only the pinned filename and verified by hash before enabling libopenh264.",
+      "sourceFile": "bundle.js",
+      "evidenceQuote": "sha256:\"1522f873a482923c5ec018a4415e1866898197528828c50f90fd300c94620df3\"",
+      "verified": true,
+      "matchedFile": "bundle.js",
+      "matchedOffset": 56654,
+      "foundInRag64k": false
+    }
+  ],
+  "openapiYaml": "openapi: 3.1.0\ninfo:\n  title: Discord Desktop Host Discovered Surface\n  version: 1.0.0\n  description: >\n    HTTP surfaces recovered from Discord's Electron host bundles. This is not a\n    public Discord API specification; it documents origins, internal routes,\n    updater/asset endpoints, local services, and telemetry endpoints observed in\n    the bundle.\nservers:\n  - url: https://discord.com\n    description: Discord API and web app origin.\n  - url: https://updates.discord.com\n    description: Native updater repository origin.\n  - url: https://cdn.discordapp.com\n    description: Asset/CDN origin.\n  - url: https://o64374.ingest.sentry.io\n    description: Sentry ingest origin used by the desktop host.\n  - url: http://localhost:8969\n    description: Spotlight sidecar used in development.\n  - url: https://127.0.0.1:2999\n    description: League of Legends local Live Client Data API.\n  - url: https://ciscobinary.openh264.org\n    description: Cisco OpenH264 binary distribution.\n  - url: https://browser.sentry-cdn.com\n    description: Sentry lazy-integration CDN.\npaths:\n  /api:\n    get:\n      operationId: getDiscordApiRoot\n      summary: Discord API origin\n      description: Base API endpoint configured as https://discord.com/api.\n      responses:\n        '200':\n          description: API root response.\n          content:\n            application/json:\n              schema:\n                type: object\n                additionalProperties: true\n  /:\n    get:\n      operationId: getUpdaterRepositoryRoot\n      summary: Native updater repository root\n      description: Base update endpoint used by the native updater (https://updates.discord.com/).\n      responses:\n        '200':\n          description: Updater manifest or repository index.\n          content:\n            application/json:\n              schema:\n                $ref: '#/components/schemas/UpdaterManifest'\n  /app:\n    get:\n      operationId: getWebApp\n      summary: Main Discord web application\n      responses:\n        '200':\n          description: HTML application shell.\n          content:\n            text/html:\n              schema:\n                type: string\n  /conference-mode:\n    get:\n      operationId: getConferenceModeWebApp\n      summary: Conference-mode Discord web application\n      responses:\n        '200':\n          description: HTML application shell for conference mode.\n          content:\n            text/html:\n              schema:\n                type: string\n  /popout:\n    get:\n      operationId: getFrameViewShell\n      summary: Internal frame-view shell\n      description: Loaded inside WebContentsView instances that host embedded activities.\n      responses:\n        '200':\n          description: Shell HTML that creates a sandboxed iframe.\n          content:\n            text/html:\n              schema:\n                type: string\n  /assets/content/{path}:\n    get:\n      operationId: getCdnAsset\n      summary: Fetch an asset from the Discord CDN\n      parameters:\n        - name: path\n          in: path\n          required: true\n          schema:\n            type: string\n      responses:\n        '200':\n          description: Asset bytes.\n          content:\n            application/octet-stream:\n              schema:\n                type: string\n                format: binary\n  /__development/staff_dev_tools/version:\n    get:\n      operationId: getStaffDevToolsVersion\n      summary: Signed staff dev-tools version metadata\n      security:\n        - bearerAuth: []\n      responses:\n        '200':\n          description: Version, hash, and signature.\n          content:\n            application/json:\n              schema:\n                type: object\n                required: [version, hash, signature]\n                properties:\n                  version:\n                    type: string\n                  hash:\n                    type: string\n                    pattern: '^[a-f0-9]{64}$'\n                  signature:\n                    type: string\n  /__development/staff_dev_tools/module:\n    get:\n      operationId: getStaffDevToolsModule\n      summary: Download the staff dev-tools zip\n      security:\n        - bearerAuth: []\n      parameters:\n        - name: hash\n          in: query\n          required: true\n          schema:\n            type: string\n            pattern: '^[a-f0-9]{64}$'\n      responses:\n        '200':\n          description: Zip archive verified by SHA-256 and Ed25519 signature before extraction.\n          content:\n            application/zip:\n              schema:\n                type: string\n                format: binary\n  /api/{projectId}/envelope/:\n    post:\n      operationId: postSentryEnvelope\n      summary: Send a Sentry envelope\n      parameters:\n        - name: projectId\n          in: path\n          required: true\n          schema:\n            type: string\n        - name: sentry_version\n          in: query\n          schema:\n            type: string\n            default: '7'\n        - name: sentry_key\n          in: query\n          schema:\n            type: string\n        - name: sentry_client\n          in: query\n          schema:\n            type: string\n      requestBody:\n        required: true\n        content:\n          application/x-sentry-envelope:\n            schema:\n              type: string\n      responses:\n        '200':\n          description: Envelope accepted.\n          content:\n            application/json:\n              schema:\n                type: object\n                additionalProperties: true\n  /api/{projectId}/minidump/:\n    post:\n      operationId: postSentryMinidump\n      summary: Upload a Sentry minidump\n      parameters:\n        - name: projectId\n          in: path\n          required: true\n          schema:\n            type: string\n        - name: sentry_key\n          in: query\n          required: true\n          schema:\n            type: string\n      requestBody:\n        required: true\n        content:\n          multipart/form-data:\n            schema:\n              type: object\n              required: [upload_file_minidump]\n              properties:\n                upload_file_minidump:\n                  type: string\n                  format: binary\n                game:\n                  type: string\n                release:\n                  type: string\n                environment:\n                  type: string\n      responses:\n        '200':\n          description: Minidump accepted.\n          content:\n            application/json:\n              schema:\n                type: object\n                additionalProperties: true\n  /stream:\n    post:\n      operationId: postSpotlightEnvelope\n      summary: Send an envelope to the Spotlight sidecar\n      requestBody:\n        required: true\n        content:\n          application/x-sentry-envelope:\n            schema:\n              type: string\n      responses:\n        '200':\n          description: Envelope received by the sidecar.\n  /libopenh264-2.7.0-linux64.8.so.bz2:\n    get:\n      operationId: getOpenH264Archive\n      summary: Download the pinned OpenH264 archive\n      responses:\n        '200':\n          description: bzip2-compressed shared library.\n          content:\n            application/x-bzip2:\n              schema:\n                type: string\n                format: binary\n  /liveclientdata/{endpoint}:\n    get:\n      operationId: getLeagueLiveClientData\n      summary: Query the local League of Legends client\n      parameters:\n        - name: endpoint\n          in: path\n          required: true\n          schema:\n            type: string\n        - name: riotId\n          in: query\n          schema:\n            type: string\n        - name: eventID\n          in: query\n          schema:\n            type: integer\n      responses:\n        '200':\n          description: Live client JSON.\n          content:\n            application/json:\n              schema:\n                type: object\n                additionalProperties: true\n  /{sdkVersion}/{bundle}.min.js:\n    get:\n      operationId: getSentryLazyIntegrationBundle\n      summary: Lazy-load a Sentry integration bundle\n      parameters:\n        - name: sdkVersion\n          in: path\n          required: true\n          schema:\n            type: string\n            example: 10.75.0\n        - name: bundle\n          in: path\n          required: true\n          schema:\n            type: string\n            example: replay\n      responses:\n        '200':\n          description: JavaScript bundle.\n          content:\n            text/javascript:\n              schema:\n                type: string\ncomponents:\n  securitySchemes:\n    bearerAuth:\n      type: http\n      scheme: bearer\n  schemas:\n    UpdaterManifest:\n      type: object\n      additionalProperties: true\n      properties:\n        version:\n          type: string\n        files:\n          type: array\n          items:\n            type: object\n            additionalProperties: true\n    Error:\n      type: object\n      properties:\n        error:\n          type: string",
+  "typescriptSdk": "// client.ts -- strongly typed client for the Discord host surfaces recovered from the bundle.\n// This is a renderer-side client: it speaks to the main process through the DiscordNative bridge\n// and to the documented HTTP origins through fetch.\n\nexport type ReleaseChannel = 'stable' | 'ptb' | 'canary' | 'development' | (string & {});\n\nexport type AllowedAppPath =\n  | 'home'\n  | 'appData'\n  | 'desktop'\n  | 'documents'\n  | 'downloads'\n  | 'crashDumps'\n  | 'exe'\n  | 'videos'\n  | 'temp';\n\nexport type NativeModuleName =\n  | 'discord_voice'\n  | 'discord_utils'\n  | 'discord_media'\n  | 'discord_krisp'\n  | 'discord_overlay2'\n  | 'discord_desktop_core'\n  | 'discord_desktop_overlay'\n  | 'discord_notifications'\n  | 'discord_clips'\n  | 'discord_cloudsync'\n  | 'discord_zstd'\n  | 'discord_erlpack'\n  | 'discord_spellcheck'\n  | 'discord_rpc'\n  | 'discord_game_utils'\n  | 'discord_segment'\n  | 'discord_hook'\n  | 'discord_intents'\n  | 'discord_webauthn'\n  | 'discord_premap'\n  | 'discord_sysimg';\n\nexport type IpcEvent =\n  | 'ACCESSIBILITY_GET_ENABLED'\n  | 'ACTIVITY_CAPTURE_STREAM_START'\n  | 'ACTIVITY_CAPTURE_STREAM_STOP'\n  | 'ACTIVITY_CAPTURE_STREAM_UPDATE'\n  | 'ACTIVITY_CAPTURE_STREAM_STOPPED'\n  | 'ACTIVITY_CAPTURE_STREAM_PAUSED'\n  | 'ACTIVITY_CAPTURE_IMAGE'\n  | 'ACTIVITY_CAPTURE_CAN_CAPTURE_STREAM_SYNC'\n  | 'APP_ASYNC_INDEX_TSX_LOADED'\n  | 'APP_BADGE_SET'\n  | 'APP_GET_RELEASE_CHANNEL_SYNC'\n  | 'APP_GET_HOST_VERSION_SYNC'\n  | 'APP_GET_ANALYTICS_EVENTS'\n  | 'APP_GET_BUILD_NUMBER'\n  | 'APP_GET_ARCH'\n  | 'APP_GET_MODULE_VERSIONS'\n  | 'APP_GET_PATH'\n  | 'APP_SET_BADGE_COUNT'\n  | 'APP_DOCK_SET_BADGE'\n  | 'APP_DOCK_BOUNCE'\n  | 'APP_DOCK_CANCEL_BOUNCE'\n  | 'APP_LOADED'\n  | 'APP_PUSH_ANALYTICS'\n  | 'APP_RELAUNCH'\n  | 'APP_VIEWED'\n  | 'APP_FIRST_RENDER_AFTER_READY_PAYLOAD'\n  | 'APP_GET_MAIN_BUNDLE_STATS'\n  | 'APP_MAIN_BUNDLE_STATS'\n  | 'APP_PAINT_METRICS'\n  | 'APP_GET_DEFAULT_DOUBLE_CLICK_ACTION'\n  | 'APP_PAUSE_FRAME_EVICTOR'\n  | 'APP_UNPAUSE_FRAME_EVICTOR'\n  | 'APP_GET_PREFERRED_SYSTEM_LANGUAGES'\n  | 'APP_GET_SYSTEM_UI_DIRECTION_SYNC'\n  | 'APP_GET_OPEN_ON_START'\n  | 'CLIPBOARD_COPY'\n  | 'CLIPBOARD_CUT'\n  | 'CLIPBOARD_PASTE'\n  | 'CLIPBOARD_WRITE_TEXT'\n  | 'CLIPBOARD_WRITE_IMAGE'\n  | 'CLIPBOARD_WRITE_FILE'\n  | 'CLIPBOARD_READ_TEXT'\n  | 'CLIPBOARD_HAS_MIXED_CONTENT'\n  | 'LOAD_CLIP'\n  | 'LOAD_CLIPS_DIRECTORY'\n  | 'DELETE_CLIP'\n  | 'MOVE_CLIP'\n  | 'UPDATE_CLIP_METADATA'\n  | 'DEBUG_STASH_CLIP_DECIDER_DATA'\n  | 'RENDER_MONTAGE_RECIPE'\n  | 'CHECK_FOR_UPDATES'\n  | 'DESKTOP_CAPTURER_GET_SOURCES'\n  | 'CONSTANTS_GET'\n  | 'CRASH_REPORTER_UPDATE_METADATA'\n  | 'CRASH_REPORTER_NEW_CRASH'\n  | 'FEATURES_GET_BROWSER_FEATURES'\n  | 'FILE_MANAGER_GET_MODULE_PATH'\n  | 'FILE_MANAGER_GET_MODULE_DATA_PATH_SYNC'\n  | 'FILE_MANAGER_GET_MODULE_LOG_PATH_SYNC'\n  | 'FILE_MANAGER_GET_ASSET_CACHE_PATH_SYNC'\n  | 'FILE_MANAGER_GET_OPENH264_PIN_SYNC'\n  | 'FILE_MANAGER_SHOW_SAVE_DIALOG'\n  | 'FILE_MANAGER_SHOW_OPEN_DIALOG'\n  | 'FILE_MANAGER_SHOW_ITEM_IN_FOLDER'\n  | 'FILE_MANAGER_CREATE_DIRECTORY_IF_NOT_EXISTS'\n  | 'GPU_SETTINGS_SET_ENABLE_HWACCEL'\n  | 'GPU_SETTINGS_GET_ENABLE_HWACCEL_SYNC'\n  | 'GPU_SETTINGS_SET_CHROMIUM_SWITCHES'\n  | 'HARDWARE_GET_DISPLAY_COUNT'\n  | 'INTENTS_SET_ACTIVITY'\n  | 'INTENTS_RESIGN_ACTIVITY'\n  | 'NATIVE_MODULES_GET_PATHS'\n  | 'NATIVE_MODULES_INSTALL'\n  | 'NATIVE_MODULES_GET_HAS_NEW_UPDATER'\n  | 'NATIVE_MODULES_GET_MODULE_PATH'\n  | 'NAVIGATION_HISTORY_CLEAR'\n  | 'NOTIFICATIONS_GET_AUTHORIZATION'\n  | 'NOTIFICATIONS_GET_SETTINGS'\n  | 'NOTIFICATIONS_GET_MODULE_STATUS'\n  | 'NOTIFICATIONS_SEND_NOTIFICATION'\n  | 'NOTIFICATIONS_REMOVE_NOTIFICATIONS'\n  | 'NOTIFICATIONS_REMOVE_ALL_NOTIFICATIONS'\n  | 'NOTIFICATIONS_RECEIVED_RESPONSE'\n  | 'NTP_CLOCK_START'\n  | 'NTP_CLOCK_GET_SYNC_INFO'\n  | 'NTP_CLOCK_SYNCED'\n  | 'OPEN_EXTERNAL_URL'\n  | 'OVERLAY_REDIRECTED_BUTTON'\n  | 'POWER_MONITOR_RESUME'\n  | 'POWER_MONITOR_SUSPEND'\n  | 'POWER_MONITOR_LOCK_SCREEN'\n  | 'POWER_MONITOR_UNLOCK_SCREEN'\n  | 'POWER_MONITOR_GET_SYSTEM_IDLE_TIME'\n  | 'POWER_SAVE_BLOCKER_BLOCK_DISPLAY_SLEEP'\n  | 'POWER_SAVE_BLOCKER_UNBLOCK_DISPLAY_SLEEP'\n  | 'POWER_SAVE_BLOCKER_CLEANUP_DISPLAY_SLEEP'\n  | 'FRAME_DEBUGGER_ATTACH'\n  | 'FRAME_DEBUGGER_RUN_BATCH'\n  | 'FRAME_DEBUGGER_DETACH'\n  | 'FRAME_DEBUGGER_DETACHED'\n  | 'FRAME_DEBUGGER_INPUT'\n  | 'FRAME_VIEW_CREATE'\n  | 'FRAME_VIEW_DESTROY'\n  | 'FRAME_VIEW_SET_LAYOUT'\n  | 'FRAME_VIEW_POST_MESSAGE'\n  | 'FRAME_VIEW_MESSAGE'\n  | 'FRAME_VIEW_LOAD'\n  | 'FRAME_VIEW_INPUT'\n  | 'FRAME_VIEW_CURSOR'\n  | 'FRAME_VIEW_FOCUS'\n  | 'FRAME_VIEW_ENTER'\n  | 'FRAME_VIEW_SET_ON_TOP'\n  | 'FRAME_VIEW_UNDER'\n  | 'FRAME_VIEW_EXIT'\n  | 'FRAME_VIEW_SET_COLOR_SCHEME'\n  | 'FRAME_VIEW_CAPTURE'\n  | 'FRAME_VIEW_SHELL_READY'\n  | 'FRAME_VIEW_SHELL_LAYOUT'\n  | 'FRAME_VIEW_SHELL_POST_MESSAGE'\n  | 'FRAME_VIEW_SHELL_COLOR_SCHEME'\n  | 'FRAME_VIEW_SHELL_ENTER'\n  | 'FRAME_VIEW_SHELL_EXIT'\n  | 'FRAME_VIEW_SHELL_MESSAGE'\n  | 'FRAME_VIEW_SHELL_LOAD'\n  | 'FRAME_VIEW_SHELL_POINTER_OUTSIDE'\n  | 'PROCESS_UTILS_GET_CPU_USAGE'\n  | 'PROCESS_UTILS_FLUSH_DNS_CACHE'\n  | 'PROCESS_UTILS_FLUSH_COOKIES'\n  | 'PROCESS_UTILS_FLUSH_STORAGE_DATA'\n  | 'PROCESS_UTILS_GET_MAIN_ARGV_SYNC'\n  | 'PROCESS_UTILS_GET_LAST_CRASH'\n  | 'PROCESS_UTILS_SET_CRASH_REASON'\n  | 'PROCESS_UTILS_SET_CRASH_INFORMATION'\n  | 'PROCESS_UTILS_SET_MEMORY_INFORMATION'\n  | 'PROCESS_UTILS_GET_SYSTEM_INFO'\n  | 'PROCESS_UTILS_GET_GPU_PROCESS_ID'\n  | 'PROCESS_UTILS_GET_SYSTEM_METRICS'\n  | 'QUIT_AND_INSTALL'\n  | 'SAFE_STORAGE_DECRYPT_STRING'\n  | 'SAFE_STORAGE_ENCRYPT_STRING'\n  | 'SAFE_STORAGE_IS_ENCRYPTION_AVAILABLE'\n  | 'SEARCH_INDEX_DOMAINS'\n  | 'SEARCH_CLEAR_INDEX'\n  | 'SEARCH_DELETE_DOMAINS'\n  | 'SEARCH_DELETE_ITEMS'\n  | 'SETTINGS_GET'\n  | 'SETTINGS_SET'\n  | 'SETTINGS_GET_SYNC'\n  | 'SETTINGS_UPDATE_BACKGROUND_COLOR'\n  | 'SPELLCHECK_RESULT'\n  | 'SPELLCHECK_REPLACE_MISSPELLING'\n  | 'SPELLCHECK_GET_AVAILABLE_DICTIONARIES'\n  | 'SPELLCHECK_SET_LOCALE'\n  | 'SPELLCHECK_SET_LANGUAGES'\n  | 'SPELLCHECK_SET_LEARNED_WORDS'\n  | 'SYSTEM_TRAY_SET_ICON'\n  | 'SYSTEM_TRAY_SET_APPLICATIONS'\n  | 'SYSTEM_TRAY_SET_STATES'\n  | 'SYSTEM_TRAY_SET_STRINGS'\n  | 'THUMBAR_BUTTONS_UPDATE'\n  | 'THUMBAR_BUTTONS_CLICKED'\n  | 'TRACING_CAPTURE_PERFORMANCE'\n  | 'TOGGLE_MINIMIZE_TO_TRAY'\n  | 'TOGGLE_OPEN_ON_STARTUP'\n  | 'TOGGLE_START_MINIMIZED'\n  | 'UPDATE_OPEN_ON_STARTUP'\n  | 'UNHANDLED_JS_EXCEPTION'\n  | 'UPDATER_HISTORY_QUERY_AND_TRUNCATE'\n  | 'UPDATED_QUOTES'\n  | 'USER_DATA_CACHE_DELETE'\n  | 'USER_DATA_CACHE_GET'\n  | 'USER_DATA_CACHE_SAVE'\n  | 'WINDOW_BLUR'\n  | 'WINDOW_CLOSE'\n  | 'WINDOW_FOCUS'\n  | 'WINDOW_MAXIMIZE'\n  | 'WINDOW_MINIMIZE'\n  | 'WINDOW_SET_MINIMUM_SIZE'\n  | 'WINDOW_RESTORE'\n  | 'WEBAUTHN_REGISTER_MAC'\n  | 'WEBAUTHN_AUTHENTICATE_MAC'\n  | 'WEBAUTHN_SIGNAL_ALL_ACCEPTED_CREDENTIALS'\n  | 'WEBAUTHN_SIGNAL_CURRENT_USER_DETAILS'\n  | 'WEBAUTHN_SIGNAL_UNKNOWN_CREDENTIAL'\n  | 'WINDOW_FLASH_FRAME'\n  | 'WINDOW_TOGGLE_FULLSCREEN'\n  | 'WINDOW_SET_BACKGROUND_THROTTLING'\n  | 'WINDOW_SET_PROGRESS_BAR'\n  | 'WINDOW_IS_ALWAYS_ON_TOP'\n  | 'WINDOW_SET_ALWAYS_ON_TOP'\n  | 'WINDOW_OPEN_DOCUMENT_PIP'\n  | 'WINDOW_DEVTOOLS_OPENED'\n  | 'WINDOW_DEVTOOLS_CLOSED'\n  | 'WINDOW_SET_CONTENT_PROTCTION'\n  | 'WINDOW_SET_WINDOW_CONTENT_PROTECTION'\n  | 'WINDOW_GET_NATIVE_HANDLE'\n  | 'WINDOW_GET_MEDIA_SOURCE_ID'\n  | 'WINDOW_SET_FOCUSABLE'\n  | 'WINDOW_SHOW_INACTIVE'\n  | 'WINDOW_SET_TRAFFIC_LIGHT_APPEARANCE'\n  | 'WINDOW_SET_TRAFFIC_LIGHT_POSITION'\n  | 'WINDOW_SET_FRAME_RATE'\n  | 'GET_MOUSE_COORDINATES';\n\nexport interface TaskProgress {\n  task: {\n    HostDownload?: { version: string; package_sha256: string; package_size?: number };\n    ModuleDownload?: { version: { module: { name: string }; version: string }; package_sha256: string; package_size?: number };\n    HostInstall?: { version: string; from_version?: string };\n    ModuleInstall?: { version: { module: { name: string }; version: string }; from_version?: string };\n  };\n  state: 'Complete' | 'Failed' | 'Waiting' | 'Working' | string;\n  percent?: number;\n  bytesProcessed?: number;\n}\n\nexport interface SplashPhase {\n  current: number;\n  total: number;\n  progress: number;\n  started: boolean;\n  complete: boolean;\n}\n\nexport interface SplashSnapshot {\n  downloads: SplashPhase;\n  installs: SplashPhase;\n}\n\nexport type SplashStatus =\n  | 'checking-for-updates'\n  | 'downloading-updates'\n  | 'installing-updates'\n  | 'update-failure'\n  | 'launching';\n\nexport interface SplashUpdateState extends Partial<SplashSnapshot> {\n  status: SplashStatus;\n  seconds?: number;\n}\n\nexport interface ClipMetadata {\n  filepath: string;\n  metadata: Record<string, unknown> & { thumbnail?: string };\n  sizeBytes: number;\n}\n\nexport interface FrameViewOptions {\n  src: string;\n  sandbox: string;\n  allow: string;\n  referrerPolicy: 'origin' | 'no-referrer';\n  colorScheme?: 'light' | 'dark';\n  csp?: string;\n}\n\nexport interface FrameViewLayout {\n  frame: { x: number; y: number; width: number; height: number };\n  clip?: { x: number; y: number; width: number; height: number };\n  devicePixelRatio: number;\n}\n\nexport interface CaptureResult {\n  data: Uint8Array;\n  mimeType: 'image/png' | 'image/jpeg';\n  width: number;\n  height: number;\n}\n\nexport interface NotificationOptions {\n  title: string;\n  body?: string;\n  subtitle?: string;\n  silent?: boolean;\n  icon?: string;\n  identifier?: string;\n  tag?: string;\n  actions?: Array<{ type: 'button'; text: string }>;\n}\n\nexport interface DiscordNativeBridge {\n  app: {\n    getReleaseChannel(): ReleaseChannel;\n    getVersion(): string;\n    getModuleVersions(): Record<string, string>;\n    getBuildNumber(): string | null;\n    getAppArch(): string;\n    getPath(path: AllowedAppPath): Promise<string>;\n    setBadgeCount(count: number): Promise<void>;\n    getPreferredSystemLanguages(): Promise<string[]>;\n    getSystemUIDirection(): 'ltr' | 'rtl';\n    getDefaultDoubleClickAction(): Promise<string>;\n    relaunch(): Promise<void>;\n    dock?: {\n      setBadge(badge: string): Promise<void>;\n      bounce(type: 'critical' | 'informational'): Promise<number>;\n      cancelBounce(id: number): Promise<void>;\n    };\n  };\n  window: {\n    close(key?: string): Promise<void>;\n    minimize(key?: string): Promise<void>;\n    maximize(key?: string): Promise<void>;\n    restore(key?: string): Promise<void>;\n    focus(key?: string): Promise<void>;\n    blur(key?: string): Promise<void>;\n    flashFrame(flag: boolean): Promise<void>;\n    setAlwaysOnTop(key: string | null, enabled: boolean): Promise<void>;\n    isAlwaysOnTop(key?: string): Promise<boolean>;\n    toggleFullscreen(key?: string): Promise<void>;\n    setProgressBar(progress: number, key?: string): Promise<void>;\n    setBackgroundThrottling(enabled: boolean): Promise<void>;\n    setFrameRate(key: string | null, fps: number): Promise<void>;\n    getNativeHandle(key?: string): Promise<string | null>;\n    getMediaSourceId(key?: string): Promise<string | null>;\n    setContentProtection(enabled: boolean): Promise<void>;\n    setWindowContentProtection(key: string | null, enabled: boolean): Promise<void>;\n    showInactive(key?: string): Promise<void>;\n    setFocusable(key: string | null, enabled: boolean): Promise<void>;\n    openDocumentPip(): Promise<void>;\n  };\n  settings: {\n    get<T>(name: string, defaultValue?: T): Promise<T>;\n    getSync<T>(name: string, defaultValue?: T): T;\n    set<T>(name: string, value: T): Promise<void>;\n  };\n  features: {\n    supports(feature: string): boolean;\n    declareSupported(feature: string): void;\n  };\n  clipboard: {\n    copy(text?: string): Promise<void>;\n    cut(): void;\n    paste(): void;\n    read(): string;\n    writeImage(imageArrayBuffer: ArrayBuffer, imageSrc: string): Promise<void>;\n    writeFile(filePath: string): Promise<void>;\n    hasMixedContent(): boolean;\n  };\n  processUtils: {\n    getLastCrash(): Promise<{\n      date: string | null;\n      id: string | null;\n      rendererCrashReason: string | null;\n      rendererCrashExitCode: number | null;\n      minidumpInformation: Record<string, unknown> | null;\n      storedInformation: Record<string, string>;\n      lastMemoryInformation: { uptimeSeconds: number; memoryUsageKB: number; usedJSHeapSizeKB: number } | null;\n      highestMemoryInformation: { uptimeSeconds: number; memoryUsageKB: number; usedJSHeapSizeKB: number } | null;\n    }>;\n    flushDNSCache(): Promise<void>;\n    flushCookies(): Promise<void>;\n    flushStorageData(): Promise<void>;\n    getSystemInfo(): Promise<{ cpus: Array<{ model: string; speed: number }>; gpus: Array<Record<string, unknown>>; electronGPUInfo?: Record<string, unknown>; total_memory: number }>;\n    getCPUUsage(): Promise<{ totalProcessorUsagePercent: number; processTypeCpuUsage: Record<string, { percent_cpu: number; proc_count: number }> }>;\n    getSystemMetrics(useNativeCpuTimes?: boolean): Promise<{ cpuTotalTick: number; cpuTotalIdle: number; memoryTotal: number; memoryFree: number }>;\n    setCrashInformation(key: string, state: boolean): void;\n    setMemoryInformation(info: { memoryUsageKB: number; usedJSHeapSizeKB: number }): void;\n    setCrashReason(reason: string): Promise<void>;\n    getGpuProcessId(): Promise<number | null>;\n  };\n  crashReporter: {\n    updateCrashReporter(additionalMetadata: Record<string, unknown>): Promise<{ metadata: Record<string, unknown> }>;\n    getMetadata(): Record<string, unknown>;\n    getFlattenedMetadata(): Record<string, string>;\n    triggerJSException(location: 0 | 1 | 2): Promise<void> | void;\n  };\n  fileManager: {\n    saveWithDialog(fileContents: string, fileName: string, defaultDirectory?: string): Promise<string | null>;\n    showOpenDialog(options: { filters?: Array<{ name: string; extensions: string[] }>; properties?: string[] }): Promise<string[]>;\n    readVoiceMessageRecording(filePath: string): Promise<{ data: Uint8Array; filename: string }>;\n    deleteVoiceMessageRecording(filePath: string): Promise<void>;\n    getModulePath(): Promise<string>;\n    getModuleDataPathSync(): string;\n    getLogPath(): Promise<string>;\n    getLogPathSync(): string;\n    getAssetCachePath(): Promise<string>;\n    getAssetCachePathSync(): string;\n    createDirectoryIfNotExists(path: string, hidden?: boolean): Promise<void>;\n  };\n  clips: {\n    loadClip(path: string): Promise<{ data: Uint8Array; filename: string }>;\n    loadClipsDirectory(path: string): Promise<ClipMetadata[]>;\n    deleteClip(path: string): Promise<{ ok: boolean; reason?: string; recoverable?: boolean }>;\n    moveClip(sourcePath: string, destPath: string): Promise<void>;\n    updateClipMetadata(filepath: string, metadata: string): Promise<void>;\n    renderMontageRecipe(recipeJson: string, outputPath: string, metadata: string): Promise<void>;\n    getClipProtocolURLFromPath(filepath: string): string;\n  };\n  frameView: {\n    create(key: string, options: FrameViewOptions): Promise<{ url: string; name: string }>;\n    destroy(key: string): Promise<void>;\n    setLayout(key: string, layout: FrameViewLayout): Promise<void>;\n    postMessage(key: string, message: unknown, targetOrigin: string): Promise<void>;\n    sendInput(key: string, input: Record<string, unknown>): Promise<void>;\n    capture(key: string, options?: { rect?: { x: number; y: number; width: number; height: number }; outputSize?: { width: number; height: number }; format?: 'png' | 'jpeg'; quality?: number }): Promise<CaptureResult>;\n    enter(key: string): Promise<void>;\n    setColorScheme(key: string, colorScheme: 'light' | 'dark'): Promise<void>;\n    setOnTop(key: string, onTop: boolean): Promise<boolean>;\n    onMessage(callback: (key: string, message: unknown, origin: string) => void): () => void;\n    onLoad(callback: (key: string) => void): () => void;\n    onCursor(callback: (key: string, cursor: string) => void): () => void;\n    onFocus(callback: (key: string, focused: boolean) => void): () => void;\n    onExit(callback: (key: string, reverse: boolean) => void): () => void;\n    onUnder(callback: (key: string) => void): () => void;\n  };\n  frameDebugger: {\n    attach(origin: string): Promise<number>;\n    runBatch(calls: Array<{ method: string; params?: Record<string, unknown> }>): Promise<Array<{ result?: unknown; error?: { code: number; message: string } }>>;\n    detach(): Promise<void>;\n    onDetached(callback: (sessionId: number, reason: string) => void): () => void;\n    onInput(callback: (sessionId: number, input: Record<string, unknown>) => void): () => void;\n  };\n  nativeModules: {\n    require(name: NativeModuleName | 'erlpack'): unknown;\n    ensureModule(name: string): Promise<void>;\n    getModulePath(name: string): string | null;\n    hasUpdater: boolean;\n  };\n  notifications: {\n    getModuleStatus(): Promise<{ state: string; platform: string; error?: string }>;\n    getAuthorization(provisional?: boolean): Promise<unknown>;\n    getSettings(): Promise<unknown>;\n    sendNotification(options: NotificationOptions): Promise<{ identifier: string; delivered: boolean } | string>;\n    removeNotifications(identifiers: string[]): Promise<void>;\n    removeAllNotifications(): Promise<void>;\n  };\n}\n\nexport const IPC_PREFIX = 'DISCORD_' as const;\nconst DISCORD_PREFIX_REGEX = /^DISCORD_/;\n\nexport function getDiscordIPCEvent(event: string): string {\n  return DISCORD_PREFIX_REGEX.test(event) ? event : `${IPC_PREFIX}${event}`;\n}\n\nexport interface InvokeMap {\n  APP_GET_PATH: { args: [path: AllowedAppPath]; result: string };\n  APP_GET_MODULE_VERSIONS: { args: []; result: Record<string, string> };\n  APP_SET_BADGE_COUNT: { args: [count: number]; result: void };\n  APP_DOCK_BOUNCE: { args: [type: 'critical' | 'informational']; result: number };\n  APP_DOCK_CANCEL_BOUNCE: { args: [id: number]; result: void };\n  APP_RELAUNCH: { args: []; result: void };\n  APP_GET_DEFAULT_DOUBLE_CLICK_ACTION: { args: []; result: string };\n  APP_PAUSE_FRAME_EVICTOR: { args: []; result: void };\n  APP_UNPAUSE_FRAME_EVICTOR: { args: []; result: void };\n  APP_GET_PREFERRED_SYSTEM_LANGUAGES: { args: []; result: string[] };\n  APP_GET_OPEN_ON_START: { args: []; result: boolean };\n  CLIPBOARD_WRITE_TEXT: { args: [text: string]; result: void };\n  CLIPBOARD_WRITE_IMAGE: { args: [imageArrayBuffer: ArrayBuffer, imageSrc: string]; result: void };\n  CLIPBOARD_WRITE_FILE: { args: [filePath: string]; result: void };\n  LOAD_CLIP: { args: [path: string]; result: { data: Uint8Array; filename: string } };\n  LOAD_CLIPS_DIRECTORY: { args: [dirPath: string]; result: ClipMetadata[] };\n  DELETE_CLIP: { args: [path: string]; result: { ok: boolean; reason?: string; recoverable?: boolean } };\n  MOVE_CLIP: { args: [sourcePath: string, destPath: string]; result: void };\n  UPDATE_CLIP_METADATA: { args: [filepath: string, metadata: string]; result: void };\n  RENDER_MONTAGE_RECIPE: { args: [recipeJson: string, outputPath: string, metadata: string]; result: void };\n  CONSTANTS_GET: { args: [name: string]; result: string | undefined };\n  CRASH_REPORTER_UPDATE_METADATA: { args: [metadata: Record<string, unknown>]; result: { metadata: Record<string, unknown> } };\n  DESKTOP_CAPTURER_GET_SOURCES: { args: [options: { types: string[]; thumbnailSize?: { width: number; height: number } }]; result: Array<{ id: string; name: string; url: string; icon?: string }> };\n  FILE_MANAGER_GET_MODULE_PATH: { args: []; result: string };\n  FILE_MANAGER_GET_MODULE_LOG_PATH: { args: []; result: string };\n  FILE_MANAGER_GET_ASSET_CACHE_PATH: { args: []; result: string };\n  FILE_MANAGER_SHOW_SAVE_DIALOG: { args: [options: Record<string, unknown>]; result: { canceled: boolean; filePath?: string } };\n  FILE_MANAGER_SHOW_OPEN_DIALOG: { args: [options: Record<string, unknown>]; result: { canceled: boolean; filePaths: string[] } };\n  FRAME_DEBUGGER_ATTACH: { args: [origin: string]; result: number };\n  FRAME_DEBUGGER_RUN_BATCH: { args: [calls: Array<{ method: string; params?: Record<string, unknown> }>]; result: Array<{ result?: unknown; error?: { code: number; message: string } }> };\n  FRAME_DEBUGGER_DETACH: { args: []; result: void };\n  FRAME_VIEW_CREATE: { args: [key: string, options: FrameViewOptions]; result: { url: string; name: string } };\n  FRAME_VIEW_DESTROY: { args: [key: string]; result: void };\n  FRAME_VIEW_SET_LAYOUT: { args: [key: string, layout: FrameViewLayout]; result: void };\n  FRAME_VIEW_POST_MESSAGE: { args: [key: string, message: unknown, targetOrigin: string]; result: void };\n  FRAME_VIEW_INPUT: { args: [key: string, input: Record<string, unknown>]; result: void };\n  FRAME_VIEW_CAPTURE: { args: [key: string, options?: Record<string, unknown>]; result: CaptureResult };\n  FRAME_VIEW_ENTER: { args: [key: string]; result: void };\n  FRAME_VIEW_SET_COLOR_SCHEME: { args: [key: string, colorScheme: 'light' | 'dark']; result: void };\n  FRAME_VIEW_SET_ON_TOP: { args: [key: string, onTop: boolean]; result: boolean };\n  SETTINGS_GET: { args: [name: string, defaultValue?: unknown]; result: unknown };\n  SETTINGS_SET: { args: [name: string, value: unknown]; result: void };\n  SAFE_STORAGE_IS_ENCRYPTION_AVAILABLE: { args: []; result: boolean };\n  SAFE_STORAGE_ENCRYPT_STRING: { args: [plainText: string]; result: string | null };\n  SAFE_STORAGE_DECRYPT_STRING: { args: [encrypted: string]; result: string | null };\n  NATIVE_MODULES_GET_PATHS: { args: []; result: { mainAppDirname: string; browserModulePaths: string[] } };\n  NATIVE_MODULES_INSTALL: { args: [moduleName: string]; result: void };\n  NOTIFICATIONS_GET_MODULE_STATUS: { args: []; result: { state: string; platform: string; error?: string } };\n  NOTIFICATIONS_GET_AUTHORIZATION: { args: [provisional?: boolean]; result: unknown };\n  NOTIFICATIONS_GET_SETTINGS: { args: []; result: unknown };\n  NOTIFICATIONS_SEND_NOTIFICATION: { args: [options: NotificationOptions]; result: { identifier: string; delivered: boolean } | string };\n  NOTIFICATIONS_REMOVE_NOTIFICATIONS: { args: [identifiers: string[]]; result: void };\n  NOTIFICATIONS_REMOVE_ALL_NOTIFICATIONS: { args: []; result: void };\n  NTP_CLOCK_START: { args: []; result: void };\n  NTP_CLOCK_GET_SYNC_INFO: { args: []; result: { offsetMs: number; roundTripMs: number | null; syncedAtMs: number | null; synced: boolean } };\n  PROCESS_UTILS_GET_LAST_CRASH: { args: []; result: Record<string, unknown> };\n  PROCESS_UTILS_GET_SYSTEM_INFO: { args: []; result: Record<string, unknown> };\n  PROCESS_UTILS_GET_CPU_USAGE: { args: []; result: Record<string, unknown> };\n  PROCESS_UTILS_GET_SYSTEM_METRICS: { args: [useNativeCpuTimes?: boolean]; result: Record<string, number> };\n  PROCESS_UTILS_GET_GPU_PROCESS_ID: { args: []; result: number | null };\n  TRACING_CAPTURE_PERFORMANCE: { args: [options?: { durationMs?: number }]; result: { traceBytes: Uint8Array; startedAtISO: string; durationMs: number; categories: string[] } };\n  USER_DATA_CACHE_GET: { args: []; result: Record<string, unknown> | null };\n  WINDOW_CLOSE: { args: [key?: string]; result: void };\n  WINDOW_MINIMIZE: { args: [key?: string]; result: void };\n  WINDOW_MAXIMIZE: { args: [key?: string]; result: void };\n  WINDOW_FOCUS: { args: [key?: string]; result: void };\n  WINDOW_GET_NATIVE_HANDLE: { args: [key?: string]; result: string | null };\n  WINDOW_SET_CONTENT_PROTCTION: { args: [enabled: boolean]; result: void };\n  WINDOW_SET_WINDOW_CONTENT_PROTECTION: { args: [key: string | null, enabled: boolean]; result: void };\n  GET_MOUSE_COORDINATES: { args: []; result: { x: number; y: number } };\n}\n\nexport type InvokeChannel = keyof InvokeMap;\nexport type InvokeArgs<C extends InvokeChannel> = InvokeMap[C]['args'];\nexport type InvokeResult<C extends InvokeChannel> = InvokeMap[C]['result'];\n\nexport interface RendererIpc {\n  send(channel: string, ...args: unknown[]): void;\n  invoke<C extends InvokeChannel>(channel: C, ...args: InvokeArgs<C>): Promise<InvokeResult<C>>;\n  on(channel: string, listener: (...args: unknown[]) => void): void;\n}\n\nexport class DiscordHostClient {\n  constructor(\n    private readonly bridge: DiscordNativeBridge,\n    private readonly ipc: RendererIpc,\n  ) {}\n\n  get releaseChannel(): ReleaseChannel {\n    return this.bridge.app.getReleaseChannel();\n  }\n\n  get version(): string {\n    return this.bridge.app.getVersion();\n  }\n\n  get buildNumber(): string | null {\n    return this.bridge.app.getBuildNumber();\n  }\n\n  get arch(): string {\n    return this.bridge.app.getAppArch();\n  }\n\n  get moduleVersions(): Record<string, string> {\n    return this.bridge.app.getModuleVersions();\n  }\n\n  async getPath(path: AllowedAppPath): Promise<string> {\n    return this.bridge.app.getPath(path);\n  }\n\n  async getModulePath(name: string): Promise<string | null> {\n    return this.bridge.nativeModules.getModulePath(name);\n  }\n\n  async getLogPath(): Promise<string> {\n    return this.bridge.fileManager.getLogPath();\n  }\n\n  async getAssetCachePath(): Promise<string> {\n    return this.bridge.fileManager.getAssetCachePath();\n  }\n\n  async readSetting<T>(name: string, defaultValue: T): Promise<T> {\n    return this.bridge.settings.get<T>(name, defaultValue);\n  }\n\n  readSettingSync<T>(name: string, defaultValue: T): T {\n    return this.bridge.settings.getSync<T>(name, defaultValue);\n  }\n\n  async writeSetting<T>(name: string, value: T): Promise<void> {\n    return this.bridge.settings.set(name, value);\n  }\n\n  async copyText(text: string): Promise<void> {\n    return text.length > 0 ? this.bridge.clipboard.copy(text) : this.bridge.clipboard.copy();\n  }\n\n  async copyImage(imageArrayBuffer: ArrayBuffer, imageSrc: string): Promise<void> {\n    return this.bridge.clipboard.writeImage(imageArrayBuffer, imageSrc);\n  }\n\n  async copyFile(filePath: string): Promise<void> {\n    return this.bridge.clipboard.writeFile(filePath);\n  }\n\n  async loadClip(path: string): Promise<{ data: Uint8Array; filename: string }> {\n    return this.bridge.clips.loadClip(path);\n  }\n\n  async listClips(directory: string): Promise<ClipMetadata[]> {\n    return this.bridge.clips.loadClipsDirectory(directory);\n  }\n\n  clipUrl(filepath: string): string {\n    return this.bridge.clips.getClipProtocolURLFromPath(filepath);\n  }\n\n  async createFrameView(key: string, options: FrameViewOptions): Promise<{ url: string; name: string }> {\n    return this.bridge.frameView.create(key, options);\n  }\n\n  async captureFrame(key: string, options?: Parameters<DiscordNativeBridge['frameView']['capture']>[1]): Promise<CaptureResult> {\n    return this.bridge.frameView.capture(key, options);\n  }\n\n  async attachFrameDebugger(origin: string): Promise<number> {\n    return this.bridge.frameDebugger.attach(origin);\n  }\n\n  async runFrameDebuggerBatch(calls: Array<{ method: string; params?: Record<string, unknown> }>) {\n    return this.bridge.frameDebugger.runBatch(calls);\n  }\n\n  async blockDisplaySleep(): Promise<number> {\n    return this.ipc.invoke('POWER_SAVE_BLOCKER_BLOCK_DISPLAY_SLEEP');\n  }\n\n  async getDisplayCount(): Promise<number> {\n    return this.ipc.invoke('HARDWARE_GET_DISPLAY_COUNT');\n  }\n\n  async getMouseCoordinates(): Promise<{ x: number; y: number }> {\n    return this.ipc.invoke('GET_MOUSE_COORDINATES');\n  }\n\n  async capturePerformanceTrace(durationMs = 30_000) {\n    return this.ipc.invoke('TRACING_CAPTURE_PERFORMANCE', { durationMs });\n  }\n}\n\nexport async function getDiscordApiRoot(apiOrigin = 'https://discord.com/api', init?: RequestInit): Promise<Response> {\n  return fetch(apiOrigin, init);\n}\n\nexport async function getWebApp(webappOrigin = 'https://discord.com', path: '/app' | '/conference-mode' = '/app'): Promise<Response> {\n  return fetch(new URL(path, webappOrigin), { credentials: 'include' });\n}\n\nexport async function getPopoutShell(webappOrigin = 'https://discord.com'): Promise<Response> {\n  return fetch(new URL('/popout', webappOrigin), { credentials: 'include' });\n}\n\nexport async function getCdnAsset(path: string, cdnOrigin = 'https://cdn.discordapp.com'): Promise<Response> {\n  return fetch(new URL(`/assets/content/${path.replace(/^\\/+/, '')}`, cdnOrigin));\n}\n\nexport async function getStaffDevToolsVersion(origin: string, token: string): Promise<{ version: string; hash: string; signature: string }> {\n  const response = await fetch(new URL('/__development/staff_dev_tools/version', origin), {\n    headers: { Authorization: token },\n  });\n  if (!response.ok) throw new Error(`staff dev tools version: HTTP ${response.status}`);\n  return response.json() as Promise<{ version: string; hash: string; signature: string }>;\n}\n\nexport async function getLeagueLiveClientData(\n  endpoint: string,\n  params: { riotId?: string; eventID?: number } = {},\n  baseUrl = 'https://127.0.0.1:2999',\n): Promise<Response> {\n  const url = new URL(`/liveclientdata/${endpoint}`, baseUrl);\n  if (params.riotId != null) url.searchParams.set('riotId', params.riotId);\n  if (params.eventID != null) url.searchParams.set('eventID', params.eventID.toString());\n  return fetch(url);\n}",
+  "verification": {
+    "totalClaims": 33,
+    "verifiedClaims": 33,
+    "verificationRate": 100
+  },
+  "ragAblation": {
+    "chunkSizeTokens": 4000,
+    "totalChunks": 470,
+    "ragBudgetTokens": 64000,
+    "ragSelectedChunks": 16,
+    "savantVerifiedEndpoints": 14,
+    "ragRecoveredEndpoints": 0,
+    "ragMissedEndpoints": 14,
+    "savantVerifiedSymbols": 7,
+    "ragRecoveredSymbols": 0,
+    "ragMissedSymbols": 7,
+    "savantVerifiedHidden": 12,
+    "ragRecoveredHidden": 0,
+    "ragMissedHidden": 12,
+    "explanation": "Across 470 chunks (~1.853.121 tokens), a 64K-token RAG window (top-16 BM25 chunks) missed 33 of 33 deterministically verified findings because minified symbols (e.g. a, e, n.r) lack semantic keywords and cross-chunk call chains span distant files."
+  },
+  "usage": {
+    "promptTokens": 1818994,
+    "completionTokens": 50417,
+    "reasoningTokens": 14991,
+    "cachedTokens": 0,
+    "totalTokens": 1869411,
+    "latencyMs": 736956,
+    "model": "subq-savant-1.4"
+  },
+  "rebuild": {
+    "analysisId": "0609d3e21ffd",
+    "createdAt": "2026-12-17T10:02:53.265Z",
+    "projectTitle": "Discord Desktop Host Rebuild",
+    "architectureNotes": "The minified Electron host was split into typed layers: shared constants and IPC channel types, a settings store, an IPC bridge, updater splash-progress aggregation, a DOM splash view, and a Discord clips verifier. The interactive clone reproduces the 300x300 splash palette and updater state machine from the bundle while adding an API trace drawer that fires the recovered IPC channels and endpoint shapes.",
+    "files": [
+      {
+        "path": "package.json",
+        "language": "json",
+        "description": "Project manifest and scripts",
+        "content": "{\n  \"name\": \"discord-desktop-host-rebuild\",\n  \"version\": \"1.0.0\",\n  \"private\": true,\n  \"description\": \"Clean-room rebuild of the Discord Electron host surfaces recovered from the bundle.\",\n  \"type\": \"commonjs\",\n  \"main\": \"dist/index.js\",\n  \"scripts\": {\n    \"build\": \"tsc -p tsconfig.json\",\n    \"typecheck\": \"tsc -p tsconfig.json --noEmit\",\n    \"test\": \"node --test dist/**/*.test.js\"\n  },\n  \"dependencies\": {\n    \"electron\": \"44.9.3\",\n    \"@sentry/browser\": \"10.75.0\",\n    \"@sentry/electron\": \"7.20.2\",\n    \"electron-log\": \"5.2.0\",\n    \"lodash\": \"4.17.21\"\n  },\n  \"devDependencies\": {\n    \"@types/lodash\": \"4.14.159\",\n    \"@types/node\": \"24.19.2\",\n    \"typescript\": \"5.6.3\"\n  }\n}"
+      },
+      {
+        "path": "tsconfig.json",
+        "language": "json",
+        "description": "TypeScript compiler configuration",
+        "content": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\",\n    \"module\": \"CommonJS\",\n    \"moduleResolution\": \"Node\",\n    \"lib\": [\"ES2022\", \"DOM\", \"DOM.Iterable\"],\n    \"strict\": true,\n    \"noUncheckedIndexedAccess\": true,\n    \"exactOptionalPropertyTypes\": false,\n    \"esModuleInterop\": true,\n    \"forceConsistentCasingInFileNames\": true,\n    \"skipLibCheck\": true,\n    \"resolveJsonModule\": true,\n    \"outDir\": \"dist\",\n    \"rootDir\": \"src\",\n    \"sourceMap\": true,\n    \"declaration\": true,\n    \"types\": [\"node\"]\n  },\n  \"include\": [\"src/**/*.ts\"],\n  \"exclude\": [\"node_modules\", \"dist\"]\n}"
+      },
+      {
+        "path": "src/types.ts",
+        "language": "typescript",
+        "description": "Shared host types and IPC contracts",
+        "content": "export type ReleaseChannel = 'stable' | 'ptb' | 'canary' | 'development' | (string & {});\n\nexport type AllowedAppPath =\n  | 'home'\n  | 'appData'\n  | 'desktop'\n  | 'documents'\n  | 'downloads'\n  | 'crashDumps'\n  | 'exe'\n  | 'videos'\n  | 'temp';\n\nexport type NativeModuleName =\n  | 'discord_voice'\n  | 'discord_utils'\n  | 'discord_media'\n  | 'discord_krisp'\n  | 'discord_overlay2'\n  | 'discord_desktop_core'\n  | 'discord_desktop_overlay'\n  | 'discord_notifications'\n  | 'discord_clips'\n  | 'discord_cloudsync'\n  | 'discord_zstd'\n  | 'discord_erlpack'\n  | 'discord_spellcheck'\n  | 'discord_rpc'\n  | 'discord_game_utils'\n  | 'discord_segment'\n  | 'discord_hook'\n  | 'discord_intents'\n  | 'discord_webauthn'\n  | 'discord_premap'\n  | 'discord_sysimg';\n\nexport interface TaskProgressMessage {\n  task: {\n    HostDownload?: { version: string; package_sha256: string; package_size?: number };\n    ModuleDownload?: {\n      version: { module: { name: string }; version: string };\n      package_sha256: string;\n      package_size?: number;\n    };\n    HostInstall?: { version: string; from_version?: string };\n    ModuleInstall?: {\n      version: { module: { name: string }; version: string };\n      from_version?: string;\n    };\n  };\n  state: 'Complete' | 'Failed' | 'Waiting' | 'Working' | string;\n  percent?: number;\n  bytesProcessed?: number;\n}\n\nexport interface SplashPhase {\n  current: number;\n  total: number;\n  progress: number;\n  started: boolean;\n  complete: boolean;\n}\n\nexport interface SplashSnapshot {\n  downloads: SplashPhase;\n  installs: SplashPhase;\n}\n\nexport type SplashStatus =\n  | 'checking-for-updates'\n  | 'downloading-updates'\n  | 'installing-updates'\n  | 'update-failure'\n  | 'launching';\n\nexport interface SplashUpdateState extends Partial<SplashSnapshot> {\n  status: SplashStatus;\n  seconds?: number;\n}\n\nexport interface ClipMetadata {\n  filepath: string;\n  metadata: Record<string, unknown> & { thumbnail?: string };\n  sizeBytes: number;\n}\n\nexport interface FrameViewOptions {\n  src: string;\n  sandbox: string;\n  allow: string;\n  referrerPolicy: 'origin' | 'no-referrer';\n  colorScheme?: 'light' | 'dark';\n  csp?: string;\n}\n\nexport interface FrameViewLayout {\n  frame: { x: number; y: number; width: number; height: number };\n  clip?: { x: number; y: number; width: number; height: number };\n  devicePixelRatio: number;\n}\n\nexport interface CaptureResult {\n  data: Uint8Array;\n  mimeType: 'image/png' | 'image/jpeg';\n  width: number;\n  height: number;\n}\n\nexport interface NotificationOptions {\n  title: string;\n  body?: string;\n  subtitle?: string;\n  silent?: boolean;\n  icon?: string;\n  identifier?: string;\n  tag?: string;\n  actions?: Array<{ type: 'button'; text: string }>;\n}\n\nexport interface SettingsFileContents {\n  [key: string]: unknown;\n}\n\nexport interface NativeModulePaths {\n  mainAppDirname: string;\n  browserModulePaths: string[];\n}\n\nexport interface EnvelopeHeaders {\n  event_id?: string;\n  sent_at?: string;\n  sdk?: { name: string; version: string };\n  dsn?: string;\n  trace?: Record<string, string>;\n}\n\nexport type EnvelopeItem = [Record<string, unknown>, unknown];\n\nexport interface Envelope {\n  headers: EnvelopeHeaders;\n  items: EnvelopeItem[];\n}\n\nexport interface IpcLogEntry {\n  time: string;\n  channel: string;\n  direction: 'invoke' | 'resolve' | 'send' | 'on' | 'http';\n  payload: unknown;\n}\n\nexport interface DiscoveredEndpoint {\n  method: string;\n  path: string;\n  summary: string;\n  request: string;\n  response: string;\n}"
+      },
+      {
+        "path": "src/config/flags.ts",
+        "language": "typescript",
+        "description": "Constants, channels, and allowlists recovered from the bundle",
+        "content": "import type { ReleaseChannel } from '../types';\n\nexport interface BootstrapConstants {\n  APP_COMPANY: string;\n  APP_DESCRIPTION: string;\n  APP_NAME: string;\n  APP_NAME_FOR_HUMANS: string;\n  APP_ID: string;\n  APP_PROTOCOL: string;\n  API_ENDPOINT: string;\n  NEW_UPDATE_ENDPOINT: string;\n  ALLOW_OPTIONAL_UPDATES: boolean;\n  LOG_LEVEL: string;\n}\n\nexport function createBootstrapConstants(\n  releaseChannel: ReleaseChannel,\n  settings: { get<T>(name: string, defaultValue?: T): T | undefined } | null,\n): BootstrapConstants {\n  const appNameSuffix = releaseChannel === 'stable'\n    ? ''\n    : releaseChannel.charAt(0).toUpperCase() + releaseChannel.slice(1);\n  const APP_NAME = `Discord${appNameSuffix}`;\n  return {\n    APP_COMPANY: 'Discord Inc',\n    APP_DESCRIPTION: 'Discord - https://discord.com',\n    APP_NAME,\n    APP_NAME_FOR_HUMANS: `Discord${appNameSuffix !== '' ? ` ${appNameSuffix}` : ''}`,\n    APP_ID: `com.squirrel.${APP_NAME}.${APP_NAME}`,\n    APP_PROTOCOL: 'Discord',\n    API_ENDPOINT: settings?.get('API_ENDPOINT') || 'https://discord.com/api',\n    NEW_UPDATE_ENDPOINT: settings?.get('NEW_UPDATE_ENDPOINT') || 'https://updates.discord.com/',\n    ALLOW_OPTIONAL_UPDATES: settings?.get('ALLOW_OPTIONAL_UPDATES', true) ?? true,\n    LOG_LEVEL: settings?.get('LOG_LEVEL') || 'info',\n  };\n}\n\nexport const DEFAULT_MAIN_WINDOW_ID = 0;\n\nexport const WEBAPP_PATHS = {\n  APP: '/app',\n  CONFERENCE_MODE: '/conference-mode',\n} as const;\n\nexport const MENU_EVENTS = {\n  OPEN_HELP: 'menu:open-help',\n  OPEN_SETTINGS: 'menu:open-settings',\n  CHECK_FOR_UPDATES: 'menu:check-for-updates',\n} as const;\n\nexport const ANALYTICS_EVENTS = {\n  APP_GET_ANALYTICS_EVENTS: 'APP_GET_ANALYTICS_EVENTS',\n  APP_PUSH_ANALYTICS: 'APP_PUSH_ANALYTICS',\n  APP_VIEWED: 'APP_VIEWED',\n  APP_LOADED: 'APP_LOADED',\n  APP_FIRST_RENDER_AFTER_READY_PAYLOAD: 'APP_FIRST_RENDER_AFTER_READY_PAYLOAD',\n} as const;\n\nexport const UPDATER_EVENTS = {\n  UPDATE_NOT_AVAILABLE: 'UPDATE_NOT_AVAILABLE',\n  CHECKING_FOR_UPDATES: 'CHECKING_FOR_UPDATES',\n  UPDATE_ERROR: 'UPDATE_ERROR',\n  UPDATE_AVAILABLE: 'UPDATE_AVAILABLE',\n  UPDATE_DOWNLOADED: 'UPDATE_DOWNLOADED',\n  CHECK_FOR_UPDATES: 'CHECK_FOR_UPDATES',\n  QUIT_AND_INSTALL: 'QUIT_AND_INSTALL',\n  UPDATER_HISTORY_QUERY_AND_TRUNCATE: 'UPDATER_HISTORY_QUERY_AND_TRUNCATE',\n  UPDATER_HISTORY_RESPONSE: 'UPDATER_HISTORY_RESPONSE',\n} as const;\n\nexport const ALLOWED_MEDIA_ORIGINS = {\n  K_ID: 'https://d3ogqhtsivkon3.cloudfront.net',\n  K_ID_V2: 'https://family.k-id.com',\n  K_ID_FACE_SCAN: 'https://age-verification-k-id.privately.swiss',\n} as const;\n\nexport const BUILD_OVERRIDE_COOKIE_NAME = 'buildOverride';\nexport const DISCORD_CLIP_PREFIX = 'disclip://';\nexport const DISCORD_CLIP_PROTOCOL = 'disclip';\n\nexport const RENDERER_SET_ALLOWLIST = [\n  'audioSubsystem',\n  'offloadAdmControls',\n  'debugLogging',\n  'asyncVideoInputDeviceInit',\n  'ALWAYS_ALLOW_UPDATES',\n  'ALLOW_OPTIONAL_UPDATES',\n  'openH264Enabled',\n  'DESKTOP_TTI_REMOVE_V8_CACHE_CLEAR',\n  'DESKTOP_TTI_REMOVE_SHADER_CACHE_CLEAR',\n  'DESKTOP_TTI_HTTP_CDT',\n  'DESKTOP_TTI_LEGACY_OVERLAY_WORKER',\n  'DESKTOP_PROCESS_POLLING_PERF',\n  'DESKTOP_TTI_UPDATE_CHECK_DEADLINE_MS',\n  'DESKTOP_PERF_KEEP_RENDERER_LOG_FILE_OPEN',\n  'DESKTOP_STAFF_LARGE_LOG_FILES',\n  'DESKTOP_NATIVE_PREMAP',\n  'DESKTOP_FULLSCREEN_POPUP_OCCLUSION',\n] as const;\n\nexport const RENDERER_SET_CHROMIUM_SWITCHES_ALLOWLIST: readonly string[] = [];\n\nexport const PREMAP_MODULES = [\n  'discord_voice',\n  'discord_zstd',\n  'discord_cloudsync',\n  'discord_media',\n] as const;\n\nexport const OPENH264_PIN = Object.freeze({\n  version: '2.7.0',\n  url: 'https://ciscobinary.openh264.org/libopenh264-2.7.0-linux64.8.so.bz2',\n  sha256: '1522f873a482923c5ec018a4415e1866898197528828c50f90fd300c94620df3',\n  filename: 'libopenh264-2.7.0-linux64.8.so',\n});\n\nexport const STAFF_DEV_TOOLS_VERSION_PATH = '/__development/staff_dev_tools/version';\nexport const STAFF_DEV_TOOLS_MODULE_PATH = '/__development/staff_dev_tools/module';\n\nexport const STAFF_DEV_TOOLS_PUBLIC_KEY = `-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAIoaTnSgNjloxqzHKGBXIp0F7JX3AaZKZCocqMBpSi/A=\n-----END PUBLIC KEY-----`;\n\nexport const SENTRY_DSN_ORIGIN = 'o64374.ingest.sentry.io';\nexport const SENTRY_DSN_PATH = '146342';"
+      },
+      {
+        "path": "src/settings/store.ts",
+        "language": "typescript",
+        "description": "JSON settings store with mtime-guarded saves",
+        "content": "import fs from 'node:fs';\nimport path from 'node:path';\nimport type { SettingsFileContents } from '../types';\n\nconst OBSOLETED_SETTINGS = ['USE_NEW_UPDATER', 'USE_RUST_BSPATCH'] as const;\n\nexport class SettingsStore {\n  public readonly path: string;\n  private lastSaved: string;\n  private lastModified: number;\n  private settings: SettingsFileContents;\n\n  constructor(root: string) {\n    this.path = path.join(root, 'settings.json');\n    try {\n      this.lastSaved = fs.readFileSync(this.path, 'utf-8');\n      this.settings = JSON.parse(this.lastSaved) as SettingsFileContents;\n    } catch {\n      this.lastSaved = '';\n      this.settings = {};\n    }\n    this.lastModified = this.lastModifiedOnDisk();\n    let modified = false;\n    for (const setting of OBSOLETED_SETTINGS) {\n      if (Object.prototype.hasOwnProperty.call(this.settings, setting)) {\n        delete this.settings[setting];\n        modified = true;\n      }\n    }\n    if (modified) this.save();\n  }\n\n  private lastModifiedOnDisk(): number {\n    try {\n      return fs.statSync(this.path).mtime.getTime();\n    } catch {\n      return 0;\n    }\n  }\n\n  public get<T>(key: string, defaultValue?: T): T | undefined {\n    if (Object.prototype.hasOwnProperty.call(this.settings, key)) {\n      return this.settings[key] as T;\n    }\n    return defaultValue;\n  }\n\n  public set<T>(key: string, value: T | null): void {\n    if (value === null) delete this.settings[key];\n    else this.settings[key] = value;\n  }\n\n  public save(): boolean {\n    if (this.lastModified !== 0 && this.lastModified !== this.lastModifiedOnDisk()) {\n      return false;\n    }\n    try {\n      const toSave = JSON.stringify(this.settings, null, 2);\n      if (this.lastSaved !== toSave) {\n        this.lastSaved = toSave;\n        fs.writeFileSync(this.path, toSave);\n        this.lastModified = this.lastModifiedOnDisk();\n      }\n      return true;\n    } catch {\n      return false;\n    }\n  }\n\n  public toJSON(): SettingsFileContents {\n    return { ...this.settings };\n  }\n}"
+      },
+      {
+        "path": "src/ipc/bridge.ts",
+        "language": "typescript",
+        "description": "DiscordIPC wrapper and channel prefix normalization",
+        "content": "const DISCORD_PREFIX_REGEX = /^DISCORD_/;\n\nexport function getDiscordIPCEvent(event: string): string {\n  return DISCORD_PREFIX_REGEX.test(event) ? event : `DISCORD_${event}`;\n}\n\nexport interface IpcMainLike {\n  on(channel: string, listener: (...args: unknown[]) => void): unknown;\n  handle(channel: string, listener: (...args: unknown[]) => unknown): unknown;\n  removeListener(channel: string, listener: (...args: unknown[]) => void): unknown;\n}\n\nexport interface IpcRendererLike {\n  send(channel: string, ...args: unknown[]): void;\n  invoke(channel: string, ...args: unknown[]): Promise<unknown>;\n  sendSync(channel: string, ...args: unknown[]): unknown;\n  on(channel: string, listener: (...args: unknown[]) => void): unknown;\n}\n\nexport type IpcListener = (...args: unknown[]) => unknown;\n\nexport interface MainIpcBridge {\n  on(event: string, listener: IpcListener): void;\n  removeListener(event: string, listener: IpcListener): void;\n  reply(event: { sender: { send(channel: string, ...args: unknown[]): void } }, channel: string, ...args: unknown[]): void;\n  handle(event: string, listener: IpcListener): unknown;\n}\n\nexport interface RendererIpcBridge {\n  send(...args: unknown[]): void;\n  invoke(...args: unknown[]): Promise<unknown>;\n  sendSync(...args: unknown[]): unknown;\n  on(channel: string, listener: IpcListener): void;\n}\n\nexport function createMainIpcBridge(ipcMain: IpcMainLike): MainIpcBridge {\n  return {\n    on: (event, callback) => {\n      ipcMain.on(getDiscordIPCEvent(event), callback);\n    },\n    removeListener: (event, callback) => {\n      ipcMain.removeListener(getDiscordIPCEvent(event), callback);\n    },\n    reply: (event, channel, ...args) => {\n      event.sender.send(getDiscordIPCEvent(channel), ...args);\n    },\n    handle: (event, callback) => {\n      return ipcMain.handle(getDiscordIPCEvent(event), callback);\n    },\n  };\n}\n\nexport function createRendererIpcBridge(ipcRenderer: IpcRendererLike): RendererIpcBridge {\n  return {\n    send: (...args) => ipcRenderer.send(...args),\n    invoke: (...args) => ipcRenderer.invoke(...args),\n    sendSync: (...args) => ipcRenderer.sendSync(...args),\n    on: (channel, listener) => ipcRenderer.on(channel, listener),\n  };\n}\n\nexport const DiscordIPC = {\n  main: {\n    on(ipcMain: IpcMainLike, channel: string, listener: IpcListener): void {\n      ipcMain.on(channel, (...args) => listener.apply(this, args));\n    },\n    handle(ipcMain: IpcMainLike, channel: string, listener: IpcListener) {\n      return ipcMain.handle(channel, (...args) => listener.apply(this, args));\n    },\n  },\n  renderer: {\n    sendSync(ipcRenderer: IpcRendererLike, ...args: unknown[]) {\n      return ipcRenderer.sendSync.apply(ipcRenderer, args as [string, ...unknown[]]);\n    },\n    invoke(ipcRenderer: IpcRendererLike, ...args: unknown[]) {\n      return ipcRenderer.invoke.apply(ipcRenderer, args as [string, ...unknown[]]);\n    },\n    on(ipcRenderer: IpcRendererLike, channel: string, listener: IpcListener) {\n      ipcRenderer.on(channel, (...args) => listener.apply(this, args));\n    },\n  },\n};"
+      },
+      {
+        "path": "src/updater/splash-progress.ts",
+        "language": "typescript",
+        "description": "Splash update progress aggregation and status text",
+        "content": "import type { SplashPhase, SplashSnapshot, SplashUpdateState, TaskProgressMessage } from '../types';\n\ninterface DownloadTask {\n  packageSize?: number;\n  percent: number;\n  started: boolean;\n  complete: boolean;\n}\n\nexport class TaskProgress {\n  public readonly tasks = new Map<string, DownloadTask>();\n  public started = false;\n\n  public record(progress: TaskProgressMessage, task: NonNullable<TaskProgressMessage['task']['HostDownload'] | TaskProgressMessage['task']['ModuleDownload']>): void {\n    const key = JSON.stringify([task.version, task.package_sha256]);\n    const previous = this.tasks.get(key);\n    const complete = previous?.complete === true || progress.state === 'Complete';\n    const started = previous?.started === true || progress.state === 'Working' || complete;\n    const reported = Number.isFinite(progress.percent)\n      ? Math.max(0, Math.min(99, progress.percent as number))\n      : 0;\n    this.tasks.set(key, {\n      packageSize: previous?.packageSize ?? task.package_size,\n      percent: complete ? 100 : Math.max(previous?.percent ?? 0, reported),\n      started,\n      complete,\n    });\n    this.started ||= started;\n  }\n\n  public finish(): void {\n    for (const task of this.tasks.values()) {\n      task.percent = 100;\n      task.started = true;\n      task.complete = true;\n    }\n    this.started ||= this.tasks.size > 0;\n  }\n}\n\nexport class PhaseTotals {\n  public progress = 0;\n  public current = 0;\n\n  public snapshot(percent: number, finished: number, total: number, started: boolean, complete = total > 0 && finished === total): SplashPhase {\n    this.progress = Math.max(this.progress, percent);\n    if (started) this.current = Math.max(this.current, Math.min(finished + 1, total));\n    return { current: this.current, total, progress: this.progress, started, complete };\n  }\n}\n\nexport class SplashUpdateProgress {\n  public readonly downloads = new TaskProgress();\n  public readonly installs = new TaskProgress();\n  public readonly downloadTotals = new PhaseTotals();\n  public readonly installTotals = new PhaseTotals();\n\n  public record(progress: TaskProgressMessage): void {\n    const download = progress.task.HostDownload ?? progress.task.ModuleDownload;\n    const install = progress.task.HostInstall ?? progress.task.ModuleInstall;\n    if (download != null) this.downloads.record(progress, download);\n    if (install != null) this.installs.record(progress, install);\n  }\n\n  public finish(): void {\n    this.downloads.finish();\n    this.installs.finish();\n  }\n\n  public snapshot(): SplashSnapshot {\n    const keys = new Set([...this.downloads.tasks.keys(), ...this.installs.tasks.keys()]);\n    const sizes = new Map(\n      [...keys].map((key) => [\n        key,\n        this.downloads.tasks.get(key)?.packageSize ?? this.installs.tasks.get(key)?.packageSize,\n      ]),\n    );\n    const useSizes = [...sizes.values()].every(\n      (size) => size != null && Number.isFinite(size) && size > 0,\n    );\n    let totalWeight = 0;\n    let downloadPercent = 0;\n    let installPercent = 0;\n    let downloaded = 0;\n    let installed = 0;\n    let pendingDownloads = 0;\n\n    for (const key of keys) {\n      const weight = useSizes ? sizes.get(key) ?? 1 : 1;\n      totalWeight += weight;\n      const download = this.downloads.tasks.get(key);\n      const install = this.installs.tasks.get(key);\n      downloadPercent += Math.max(download?.percent ?? 0, install?.percent ?? 0) * weight;\n      installPercent += (install?.percent ?? 0) * weight;\n      const isDownloaded = download != null ? download.complete : install?.started === true;\n      if (isDownloaded) downloaded += 1;\n      if (download != null && !download.complete) pendingDownloads += 1;\n      if (install != null ? install.complete : isDownloaded) installed += 1;\n    }\n\n    const total = keys.size;\n    return {\n      downloads: this.downloadTotals.snapshot(\n        totalWeight > 0 ? downloadPercent / totalWeight : 0,\n        downloaded,\n        total,\n        this.downloads.started || downloaded > 0,\n        total > 0 && pendingDownloads === 0,\n      ),\n      installs: this.installTotals.snapshot(\n        totalWeight > 0 ? installPercent / totalWeight : 0,\n        installed,\n        total,\n        this.installs.started,\n      ),\n    };\n  }\n}\n\nexport function getStatusText(state: SplashUpdateState): string {\n  switch (state.status) {\n    case 'installing-updates':\n    case 'downloading-updates': {\n      const active = (() => {\n        const { downloads, installs } = state;\n        if (downloads == null || installs == null) return null;\n        return downloads.total > 0 && !downloads.complete\n          ? { status: 'downloading-updates' as const, ...downloads }\n          : { status: 'installing-updates' as const, ...installs };\n      })() ?? state;\n      if (active.status === 'installing-updates') {\n        return active.current === 0\n          ? 'Installing updates…'\n          : `Installing update ${Number(active.current ?? 0)} of ${Number(active.total ?? 0)}…`;\n      }\n      return active.current === 0\n        ? 'Downloading updates…'\n        : `Downloading update ${Number(active.current ?? 0)} of ${Number(active.total ?? 0)}…`;\n    }\n    case 'update-failure':\n      return `Update failed — retrying in ${Number(state.seconds ?? 0)} sec…`;\n    case 'launching':\n      return 'Starting…';\n    default:\n      return 'Checking for updates…';\n  }\n}\n\nexport function getProgressFills(state: SplashUpdateState): { back: number; front: number } | null {\n  if (state.status !== 'downloading-updates' && state.status !== 'installing-updates') return null;\n  const { downloads, installs } = state;\n  if (downloads == null || installs == null) return null;\n  if (downloads.total === 0 && installs.total === 0) return null;\n  return { back: downloads.progress, front: Math.min(installs.progress, downloads.progress) };\n}"
+      },
+      {
+        "path": "src/clips/clip-verifier.ts",
+        "language": "typescript",
+        "description": "Discord clip MP4 UUID box and JPEG comment verification",
+        "content": "import { promises as fs } from 'node:fs';\nimport path from 'node:path';\n\nexport const INVALID_FILE_ERROR = 'Invalid file';\nexport const DISCORD_UUID = 'a1c8529933464db888f083f57a75a5ef';\nconst UUID_BOX_NAME = 'uuid';\n\nexport enum DiscordMP4ErrorReason {\n  NOT_MP4_EXTENSION = 'not-mp4-extension',\n  NOT_MP4_SIGNATURE = 'not-mp4-signature',\n  MALFORMED_BOX = 'malformed-box',\n  NO_DISCORD_UUID_BOX = 'no-discord-uuid-box',\n  NO_METADATA = 'no-metadata',\n  RENAME_NOT_ALLOWED = 'rename-not-allowed',\n  OUTPUT_ALREADY_EXISTS = 'output-already-exists',\n  MALFORMED_RECIPE = 'malformed-recipe',\n}\n\nexport class InvalidFileError extends Error {\n  public readonly reason: string;\n  public readonly recoverable: boolean;\n\n  constructor(reason: string, recoverable = false) {\n    super(`${INVALID_FILE_ERROR}: ${reason}`);\n    this.reason = reason;\n    this.recoverable = recoverable;\n  }\n}\n\nfunction verifyIsMP4(buffer: Buffer): void {\n  if (buffer.toString('ascii', 4, 12) !== 'ftypisom') {\n    throw new InvalidFileError(DiscordMP4ErrorReason.NOT_MP4_SIGNATURE);\n  }\n}\n\nfunction verifyHasMP4Extension(filename: string): void {\n  if (path.parse(filename).ext.toLowerCase() !== '.mp4') {\n    throw new InvalidFileError(DiscordMP4ErrorReason.NOT_MP4_EXTENSION);\n  }\n}\n\nfunction getBoxSize(buffer: Buffer, startIndex: number): number {\n  return buffer.readUInt32BE(startIndex);\n}\n\nfunction isDiscordUUIDBox(buffer: Buffer, startIndex: number): boolean {\n  return (\n    buffer.toString('ascii', startIndex + 4, startIndex + 8) === UUID_BOX_NAME &&\n    buffer.toString('hex', startIndex + 8, startIndex + 24) === DISCORD_UUID\n  );\n}\n\nexport async function readExactly({\n  handle,\n  buffer,\n  position,\n  length,\n}: {\n  handle: fs.FileHandle;\n  buffer: Buffer;\n  position: number;\n  length?: number;\n}): Promise<void> {\n  let bytesRead = 0;\n  const target = length ?? buffer.byteLength;\n  while (bytesRead < target) {\n    const result = await handle.read(buffer, bytesRead, target - bytesRead, position + bytesRead);\n    if (result.bytesRead === 0) throw new Error('Unexpected end of file');\n    bytesRead += result.bytesRead;\n  }\n}\n\nexport async function findDiscordUUIDBox(\n  handle: fs.FileHandle,\n  fileSize: number,\n): Promise<{ position: number; boxSize: number }> {\n  const headerBuffer = Buffer.alloc(24);\n  await readExactly({ handle, buffer: headerBuffer, position: 0 });\n  verifyIsMP4(headerBuffer);\n\n  let currentIndex = getBoxSize(headerBuffer, 0);\n  while (currentIndex < fileSize) {\n    await readExactly({ handle, buffer: headerBuffer, position: currentIndex });\n    const boxSize = getBoxSize(headerBuffer, 0);\n    if (boxSize < 8) throw new InvalidFileError(DiscordMP4ErrorReason.MALFORMED_BOX);\n    if (isDiscordUUIDBox(headerBuffer, 0)) return { position: currentIndex, boxSize };\n    currentIndex += boxSize;\n  }\n  throw new InvalidFileError(DiscordMP4ErrorReason.NO_DISCORD_UUID_BOX);\n}\n\nexport async function verifyDiscordMP4(filepath: string): Promise<void> {\n  verifyHasMP4Extension(filepath);\n  const handle = await fs.open(filepath, 'r');\n  try {\n    const stats = await handle.stat();\n    await findDiscordUUIDBox(handle, stats.size);\n  } finally {\n    await handle.close();\n  }\n}\n\nexport async function verifyNewDiscordMP4Path(filepath: string): Promise<void> {\n  verifyHasMP4Extension(filepath);\n  try {\n    await fs.stat(filepath);\n  } catch (error) {\n    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return;\n    throw error;\n  }\n  throw new InvalidFileError(DiscordMP4ErrorReason.OUTPUT_ALREADY_EXISTS);\n}\n\nexport async function getClipMetadata(\n  filename: string,\n  dirPath: string,\n): Promise<{ filepath: string; metadata: Record<string, unknown>; sizeBytes: number } | null> {\n  try {\n    verifyHasMP4Extension(filename);\n  } catch {\n    return null;\n  }\n  const filepath = path.join(dirPath, filename);\n  const handle = await fs.open(filepath, 'r');\n  try {\n    const stats = await handle.stat();\n    const { position, boxSize } = await findDiscordUUIDBox(handle, stats.size);\n    const metadataBuffer = Buffer.alloc(boxSize - 24);\n    await readExactly({ handle, buffer: metadataBuffer, position: position + 24 });\n    const metadata = JSON.parse(metadataBuffer.toString('utf-8')) as Record<string, unknown>;\n    return { filepath, metadata, sizeBytes: stats.size };\n  } catch {\n    return null;\n  } finally {\n    await handle.close();\n  }\n}\n\nexport async function extractJpegComment(filepath: string): Promise<string | null> {\n  const handle = await fs.open(filepath, 'r');\n  try {\n    const headerBuffer = Buffer.alloc(2);\n    await readExactly({ handle, buffer: headerBuffer, position: 0 });\n    if (headerBuffer[0] !== 0xff || headerBuffer[1] !== 0xd8) return null;\n    let position = 2;\n    const markerBuffer = Buffer.alloc(4);\n    for (;;) {\n      await readExactly({ handle, buffer: markerBuffer, position });\n      if (markerBuffer[0] !== 0xff) return null;\n      const markerType = markerBuffer[1];\n      const segmentLength = markerBuffer.readUInt16BE(2);\n      if (markerType === 0xfe) {\n        const commentLength = segmentLength - 2;\n        const commentBuffer = Buffer.alloc(commentLength);\n        await readExactly({ handle, buffer: commentBuffer, position: position + 4 });\n        return commentBuffer.toString('utf-8');\n      }\n      if (markerType === 0xda) return null;\n      position += 2 + segmentLength;\n    }\n  } finally {\n    await handle.close();\n  }\n}\n\nexport async function moveClip(sourcePath: string, destPath: string): Promise<void> {\n  try {\n    if (path.basename(sourcePath) !== path.basename(destPath)) {\n      throw new InvalidFileError(DiscordMP4ErrorReason.RENAME_NOT_ALLOWED);\n    }\n    await verifyDiscordMP4(sourcePath);\n    await fs.rename(sourcePath, destPath);\n  } catch (error) {\n    const reason = error instanceof InvalidFileError\n      ? error.reason\n      : (error as NodeJS.ErrnoException).code ?? `unknown move failure: ${String(error)}`;\n    throw new Error(`${INVALID_FILE_ERROR}: ${reason}`);\n  }\n}"
+      },
+      {
+        "path": "src/ui/splash-view.ts",
+        "language": "typescript",
+        "description": "DOM renderer for the updater splash screen",
+        "content": "import type { SplashUpdateState } from '../types';\nimport { getProgressFills, getStatusText } from '../updater/splash-progress';\n\nexport interface SplashViewOptions {\n  mount: HTMLElement;\n  quotes: readonly string[];\n  buildOverride: string | null;\n  onClearBuildOverride: () => void | Promise<void>;\n}\n\nexport interface SplashView {\n  render(state: SplashUpdateState, quoteIndex?: number): void;\n  setBuildOverride(value: string | null): void;\n  destroy(): void;\n}\n\nconst createProgressElement = (state: SplashUpdateState, fills: { back: number; front: number }): HTMLElement => {\n  const progress = document.createElement('div');\n  progress.className = 'progress';\n  const bar = document.createElement('div');\n  bar.className = 'progress-bar';\n  bar.setAttribute('role', 'progressbar');\n  bar.setAttribute('aria-label', getStatusText(state));\n  bar.setAttribute('aria-valuemin', '0');\n  bar.setAttribute('aria-valuemax', '100');\n  bar.setAttribute('aria-valuenow', String(fills.back ?? fills.front));\n\n  const buffered = document.createElement('div');\n  buffered.className = 'complete buffered';\n  buffered.style.width = `${fills.back}%`;\n  bar.appendChild(buffered);\n\n  const front = document.createElement('div');\n  front.className = 'complete';\n  front.style.width = `${fills.front}%`;\n  bar.appendChild(front);\n\n  progress.appendChild(bar);\n  return progress;\n};\n\nexport function createSplashView(options: SplashViewOptions): SplashView {\n  let buildOverride = options.buildOverride;\n  let latestState: SplashUpdateState = { status: 'checking-for-updates' };\n  let latestQuoteIndex = 0;\n\n  const render = (): void => {\n    const fills = getProgressFills(latestState);\n    const quote = options.quotes[latestQuoteIndex % Math.max(options.quotes.length, 1)] ?? '';\n    options.mount.innerHTML = `\n      <div id=\"splash\">\n        <div class=\"splash-inner\">\n          <div class=\"orb\" aria-hidden=\"true\"><div class=\"orb-core\"></div></div>\n          <div class=\"splash-text\">\n            <span class=\"splash-status\">${escapeHtml(getStatusText(latestState))}</span>\n            <span class=\"splash-quote\">${escapeHtml(quote)}</span>\n            ${fills ? createProgressElement(latestState, fills).outerHTML : '<div class=\"progress-placeholder\">&nbsp;</div>'}\n          </div>\n          ${buildOverride != null ? `\n            <div class=\"splash-text splash-build-override\">\n              <span>Override: ${escapeHtml(buildOverride)}</span>\n              <button class=\"build-override-clear-button\" id=\"build-override-clear\" type=\"button\">clear?</button>\n            </div>` : ''}\n        </div>\n      </div>\n    `;\n    options.mount.querySelector<HTMLButtonElement>('#build-override-clear')?.addEventListener('click', () => {\n      void options.onClearBuildOverride();\n    });\n  };\n\n  render();\n\n  return {\n    render(state, quoteIndex) {\n      latestState = state;\n      if (quoteIndex != null) latestQuoteIndex = quoteIndex;\n      render();\n    },\n    setBuildOverride(value) {\n      buildOverride = value;\n      render();\n    },\n    destroy() {\n      options.mount.replaceChildren();\n    },\n  };\n}\n\nfunction escapeHtml(value: string): string {\n  return value\n    .replace(/&/g, '&amp;')\n    .replace(/</g, '&lt;')\n    .replace(/>/g, '&gt;')\n    .replace(/\"/g, '&quot;')\n    .replace(/'/g, '&#039;');\n}"
+      },
+      {
+        "path": "src/styles.css",
+        "language": "css",
+        "description": "Splash palette and layout tokens from the production bundle",
+        "content": ":root {\n  --primary-font: 'gg sans', 'Helvetica Neue', Helvetica, Arial, 'Lucida Grande', sans-serif;\n  --monospace-font: Menlo, Consolas, Monaco, monospace;\n  --brand-purple: #5865f2;\n  --hint-purple: #bbc0fb;\n  --dark-purple: #4e59e0;\n\n  --status-red: #ed4245;\n  --status-green: #3ba55c;\n  --status-yellow: #fee75c;\n  --status-grey: #747f8d;\n\n  --link: #00b0f4;\n\n  --white: #fff;\n  --white-1: #f9f9f9;\n  --white-2: #f3f3f3;\n  --white-3: #f0f0f0;\n  --white-4: #eceeef;\n  --white-5: #ebebeb;\n  --white-6: #e9e7e7;\n  --white-7: #dbdde1;\n  --white-8: #cdcdcd;\n  --placeholder: #dadddf;\n\n  --black: #000;\n  --orange: #f26522;\n  --guilds-grey: #1e2124;\n  --channels-grey: #2e3136;\n  --account-grey: #282b30;\n  --chat-grey: #36393e;\n  --unread-grey: #8a8e94;\n  --grey-1: #99aab5;\n  --grey-2: #87909c;\n  --grey-3: #737f8d;\n  --grey-4: #949494;\n\n  --twitch: #593695;\n  --youtube: #cb2120;\n  --xbox: #107c10;\n}\n\n* {\n  box-sizing: border-box;\n  user-select: none;\n  cursor: default;\n}\n\nbody,\nhtml {\n  padding: 0;\n  margin: 0;\n  overflow: hidden;\n  width: 300px;\n  height: 300px;\n  background-color: var(--account-grey);\n  font-family: var(--primary-font);\n}\n\n#splash {\n  background: var(--account-grey);\n  position: absolute;\n  inset: 0;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  z-index: 3000;\n  transform: translateZ(0);\n  padding-bottom: 10px;\n}\n\n.splash-inner {\n  text-align: center;\n}\n\n.splash-inner img {\n  width: 200px;\n  height: 200px;\n}\n\n.splash-text {\n  position: relative;\n  top: -30px;\n}\n\n.splash-text > span {\n  color: var(--unread-grey);\n  font-size: 12px;\n  font-family: var(--primary-font);\n  font-weight: 600;\n  display: block;\n}\n\n.splash-text > span.splash-status {\n  color: var(--white);\n  font-weight: 500;\n  font-size: 16px;\n  font-variant-numeric: tabular-nums;\n}\n\n.progress {\n  display: flex;\n  justify-content: center;\n  margin-top: 10px;\n}\n\n.progress .progress-bar {\n  height: 8px;\n  border-radius: 4px;\n  width: 180px;\n  background-color: rgba(255, 255, 255, 0.1);\n  position: relative;\n}\n\n.progress .progress-bar .complete {\n  position: relative;\n  border-radius: 4px;\n  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.1), inset 0 1px 0 0 rgba(255, 255, 255, 0.1);\n  height: 100%;\n  background-color: var(--grey-3);\n}\n\n.progress .progress-bar .complete.buffered {\n  position: absolute;\n  top: 0;\n  left: 0;\n  opacity: 0.4;\n  box-shadow: none;\n}\n\n.progress-placeholder {\n  margin-top: 10px;\n  height: 8px;\n}\n\n.build-override-clear-button {\n  background: none;\n  border: none;\n  color: var(--dark-purple);\n  cursor: pointer;\n  text-decoration: underline;\n  margin-top: 5px;\n  margin-left: 5px;\n  font-size: 11px;\n}\n\n.build-override-clear-button:hover {\n  text-decoration: none;\n}\n\n.orb {\n  width: 200px;\n  height: 200px;\n  margin: 0 auto;\n  position: relative;\n  display: grid;\n  place-items: center;\n}\n\n.orb-core {\n  width: 92px;\n  height: 92px;\n  border-radius: 50%;\n  background: radial-gradient(circle at 35% 30%, #8f9bff 0%, var(--brand-purple) 38%, #3b43a8 72%, #23275c 100%);\n  box-shadow: 0 0 40px rgba(88, 101, 242, 0.55), inset 0 0 24px rgba(255, 255, 255, 0.18);\n  animation: breathe 2.8s ease-in-out infinite;\n}\n\n@keyframes breathe {\n  0%, 100% { transform: scale(0.94); opacity: 0.86; }\n  50% { transform: scale(1.06); opacity: 1; }\n}"
+      },
+      {
+        "path": "README.md",
+        "language": "markdown",
+        "description": "Rebuild overview, security notes, and run instructions",
+        "content": "# Discord Desktop Host Rebuild\n\nClean-room, typed reconstruction of the surfaces found in Discord's Electron host bundles.\n\n## What was recovered\n\n- **Bootstrapper** (`bundle.js`): splash updater, native updater bridge, GPU switches, crash reporting.\n- **Core host** (`bundle.js`): IPC handlers for tray, notifications, clips, power monitor, frame views,\n  frame debugger, spellcheck, settings, and native modules.\n- **Preload bridges** (`mainScreenPreload.js`, `frameViewPreload.js`): the narrow `DiscordNative` API.\n- **Splash screen** (`splashScreenPreload.js`, `splash/index.html`, `splash/index.css`): updater state rendering.\n\n## Layout\n\n```\nsrc/\n  types.ts                 shared IPC, updater, clip, frame-view types\n  config/flags.ts          constants, allowlists, channel names\n  settings/store.ts        mtime-guarded settings.json store\n  ipc/bridge.ts            DiscordIPC main/renderer wrappers\n  updater/splash-progress.ts  progress aggregation + status text\n  clips/clip-verifier.ts   Discord MP4 UUID box / JPEG comment verification\n  ui/splash-view.ts        DOM splash renderer\n  styles.css               palette and layout tokens\n```\n\n## Security notes\n\nThe host trusts the web app origin, a buildOverride cookie, a renderer settings allowlist, and a\nsignature-verified staff dev-tools bundle. The frame debugger exposes a curated CDP surface to the\nactivity frame; it can evaluate JavaScript in that frame. Content protection is Windows-only.\n\n## Build\n\n```sh\nnpm install\nnpm run build\nnpm run typecheck\n```\n\n## Run the interactive clone\n\nOpen the `HODOKU_LIVE_APP` HTML document in a browser. It reproduces the splash updater state machine,\nquote rotation, build-override display, and an API trace drawer for the recovered IPC channels and HTTP\norigins. No external CDN resources are used."
+      }
+    ],
+    "liveAppHtml": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<title>Discord Updater</title>\n<style>\n  :root {\n    --primary-font: 'gg sans', 'Helvetica Neue', Helvetica, Arial, 'Lucida Grande', sans-serif;\n    --monospace-font: Menlo, Consolas, Monaco, monospace;\n    --brand-purple: #5865f2;\n    --hint-purple: #bbc0fb;\n    --dark-purple: #4e59e0;\n    --status-red: #ed4245;\n    --status-green: #3ba55c;\n    --status-yellow: #fee75c;\n    --status-grey: #747f8d;\n    --link: #00b0f4;\n    --white: #fff;\n    --white-1: #f9f9f9;\n    --white-2: #f3f3f3;\n    --white-3: #f0f0f0;\n    --white-4: #eceeef;\n    --white-5: #ebebeb;\n    --white-6: #e9e7e7;\n    --white-7: #dbdde1;\n    --white-8: #cdcdcd;\n    --placeholder: #dadddf;\n    --black: #000;\n    --orange: #f26522;\n    --guilds-grey: #1e2124;\n    --channels-grey: #2e3136;\n    --account-grey: #282b30;\n    --chat-grey: #36393e;\n    --unread-grey: #8a8e94;\n    --grey-1: #99aab5;\n    --grey-2: #87909c;\n    --grey-3: #737f8d;\n    --grey-4: #949494;\n  }\n  * { box-sizing: border-box; }\n  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; }\n  body {\n    font-family: var(--primary-font);\n    background: #16171a;\n    color: var(--white);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n  }\n  #stage {\n    position: relative;\n    width: 300px;\n    height: 300px;\n  }\n  #splash {\n    background: var(--account-grey);\n    position: absolute;\n    inset: 0;\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    padding-bottom: 10px;\n    z-index: 10;\n    transform: translateZ(0);\n  }\n  .splash-inner { text-align: center; width: 100%; }\n  .orb {\n    width: 200px;\n    height: 200px;\n    margin: 0 auto;\n    position: relative;\n    display: grid;\n    place-items: center;\n  }\n  .orb::before, .orb::after {\n    content: '';\n    position: absolute;\n    inset: 0;\n    border-radius: 50%;\n    border: 2px solid transparent;\n  }\n  .orb::before {\n    border-top-color: var(--brand-purple);\n    border-right-color: var(--hint-purple);\n    animation: orbit 2.2s linear infinite;\n  }\n  .orb::after {\n    inset: 22px;\n    border-bottom-color: var(--brand-purple);\n    border-left-color: rgba(187, 192, 251, 0.6);\n    animation: orbit-reverse 3.1s linear infinite;\n  }\n  .orb-core {\n    width: 92px;\n    height: 92px;\n    border-radius: 50%;\n    background: radial-gradient(circle at 35% 30%, #8f9bff 0%, var(--brand-purple) 38%, #3b43a8 72%, #23275c 100%);\n    box-shadow: 0 0 40px rgba(88, 101, 242, 0.55), inset 0 0 24px rgba(255,255,255,0.18);\n    animation: breathe 2.8s ease-in-out infinite;\n  }\n  @keyframes orbit { to { transform: rotate(360deg); } }\n  @keyframes orbit-reverse { to { transform: rotate(-360deg); } }\n  @keyframes breathe {\n    0%, 100% { transform: scale(0.94); opacity: 0.86; }\n    50% { transform: scale(1.06); opacity: 1; }\n  }\n  .splash-text { position: relative; top: -30px; }\n  .splash-text > span {\n    color: var(--unread-grey);\n    font-size: 12px;\n    font-family: var(--primary-font);\n    font-weight: 600;\n    display: block;\n  }\n  .splash-text > span.splash-status {\n    color: var(--white);\n    font-weight: 500;\n    font-size: 16px;\n    font-variant-numeric: tabular-nums;\n  }\n  .splash-quote { margin-top: 4px; min-height: 15px; color: var(--grey-2); font-style: italic; }\n  .progress { display: flex; justify-content: center; margin-top: 10px; }\n  .progress-bar {\n    height: 8px;\n    border-radius: 4px;\n    width: 180px;\n    background-color: rgba(255, 255, 255, 0.1);\n    position: relative;\n  }\n  .progress-bar .complete {\n    position: relative;\n    border-radius: 4px;\n    box-shadow: 0 2px 4px 0 rgba(0,0,0,0.1), inset 0 1px 0 0 rgba(255,255,255,0.1);\n    height: 100%;\n    background-color: var(--grey-3);\n  }\n  .progress-bar .complete.buffered {\n    position: absolute;\n    top: 0;\n    left: 0;\n    opacity: 0.4;\n    box-shadow: none;\n  }\n  .progress-placeholder { margin-top: 10px; height: 8px; }\n  .splash-build-override { margin-top: 6px; }\n  .build-override-clear-button {\n    background: none;\n    border: none;\n    color: var(--dark-purple);\n    cursor: pointer;\n    text-decoration: underline;\n    margin-top: 5px;\n    margin-left: 5px;\n    font-size: 11px;\n    font-family: var(--primary-font);\n  }\n  .build-override-clear-button:hover { text-decoration: none; color: var(--hint-purple); }\n\n  .sandbox {\n    position: fixed;\n    left: 16px;\n    bottom: 16px;\n    display: flex;\n    gap: 8px;\n    flex-wrap: wrap;\n    z-index: 40;\n  }\n  .sandbox button, .trace-toggle, .trace-tab, .trace-close, .endpoint-fire {\n    font-family: var(--primary-font);\n    background: #232428;\n    color: var(--white);\n    border: 1px solid #3a3c42;\n    border-radius: 6px;\n    padding: 7px 11px;\n    font-size: 12px;\n    font-weight: 600;\n    cursor: pointer;\n    transition: background 120ms ease, border-color 120ms ease;\n  }\n  .sandbox button:hover, .trace-toggle:hover, .trace-tab:hover, .trace-close:hover, .endpoint-fire:hover {\n    background: #2f3137;\n    border-color: var(--brand-purple);\n  }\n  .trace-toggle { position: fixed; right: 16px; bottom: 16px; z-index: 60; }\n  .trace-drawer {\n    position: fixed;\n    top: 0;\n    right: 0;\n    bottom: 0;\n    width: min(560px, 100vw);\n    background: #111214;\n    border-left: 1px solid #2b2d31;\n    z-index: 50;\n    display: flex;\n    flex-direction: column;\n    transform: translateX(100%);\n    transition: transform 180ms ease;\n  }\n  .trace-drawer.open { transform: translateX(0); }\n  .trace-head {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    padding: 14px 16px;\n    border-bottom: 1px solid #2b2d31;\n  }\n  .trace-head h2 { margin: 0; font-size: 14px; letter-spacing: 0.01em; }\n  .trace-tabs { display: flex; gap: 6px; padding: 10px 16px; border-bottom: 1px solid #2b2d31; }\n  .trace-tab.active { background: var(--brand-purple); border-color: var(--brand-purple); }\n  .trace-body { flex: 1; overflow: auto; padding: 12px 16px; }\n  .trace-panel { display: none; }\n  .trace-panel.active { display: block; }\n  .trace-log { display: flex; flex-direction: column; gap: 8px; }\n  .trace-entry {\n    border: 1px solid #2b2d31;\n    border-radius: 8px;\n    padding: 8px 10px;\n    background: #17181b;\n    font-family: var(--monospace-font);\n    font-size: 11px;\n    line-height: 1.5;\n  }\n  .trace-entry .meta { display: flex; justify-content: space-between; gap: 8px; color: var(--grey-2); margin-bottom: 4px; }\n  .trace-entry .channel { color: var(--hint-purple); font-weight: 700; }\n  .trace-entry .direction { color: var(--status-green); }\n  .trace-entry .direction.out { color: var(--link); }\n  .trace-entry pre { margin: 0; white-space: pre-wrap; word-break: break-word; color: #d7d9de; }\n  .endpoint-list { display: flex; flex-direction: column; gap: 10px; }\n  .endpoint-card { border: 1px solid #2b2d31; border-radius: 8px; padding: 10px; background: #17181b; }\n  .endpoint-card .method { color: var(--status-green); font-family: var(--monospace-font); font-weight: 700; font-size: 11px; }\n  .endpoint-card .path { font-family: var(--monospace-font); font-size: 11px; color: var(--white); word-break: break-all; }\n  .endpoint-card .summary { color: var(--grey-2); font-size: 11px; margin: 5px 0 7px; }\n  .endpoint-card pre { margin: 4px 0; font-family: var(--monospace-font); font-size: 10px; color: #c6c9d1; white-space: pre-wrap; }\n  .endpoint-fire { padding: 4px 8px; font-size: 10px; }\n  .empty { color: var(--grey-2); font-size: 12px; }\n  .quit-banner {\n    position: fixed;\n    inset: 0;\n    background: rgba(0,0,0,0.7);\n    display: none;\n    align-items: center;\n    justify-content: center;\n    z-index: 70;\n  }\n  .quit-banner.visible { display: flex; }\n  .quit-card {\n    background: var(--account-grey);\n    border: 1px solid #3a3c42;\n    border-radius: 12px;\n    padding: 22px 26px;\n    text-align: center;\n    max-width: 340px;\n  }\n  .quit-card h3 { margin: 0 0 8px; font-size: 16px; }\n  .quit-card p { margin: 0 0 16px; color: var(--unread-grey); font-size: 12px; line-height: 1.5; }\n  .quit-card button { font-family: var(--primary-font); background: var(--brand-purple); color: var(--white); border: none; border-radius: 6px; padding: 8px 14px; font-weight: 700; cursor: pointer; }\n</style>\n</head>\n<body>\n<div id=\"stage\"><div id=\"splash-mount\"></div></div>\n\n<div class=\"sandbox\">\n  <button id=\"replay-update\" type=\"button\">Replay update</button>\n  <button id=\"force-failure\" type=\"button\">Force failure</button>\n  <button id=\"next-quote\" type=\"button\">Next quote</button>\n</div>\n\n<button class=\"trace-toggle\" id=\"trace-toggle\" type=\"button\">API Trace</button>\n\n<aside class=\"trace-drawer\" id=\"trace-drawer\" aria-label=\"API trace\">\n  <div class=\"trace-head\">\n    <h2>API Trace</h2>\n    <button class=\"trace-close\" id=\"trace-close\" type=\"button\">Close</button>\n  </div>\n  <div class=\"trace-tabs\">\n    <button class=\"trace-tab active\" data-tab=\"ipc\" type=\"button\">IPC</button>\n    <button class=\"trace-tab\" data-tab=\"endpoints\" type=\"button\">Endpoints</button>\n  </div>\n  <div class=\"trace-body\">\n    <div class=\"trace-panel active\" id=\"panel-ipc\">\n      <div class=\"trace-log\" id=\"ipc-log\"></div>\n    </div>\n    <div class=\"trace-panel\" id=\"panel-endpoints\">\n      <div class=\"endpoint-list\" id=\"endpoint-list\"></div>\n    </div>\n  </div>\n</aside>\n\n<div class=\"quit-banner\" id=\"quit-banner\">\n  <div class=\"quit-card\">\n    <h3>Splash would quit</h3>\n    <p>The real updater sends DISCORD_SPLASH_SCREEN_QUIT after clearing the build override cookie.</p>\n    <button id=\"restart-demo\" type=\"button\">Relaunch demo</button>\n  </div>\n</div>\n\n<script>\n(() => {\n  'use strict';\n\n  const QUOTES = [\n    \"Upsorbing the Contents\",\n    \"Additive Parsing the Load\",\n    \"Commence Monosaturated Goodening\",\n    \"Kick Off the Multi-Core Widening\",\n    \"Bastening the Game Turkey\",\n    \"Abstracting the Rummage Disc\",\n    \"Undecerealenizing the Process\",\n    \"Postrefragmenting the Widget Layer\",\n    \"Satisfying the Constraints\",\n    \"Abnoramalzing Some of the Matrices\",\n    \"Optimizing the People\",\n    \"Proclaigerizing the Network\"\n  ];\n\n  const ENDPOINTS = [\n    { method: \"GET\", path: \"https://discord.com/api\", summary: \"Discord API origin\", request: \"{}\", response: \"{ /* API root */ }\" },\n    { method: \"GET\", path: \"https://updates.discord.com/\", summary: \"Native updater repository\", request: \"{}\", response: \"{ version, files: [...] }\" },\n    { method: \"GET\", path: \"https://discord.com/app\", summary: \"Main web app\", request: \"{}\", response: \"text/html\" },\n    { method: \"GET\", path: \"https://discord.com/conference-mode\", summary: \"Conference-mode web app\", request: \"{}\", response: \"text/html\" },\n    { method: \"GET\", path: \"https://discord.com/popout\", summary: \"Frame-view shell\", request: \"{}\", response: \"text/html shell\" },\n    { method: \"GET\", path: \"https://cdn.discordapp.com/assets/content/{path}\", summary: \"CDN asset\", request: \"{ path: string }\", response: \"binary\" },\n    { method: \"GET\", path: \"https://discord.com/__development/staff_dev_tools/version\", summary: \"Signed staff dev tools version\", request: \"{ Authorization: token }\", response: \"{ version, hash, signature }\" },\n    { method: \"GET\", path: \"https://discord.com/__development/staff_dev_tools/module?hash={hash}\", summary: \"Signed staff dev tools zip\", request: \"{ hash: sha256 }\", response: \"application/zip\" },\n    { method: \"POST\", path: \"https://o64374.ingest.sentry.io/api/{projectId}/envelope/\", summary: \"Sentry envelope ingest\", request: \"Sentry envelope\", response: \"{}\" },\n    { method: \"POST\", path: \"https://o64374.ingest.sentry.io/api/4505053715759104/minidump/\", summary: \"Sentry minidump upload\", request: \"multipart/form-data\", response: \"{}\" },\n    { method: \"POST\", path: \"http://localhost:8969/stream\", summary: \"Spotlight sidecar\", request: \"Sentry envelope\", response: \"{}\" },\n    { method: \"GET\", path: \"https://ciscobinary.openh264.org/libopenh264-2.7.0-linux64.8.so.bz2\", summary: \"Pinned OpenH264 archive\", request: \"{}\", response: \"application/x-bzip2\" },\n    { method: \"GET\", path: \"https://127.0.0.1:2999/liveclientdata/{endpoint}\", summary: \"League Live Client Data\", request: \"{ endpoint, riotId?, eventID? }\", response: \"application/json\" },\n    { method: \"GET\", path: \"disclip://{host}/{path}\", summary: \"Discord clip protocol\", request: \"{ path: string }\", response: \"video/mp4 with Range\" },\n    { method: \"GET\", path: \"https://browser.sentry-cdn.com/{sdkVersion}/{bundle}.min.js\", summary: \"Sentry lazy integration bundle\", request: \"{}\", response: \"text/javascript\" }\n  ];\n\n  let quoteIndex = 0;\n  let buildOverride = \"hacker-manifest\";\n  let currentState = { status: \"checking-for-updates\" };\n  let sequenceToken = 0;\n  let countdownTimer = null;\n  let animationTimer = null;\n  const ipcEntries = [];\n\n  const mount = document.getElementById(\"splash-mount\");\n  const ipcLog = document.getElementById(\"ipc-log\");\n  const endpointList = document.getElementById(\"endpoint-list\");\n  const drawer = document.getElementById(\"trace-drawer\");\n  const quitBanner = document.getElementById(\"quit-banner\");\n\n  function nowLabel() {\n    const d = new Date();\n    return d.toTimeString().slice(0, 8);\n  }\n\n  function logIpc(channel, direction, payload) {\n    ipcEntries.unshift({ time: nowLabel(), channel, direction, payload });\n    if (ipcEntries.length > 80) ipcEntries.pop();\n    renderIpcLog();\n  }\n\n  function renderIpcLog() {\n    if (!ipcEntries.length) {\n      ipcLog.innerHTML = '<div class=\"empty\">No IPC traffic yet.</div>';\n      return;\n    }\n    ipcLog.innerHTML = ipcEntries.map((entry) => `\n      <div class=\"trace-entry\">\n        <div class=\"meta\"><span class=\"channel\">${escapeHtml(entry.channel)}</span><span>${entry.time}</span></div>\n        <div class=\"direction ${entry.direction === 'invoke' || entry.direction === 'send' ? 'out' : ''}\">${escapeHtml(entry.direction)}</div>\n        <pre>${escapeHtml(JSON.stringify(entry.payload, null, 2))}</pre>\n      </div>\n    `).join(\"\");\n  }\n\n  function renderEndpoints() {\n    endpointList.innerHTML = ENDPOINTS.map((endpoint, index) => `\n      <div class=\"endpoint-card\">\n        <div><span class=\"method\">${endpoint.method}</span> <span class=\"path\">${escapeHtml(endpoint.path)}</span></div>\n        <div class=\"summary\">${escapeHtml(endpoint.summary)}</div>\n        <pre>request: ${escapeHtml(endpoint.request)}</pre>\n        <pre>response: ${escapeHtml(endpoint.response)}</pre>\n        <button class=\"endpoint-fire\" data-endpoint-index=\"${index}\" type=\"button\">Fire simulated request</button>\n      </div>\n    `).join(\"\");\n  }\n\n  function escapeHtml(value) {\n    return String(value)\n      .replace(/&/g, \"&amp;\")\n      .replace(/</g, \"&lt;\")\n      .replace(/>/g, \"&gt;\")\n      .replace(/\"/g, \"&quot;\")\n      .replace(/'/g, \"&#039;\");\n  }\n\n  function getStatusText(state) {\n    switch (state.status) {\n      case \"installing-updates\":\n      case \"downloading-updates\": {\n        const active = (() => {\n          const { downloads, installs } = state;\n          if (downloads == null || installs == null) return null;\n          return downloads.total > 0 && !downloads.complete\n            ? { status: \"downloading-updates\", ...downloads }\n            : { status: \"installing-updates\", ...installs };\n        })() ?? state;\n        if (active.status === \"installing-updates\") {\n          return active.current === 0 ? \"Installing updates…\" : `Installing update ${Number(active.current ?? 0)} of ${Number(active.total ?? 0)}…`;\n        }\n        return active.current === 0 ? \"Downloading updates…\" : `Downloading update ${Number(active.current ?? 0)} of ${Number(active.total ?? 0)}…`;\n      }\n      case \"update-failure\":\n        return `Update failed — retrying in ${Number(state.seconds ?? 0)} sec…`;\n      case \"launching\":\n        return \"Starting…\";\n      default:\n        return \"Checking for updates…\";\n    }\n  }\n\n  function getProgressFills(state) {\n    if (state.status !== \"downloading-updates\" && state.status !== \"installing-updates\") return null;\n    const { downloads, installs } = state;\n    if (downloads == null || installs == null) return null;\n    if (downloads.total === 0 && installs.total === 0) return null;\n    return { back: downloads.progress, front: Math.min(installs.progress, downloads.progress) };\n  }\n\n  function createProgressElement(state, fills) {\n    const progress = document.createElement(\"div\");\n    progress.className = \"progress\";\n    const bar = document.createElement(\"div\");\n    bar.className = \"progress-bar\";\n    bar.setAttribute(\"role\", \"progressbar\");\n    bar.setAttribute(\"aria-label\", getStatusText(state));\n    bar.setAttribute(\"aria-valuemin\", \"0\");\n    bar.setAttribute(\"aria-valuemax\", \"100\");\n    bar.setAttribute(\"aria-valuenow\", String(fills.back ?? fills.front));\n    if (fills.back != null) {\n      const buffered = document.createElement(\"div\");\n      buffered.className = \"complete buffered\";\n      buffered.style.width = `${fills.back}%`;\n      bar.appendChild(buffered);\n    }\n    const front = document.createElement(\"div\");\n    front.className = \"complete\";\n    front.style.width = `${fills.front}%`;\n    bar.appendChild(front);\n    progress.appendChild(bar);\n    return progress;\n  }\n\n  function renderSplash() {\n    const fills = getProgressFills(currentState);\n    mount.innerHTML = `\n      <div id=\"splash\">\n        <div class=\"splash-inner\">\n          <div class=\"orb\" aria-hidden=\"true\"><div class=\"orb-core\"></div></div>\n          <div class=\"splash-text\">\n            <span class=\"splash-status\">${escapeHtml(getStatusText(currentState))}</span>\n            <span class=\"splash-quote\">${escapeHtml(QUOTES[quoteIndex])}</span>\n            ${fills ? createProgressElement(currentState, fills).outerHTML : '<div class=\"progress-placeholder\">&nbsp;</div>'}\n          </div>\n          ${buildOverride != null ? `\n            <div class=\"splash-text splash-build-override\">\n              <span>Override: ${escapeHtml(buildOverride)}</span>\n              <button class=\"build-override-clear-button\" id=\"build-override-clear\" type=\"button\">clear?</button>\n            </div>` : \"\"}\n        </div>\n      </div>\n    `;\n    document.getElementById(\"build-override-clear\")?.addEventListener(\"click\", clearBuildOverride);\n  }\n\n  function emitState(next) {\n    currentState = next;\n    logIpc(\"DISCORD_SPLASH_UPDATE_STATE\", \"on\", next);\n    renderSplash();\n  }\n\n  function clearTimers() {\n    if (countdownTimer != null) { clearInterval(countdownTimer); countdownTimer = null; }\n    if (animationTimer != null) { clearInterval(animationTimer); animationTimer = null; }\n  }\n\n  function startCountdown() {\n    if (countdownTimer != null) clearInterval(countdownTimer);\n    countdownTimer = setInterval(() => {\n      if (currentState.seconds == null || currentState.seconds <= 0) {\n        clearInterval(countdownTimer);\n        countdownTimer = null;\n        return;\n      }\n      currentState = { ...currentState, seconds: currentState.seconds - 1 };\n      renderSplash();\n    }, 1000);\n  }\n\n  function replayUpdate() {\n    clearTimers();\n    sequenceToken += 1;\n    const token = sequenceToken;\n    emitState({ status: \"checking-for-updates\" });\n\n    const downloads = { current: 0, total: 3, progress: 0, started: true, complete: false };\n    const installs = { current: 0, total: 3, progress: 0, started: false, complete: false };\n\n    setTimeout(() => {\n      if (token !== sequenceToken) return;\n      emitState({ status: \"downloading-updates\", downloads: { ...downloads }, installs: { ...installs } });\n      animationTimer = setInterval(() => {\n        if (token !== sequenceToken) { clearInterval(animationTimer); return; }\n        if (!downloads.complete) {\n          downloads.progress = Math.min(100, downloads.progress + 9);\n          downloads.current = Math.min(downloads.total, Math.floor(downloads.progress / 34));\n          if (downloads.progress >= 100) {\n            downloads.complete = true;\n            downloads.current = downloads.total;\n            installs.started = true;\n          }\n        } else if (!installs.complete) {\n          installs.progress = Math.min(100, installs.progress + 12);\n          installs.current = Math.min(installs.total, Math.floor(installs.progress / 34));\n          if (installs.progress >= 100) {\n            installs.complete = true;\n            installs.current = installs.total;\n            clearInterval(animationTimer);\n            animationTimer = null;\n            setTimeout(() => {\n              if (token !== sequenceToken) return;\n              emitState({ status: \"installing-updates\", downloads: { ...downloads }, installs: { ...installs } });\n              setTimeout(() => {\n                if (token !== sequenceToken) return;\n                emitState({ status: \"launching\" });\n              }, 900);\n            }, 500);\n          }\n        }\n        emitState({ status: installs.started ? \"installing-updates\" : \"downloading-updates\", downloads: { ...downloads }, installs: { ...installs } });\n      }, 180);\n    }, 700);\n  }\n\n  function forceFailure() {\n    clearTimers();\n    sequenceToken += 1;\n    emitState({ status: \"update-failure\", seconds: 5 });\n    startCountdown();\n    setTimeout(() => {\n      if (currentState.status === \"update-failure\") replayUpdate();\n    }, 5600);\n  }\n\n  function clearBuildOverride() {\n    logIpc(\"DISCORD_CLEAR_BUILD_OVERRIDE\", \"invoke\", {});\n    logIpc(\"DISCORD_SPLASH_SCREEN_QUIT\", \"send\", {});\n    buildOverride = null;\n    renderSplash();\n    quitBanner.classList.add(\"visible\");\n  }\n\n  function restartDemo() {\n    quitBanner.classList.remove(\"visible\");\n    buildOverride = \"hacker-manifest\";\n    logIpc(\"DISCORD_GET_BUILD_OVERRIDE_STATUS\", \"invoke\", {});\n    logIpc(\"DISCORD_GET_BUILD_OVERRIDE_STATUS\", \"resolve\", buildOverride);\n    logIpc(\"DISCORD_SPLASH_SCREEN_READY\", \"send\", {});\n    replayUpdate();\n  }\n\n  document.getElementById(\"replay-update\").addEventListener(\"click\", replayUpdate);\n  document.getElementById(\"force-failure\").addEventListener(\"click\", forceFailure);\n  document.getElementById(\"next-quote\").addEventListener(\"click\", () => {\n    quoteIndex = (quoteIndex + 1) % QUOTES.length;\n    renderSplash();\n  });\n  document.getElementById(\"restart-demo\").addEventListener(\"click\", restartDemo);\n  document.getElementById(\"trace-toggle\").addEventListener(\"click\", () => drawer.classList.toggle(\"open\"));\n  document.getElementById(\"trace-close\").addEventListener(\"click\", () => drawer.classList.remove(\"open\"));\n  document.querySelectorAll(\".trace-tab\").forEach((tab) => {\n    tab.addEventListener(\"click\", () => {\n      document.querySelectorAll(\".trace-tab\").forEach((t) => t.classList.remove(\"active\"));\n      document.querySelectorAll(\".trace-panel\").forEach((p) => p.classList.remove(\"active\"));\n      tab.classList.add(\"active\");\n      document.getElementById(`panel-${tab.dataset.tab}`).classList.add(\"active\");\n    });\n  });\n  endpointList.addEventListener(\"click\", (event) => {\n    const button = event.target.closest(\".endpoint-fire\");\n    if (!button) return;\n    const endpoint = ENDPOINTS[Number(button.dataset.endpointIndex)];\n    logIpc(`${endpoint.method} ${endpoint.path}`, \"http\", { request: endpoint.request, response: endpoint.response });\n    drawer.classList.add(\"open\");\n    document.querySelector('.trace-tab[data-tab=\"ipc\"]').click();\n  });\n  window.addEventListener(\"message\", () => {});\n\n  renderEndpoints();\n  logIpc(\"DISCORD_GET_BUILD_OVERRIDE_STATUS\", \"invoke\", {});\n  logIpc(\"DISCORD_GET_BUILD_OVERRIDE_STATUS\", \"resolve\", buildOverride);\n  logIpc(\"DISCORD_SPLASH_SCREEN_READY\", \"send\", {});\n  renderSplash();\n  replayUpdate();\n})();\n</script>\n</body>\n</html>",
+    "usage": {
+      "promptTokens": 1818994,
+      "completionTokens": 50417,
+      "reasoningTokens": 14991,
+      "cachedTokens": 0,
+      "totalTokens": 1869411,
+      "latencyMs": 736956,
+      "model": "subq-savant-1.4"
+    }
+  }
+}

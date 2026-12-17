@@ -992,7 +992,12 @@ export const App: React.FC = () => {
                           ? { borderColor: "var(--accent)", color: "#fff" }
                           : undefined
                       }
-                      onClick={() => setSelectedJobId(j.jobId)}
+                      onClick={() => {
+                        setSelectedJobId(j.jobId);
+                        if (j.status === "done" && j.resultAnalysisId) {
+                          handleLoadHistory(j.resultAnalysisId);
+                        }
+                      }}
                     >
                       {j.status === "running" ? "● " : j.status === "done" ? "✓ " : "✕ "}
                       {j.label} ({fmtSec(getJobElapsedSec(j))})
