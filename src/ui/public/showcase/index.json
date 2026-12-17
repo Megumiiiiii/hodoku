@@ -23,30 +23,6 @@
       "hasLiveApp": true,
       "rebuiltFiles": 12,
       "file": "/showcase/e0597daea09b.json"
-    },
-    {
-      "id": "0f54a50d2288",
-      "label": "editor.swagger.io",
-      "createdAt": "2026-12-17T06:06:56.682Z",
-      "promptTokens": 496131,
-      "endpoints": 0,
-      "symbols": 7,
-      "verificationRate": 100,
-      "hasLiveApp": true,
-      "rebuiltFiles": 9,
-      "file": "/showcase/0f54a50d2288.json"
-    },
-    {
-      "id": "ee091082b163",
-      "label": "subq.ai",
-      "createdAt": "2026-12-17T03:52:37.288Z",
-      "promptTokens": 405928,
-      "endpoints": 15,
-      "symbols": 8,
-      "verificationRate": 100,
-      "hasLiveApp": false,
-      "rebuiltFiles": 0,
-      "file": "/showcase/ee091082b163.json"
     }
   ]
 }
