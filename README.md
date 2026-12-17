@@ -71,4 +71,6 @@ Outputs generated in `./hodoku-out`:
 
 ---
 
-Built for **The Contextmaxxing Competition** (`#BuiltWithSavant` `#contest`).
+## License
+
+Licensed under [AGPL-3.0](LICENSE).
