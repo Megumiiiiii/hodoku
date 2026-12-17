@@ -715,7 +715,13 @@ export function ingestUploadedFiles(
     }
   }
 
-  const pkgLabel = label || (files.length === 1 ? files[0].name : `${files.length} uploaded files`);
+  const pkgLabel =
+    label ||
+    (files.length === 1
+      ? files[0].name
+      : files.length === 2
+        ? `${files[0].name} + ${files[1].name}`
+        : `${files[0].name} + ${files[1].name} (+${files.length - 2})`);
   return finalizePackage(pkgLabel, "upload", artifacts);
 }
 

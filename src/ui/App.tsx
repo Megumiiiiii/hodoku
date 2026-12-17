@@ -333,7 +333,12 @@ export const App: React.FC = () => {
   const handleAnalyzeFiles = async () => {
     if (files.length === 0) return;
     setError(null);
-    const label = files.length === 1 ? files[0].name : `${files.length} files`;
+    const label =
+      files.length === 1
+        ? files[0].name
+        : files.length === 2
+          ? `${files[0].name} + ${files[1].name}`
+          : `${files[0].name} + ${files[1].name} (+${files.length - 2})`;
     const { jobId, signal } = startJob(label, "unravel");
     const filesCopy = [...files];
     try {
