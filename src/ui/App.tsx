@@ -115,6 +115,7 @@ export const App: React.FC = () => {
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const logBodyRef = useRef<HTMLDivElement>(null);
+  const abortMapRef = useRef<Map<string, AbortController>>(new Map());
 
   const activeJob =
     jobs.find((j) => j.jobId === selectedJobId) || jobs[0] || null;
@@ -254,8 +255,10 @@ export const App: React.FC = () => {
     return finalResult;
   };
 
-  const startJob = (label: string, kind: "unravel" | "rebuild"): string => {
+  const startJob = (label: string, kind: "unravel" | "rebuild"): { jobId: string; signal: AbortSignal } => {
     const jobId = `job-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
+    const ac = new AbortController();
+    abortMapRef.current.set(jobId, ac);
     const newJob: ActiveJob = {
       jobId,
       label,
@@ -267,7 +270,18 @@ export const App: React.FC = () => {
     setJobs((prev) => [newJob, ...prev]);
     setSelectedJobId(jobId);
     setNowTick(Date.now());
-    return jobId;
+    return { jobId, signal: ac.signal };
+  };
+
+  const handleCancelJob = (jobId: string) => {
+    const ac = abortMapRef.current.get(jobId);
+    if (ac) {
+      ac.abort();
+      abortMapRef.current.delete(jobId);
+    }
+    const ts = new Date().toLocaleTimeString("en-GB", { hour12: false });
+    appendJobLog(jobId, { ts, message: "Cancelled by user (upstream Savant stream aborted)." });
+    updateJob(jobId, { status: "error", endedAt: Date.now(), error: "Cancelled by user" });
   };
 
   const handleAnalyzeUrl = async (overrideUrl?: string) => {
@@ -275,7 +289,7 @@ export const App: React.FC = () => {
     if (overrideUrl) setUrlInput(overrideUrl);
     setError(null);
     const shortLabel = target.replace(/^https?:\/\//, "").replace(/\/.*$/, "");
-    const jobId = startJob(shortLabel, "unravel");
+    const { jobId, signal } = startJob(shortLabel, "unravel");
     try {
       const res = await fetch("/api/analyze/url/stream", {
         method: "POST",
@@ -285,12 +299,16 @@ export const App: React.FC = () => {
           reasoningEffort: effort || undefined,
           autoRebuild,
         }),
+        signal,
       });
       const data = await consumeSseStream<HodokuAnalysis>(res, jobId);
+      abortMapRef.current.delete(jobId);
       updateJob(jobId, { status: "done", endedAt: Date.now(), resultAnalysisId: data.id });
       setAnalysis((cur) => cur ?? data);
       refreshHistory();
     } catch (e) {
+      abortMapRef.current.delete(jobId);
+      if (signal.aborted) return;
       const msg = e instanceof Error ? e.message : String(e);
       updateJob(jobId, { status: "error", endedAt: Date.now(), error: msg });
       setError(`${shortLabel}: ${msg}`);
@@ -301,7 +319,7 @@ export const App: React.FC = () => {
     if (files.length === 0) return;
     setError(null);
     const label = files.length === 1 ? files[0].name : `${files.length} files`;
-    const jobId = startJob(label, "unravel");
+    const { jobId, signal } = startJob(label, "unravel");
     const filesCopy = [...files];
     try {
       const form = new FormData();
@@ -311,12 +329,16 @@ export const App: React.FC = () => {
       const res = await fetch("/api/analyze/upload/stream", {
         method: "POST",
         body: form,
+        signal,
       });
       const data = await consumeSseStream<HodokuAnalysis>(res, jobId);
+      abortMapRef.current.delete(jobId);
       updateJob(jobId, { status: "done", endedAt: Date.now(), resultAnalysisId: data.id });
       setAnalysis((cur) => cur ?? data);
       refreshHistory();
     } catch (e) {
+      abortMapRef.current.delete(jobId);
+      if (signal.aborted) return;
       const msg = e instanceof Error ? e.message : String(e);
       updateJob(jobId, { status: "error", endedAt: Date.now(), error: msg });
       setError(`${label}: ${msg}`);
@@ -326,7 +348,7 @@ export const App: React.FC = () => {
   const handleAnalyzeStack = async () => {
     if (!stackUrls.trim() && files.length === 0) return;
     setError(null);
-    const jobId = startJob("ContextMax Stack", "unravel");
+    const { jobId, signal } = startJob("ContextMax Stack", "unravel");
     const filesCopy = [...files];
     const urlsCopy = stackUrls;
     try {
@@ -338,12 +360,16 @@ export const App: React.FC = () => {
       const res = await fetch("/api/analyze/stack/stream", {
         method: "POST",
         body: form,
+        signal,
       });
       const data = await consumeSseStream<HodokuAnalysis>(res, jobId);
+      abortMapRef.current.delete(jobId);
       updateJob(jobId, { status: "done", endedAt: Date.now(), resultAnalysisId: data.id });
       setAnalysis((cur) => cur ?? data);
       refreshHistory();
     } catch (e) {
+      abortMapRef.current.delete(jobId);
+      if (signal.aborted) return;
       const msg = e instanceof Error ? e.message : String(e);
       updateJob(jobId, { status: "error", endedAt: Date.now(), error: msg });
       setError(`Stack: ${msg}`);
@@ -355,18 +381,22 @@ export const App: React.FC = () => {
     const targetId = analysis.id;
     const targetName = analysis.summary.appName;
     setError(null);
-    const jobId = startJob(`Rebuild: ${targetName}`, "rebuild");
+    const { jobId, signal } = startJob(`Rebuild: ${targetName}`, "rebuild");
     try {
       const res = await fetch(`/api/rebuild/${targetId}/stream`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ reasoningEffort: effort || undefined }),
+        signal,
       });
       const rebuild = await consumeSseStream<RebuildResult>(res, jobId);
+      abortMapRef.current.delete(jobId);
       updateJob(jobId, { status: "done", endedAt: Date.now(), resultAnalysisId: targetId });
       setAnalysis((prev) => (prev && prev.id === targetId ? { ...prev, rebuild } : prev));
       setSelectedRebuiltFileIdx(0);
     } catch (e) {
+      abortMapRef.current.delete(jobId);
+      if (signal.aborted) return;
       const msg = e instanceof Error ? e.message : String(e);
       updateJob(jobId, { status: "error", endedAt: Date.now(), error: msg });
       setError(`Rebuild ${targetName}: ${msg}`);
@@ -860,6 +890,18 @@ export const App: React.FC = () => {
                   </span>
                 </div>
                 <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
+                  {activeJob.status === "running" && (
+                    <button
+                      className="btn btn-sm"
+                      style={{
+                        borderColor: "rgba(232, 72, 85, 0.55)",
+                        color: "#ff8590",
+                      }}
+                      onClick={() => handleCancelJob(activeJob.jobId)}
+                    >
+                      Cancel
+                    </button>
+                  )}
                   {activeJob.status === "done" && activeJob.resultAnalysisId && (
                     <button
                       className="btn btn-primary btn-sm"

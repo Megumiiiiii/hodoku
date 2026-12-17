@@ -104,6 +104,7 @@ export async function rebuildFromBundle(
     model?: string;
     reasoningEffort?: "low" | "medium" | "high" | "max";
     maxTokens?: number;
+    signal?: AbortSignal;
     onLog?: (msg: string) => void;
   } = {}
 ): Promise<RebuildResult> {
@@ -176,6 +177,10 @@ export async function rebuildFromBundle(
     `Rebuilding clean source repo + live interactive app via ${model} (~${pkg.estimatedTokens.toLocaleString()} tokens, effort=${reasoningEffort}, max_tokens=${maxTokens})...`
   );
 
+  const combinedSignal = options.signal
+    ? AbortSignal.any([AbortSignal.timeout(3_600_000), options.signal])
+    : AbortSignal.timeout(3_600_000);
+
   const res = await fetch(`${baseUrl}/chat/completions`, {
     method: "POST",
     headers: {
@@ -184,7 +189,7 @@ export async function rebuildFromBundle(
       "User-Agent": "hodoku/0.1.0",
     },
     body: JSON.stringify(reqBody),
-    signal: AbortSignal.timeout(3_600_000),
+    signal: combinedSignal,
   });
 
   if (!res.ok) {

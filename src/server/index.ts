@@ -117,24 +117,33 @@ app.post("/api/analyze/upload", upload.array("files", 100), async (req, res) => 
   }
 });
 
-function setupSse(res: express.Response) {
+function setupSse(req: express.Request, res: express.Response) {
   res.setHeader("Content-Type", "text/event-stream; charset=utf-8");
   res.setHeader("Cache-Control", "no-cache, no-transform");
   res.setHeader("Connection", "keep-alive");
   res.flushHeaders?.();
 
+  const ac = new AbortController();
+  req.on("close", () => {
+    if (!res.writableEnded) {
+      ac.abort();
+    }
+  });
+
   const send = (event: string, data: unknown) => {
-    res.write(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`);
+    if (!res.writableEnded) {
+      res.write(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`);
+    }
   };
   const log = (message: string) => {
     const ts = new Date().toLocaleTimeString("en-GB", { hour12: false });
     send("log", { ts, message });
   };
-  return { send, log };
+  return { send, log, signal: ac.signal };
 }
 
 app.post("/api/analyze/url/stream", async (req, res) => {
-  const { send, log } = setupSse(res);
+  const { send, log, signal } = setupSse(req, res);
   try {
     const { url, reasoningEffort, maxChunks, maxTokens, autoRebuild } = req.body as {
       url?: string;
@@ -154,6 +163,7 @@ app.post("/api/analyze/url/stream", async (req, res) => {
       reasoningEffort,
       maxTokens,
       includeRebuild: Boolean(autoRebuild),
+      signal,
       onLog: log,
     });
     log(`Done in 1 single Savant request! Saved to cache (${analysis.id}).`);
@@ -166,7 +176,7 @@ app.post("/api/analyze/url/stream", async (req, res) => {
 });
 
 app.post("/api/analyze/upload/stream", upload.array("files", 100), async (req, res) => {
-  const { send, log } = setupSse(res);
+  const { send, log, signal } = setupSse(req, res);
   try {
     const uploaded = (req.files as Express.Multer.File[]) || [];
     if (uploaded.length === 0) {
@@ -187,6 +197,7 @@ app.post("/api/analyze/upload/stream", upload.array("files", 100), async (req, r
     const analysis = await runFullAnalysis(pkg, {
       reasoningEffort,
       includeRebuild: Boolean(autoRebuild),
+      signal,
       onLog: log,
     });
     log(`Done in 1 single Savant request! Saved to cache (${analysis.id}).`);
@@ -199,7 +210,7 @@ app.post("/api/analyze/upload/stream", upload.array("files", 100), async (req, r
 });
 
 app.post("/api/analyze/stack/stream", upload.array("files", 100), async (req, res) => {
-  const { send, log } = setupSse(res);
+  const { send, log, signal } = setupSse(req, res);
   try {
     const rawUrls = String(req.body?.urls || "")
       .split(/[\n,]+/)
@@ -242,6 +253,7 @@ app.post("/api/analyze/stack/stream", upload.array("files", 100), async (req, re
     const analysis = await runFullAnalysis(merged, {
       reasoningEffort,
       includeRebuild: Boolean(autoRebuild),
+      signal,
       onLog: log,
     });
     log(`Done in 1 single Savant request! Saved to cache (${analysis.id}).`);
@@ -254,7 +266,7 @@ app.post("/api/analyze/stack/stream", upload.array("files", 100), async (req, re
 });
 
 app.post("/api/rebuild/:id/stream", async (req, res) => {
-  const { send, log } = setupSse(res);
+  const { send, log, signal } = setupSse(req, res);
   try {
     const { reasoningEffort, maxTokens } = (req.body || {}) as {
       reasoningEffort?: "low" | "medium" | "high" | "max";
@@ -263,6 +275,7 @@ app.post("/api/rebuild/:id/stream", async (req, res) => {
     const rebuild = await runRebuildForAnalysis(req.params.id, {
       reasoningEffort,
       maxTokens,
+      signal,
       onLog: log,
     });
     send("result", rebuild);

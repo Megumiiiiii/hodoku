@@ -271,6 +271,7 @@ export async function analyzeBundleWithSavant(
     reasoningEffort?: "low" | "medium" | "high" | "max";
     maxTokens?: number;
     includeRebuild?: boolean;
+    signal?: AbortSignal;
     onLog?: (msg: string) => void;
   } = {}
 ): Promise<{ output: SavantRawOutput; usage: SavantUsage }> {
@@ -325,6 +326,10 @@ export async function analyzeBundleWithSavant(
   log(
     `Calling ${model} in 1 SINGLE REQUEST (${pkg.artifacts.length} artifacts, ~${pkg.estimatedTokens.toLocaleString()} est. tokens, mode=${includeRebuild ? "dissect+rebuild+liveapp" : "dissect"}, max_tokens=${maxTokens})...`
   );
+  const combinedSignal = options.signal
+    ? AbortSignal.any([AbortSignal.timeout(3_600_000), options.signal])
+    : AbortSignal.timeout(3_600_000);
+
   const res = await fetch(`${baseUrl}/chat/completions`, {
     method: "POST",
     headers: {
@@ -333,7 +338,7 @@ export async function analyzeBundleWithSavant(
       "User-Agent": "hodoku/0.1.0",
     },
     body: JSON.stringify(reqBody),
-    signal: AbortSignal.timeout(3_600_000),
+    signal: combinedSignal,
   });
 
   if (!res.ok) {

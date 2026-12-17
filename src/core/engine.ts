@@ -45,6 +45,7 @@ export async function runFullAnalysis(
     reasoningEffort?: "low" | "medium" | "high" | "max";
     maxTokens?: number;
     includeRebuild?: boolean;
+    signal?: AbortSignal;
     onLog?: (msg: string) => void;
   } = {}
 ): Promise<HodokuAnalysis> {
@@ -61,6 +62,7 @@ export async function runFullAnalysis(
     reasoningEffort: options.reasoningEffort,
     maxTokens: options.maxTokens,
     includeRebuild: options.includeRebuild,
+    signal: options.signal,
     onLog: options.onLog,
   });
 
@@ -163,6 +165,7 @@ export async function runRebuildForAnalysis(
   options: {
     reasoningEffort?: "low" | "medium" | "high" | "max";
     maxTokens?: number;
+    signal?: AbortSignal;
     onLog?: (msg: string) => void;
   } = {}
 ): Promise<RebuildResult> {
