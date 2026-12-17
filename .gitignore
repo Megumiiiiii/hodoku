@@ -4,9 +4,12 @@ dist/
 .env.local
 .env.*.local
 *.log
+.vercel/
 .hodoku-cache/
 hodoku-out/
 uploads/
 output/
 .DS_Store
 Thumbs.db
+
+.vercel

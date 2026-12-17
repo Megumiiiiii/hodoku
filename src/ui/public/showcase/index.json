@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "6b6d325eaead",
+      "label": "Phantom_P_app.phantom_V_v26.5.0.apk",
+      "createdAt": "2026-12-17T05:19:34.074Z",
+      "promptTokens": 3832752,
+      "endpoints": 12,
+      "symbols": 6,
+      "verificationRate": 100,
+      "hasLiveApp": true,
+      "rebuiltFiles": 16,
+      "file": "/showcase/6b6d325eaead.json"
+    },
+    {
+      "id": "e0597daea09b",
+      "label": "Hermes_Agent_P_ai.nousresearch.hermes.mobile_V_v1.0.0.apk",
+      "createdAt": "2026-12-17T04:25:04.591Z",
+      "promptTokens": 971852,
+      "endpoints": 15,
+      "symbols": 8,
+      "verificationRate": 94.3,
+      "hasLiveApp": true,
+      "rebuiltFiles": 12,
+      "file": "/showcase/e0597daea09b.json"
+    },
+    {
+      "id": "0f54a50d2288",
+      "label": "editor.swagger.io",
+      "createdAt": "2026-12-17T06:06:56.682Z",
+      "promptTokens": 496131,
+      "endpoints": 0,
+      "symbols": 7,
+      "verificationRate": 100,
+      "hasLiveApp": true,
+      "rebuiltFiles": 9,
+      "file": "/showcase/0f54a50d2288.json"
+    },
+    {
+      "id": "ee091082b163",
+      "label": "subq.ai",
+      "createdAt": "2026-12-17T03:52:37.288Z",
+      "promptTokens": 405928,
+      "endpoints": 15,
+      "symbols": 8,
+      "verificationRate": 100,
+      "hasLiveApp": false,
+      "rebuiltFiles": 0,
+      "file": "/showcase/ee091082b163.json"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/ui",
+  "rewrites": [
+    {
+      "source": "/((?!api|showcase|assets|favicon|logo|icon|apple-touch|site\\.webmanifest).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

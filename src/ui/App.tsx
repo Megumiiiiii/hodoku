@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import type { HodokuAnalysis, RebuildResult } from "../core/types.js";
 import { ArchitectureGraph } from "./ArchitectureGraph.js";
+import { downloadRebuiltZipClient } from "./zipBuilder.js";
 
 interface HealthInfo {
   ok: boolean;
@@ -60,6 +61,9 @@ interface HistoryItem {
   endpoints: number;
   symbols: number;
   verificationRate: number;
+  hasLiveApp?: boolean;
+  rebuiltFiles?: number;
+  file?: string;
 }
 
 interface ActiveJob {
@@ -88,6 +92,7 @@ function downloadText(filename: string, text: string) {
 
 export const App: React.FC = () => {
   const [health, setHealth] = useState<HealthInfo | null>(null);
+  const [showcaseMode, setShowcaseMode] = useState(false);
   const [history, setHistory] = useState<HistoryItem[]>([]);
   const [inputMode, setInputMode] = useState<"url" | "upload" | "stack">("url");
   const [urlInput, setUrlInput] = useState("https://excalidraw.com");
@@ -129,17 +134,49 @@ export const App: React.FC = () => {
 
   const refreshHistory = () => {
     fetch("/api/history")
-      .then((r) => r.json())
+      .then((r) => {
+        if (!r.ok) throw new Error("no backend");
+        return r.json();
+      })
       .then((d) => setHistory(d.items || []))
       .catch(() => {});
   };
 
   useEffect(() => {
     fetch("/api/health")
-      .then((r) => r.json())
-      .then((d) => setHealth(d))
-      .catch(() => {});
-    refreshHistory();
+      .then((r) => {
+        if (!r.ok) throw new Error("static");
+        const ct = r.headers.get("content-type") || "";
+        if (!ct.includes("application/json")) throw new Error("static");
+        return r.json();
+      })
+      .then((d) => {
+        if (!d?.ok) throw new Error("static");
+        setHealth(d);
+        setShowcaseMode(false);
+        refreshHistory();
+      })
+      .catch(() => {
+        // Static Vercel Showcase Mode — load pre-computed real SubQ Savant runs!
+        setShowcaseMode(true);
+        fetch("/showcase/index.json")
+          .then((r) => r.json())
+          .then((d) => {
+            const items: HistoryItem[] = d.items || [];
+            setHistory(items);
+            if (items[0]?.file) {
+              fetch(items[0].file)
+                .then((r) => r.json())
+                .then((firstAnalysis: HodokuAnalysis) => {
+                  setAnalysis(firstAnalysis);
+                  setSelectedSymbolIdx(0);
+                  setSelectedRebuiltFileIdx(0);
+                })
+                .catch(() => {});
+            }
+          })
+          .catch(() => {});
+      });
   }, []);
 
   const handlePreviewUrl = async () => {
@@ -339,11 +376,14 @@ export const App: React.FC = () => {
   const handleLoadHistory = async (id: string) => {
     setError(null);
     try {
-      const res = await fetch(`/api/history/${id}`);
+      const item = history.find((h) => h.id === id);
+      const url = showcaseMode && item?.file ? item.file : `/api/history/${id}`;
+      const res = await fetch(url);
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Failed to load cached analysis");
       setAnalysis(data);
       setSelectedSymbolIdx(0);
+      setSelectedRebuiltFileIdx(0);
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
     }
@@ -471,7 +511,9 @@ export const App: React.FC = () => {
               value={analysis?.id || ""}
               onChange={(e) => e.target.value && handleLoadHistory(e.target.value)}
             >
-              <option value="">Cached Runs ({history.length})</option>
+              <option value="">
+                {showcaseMode ? `Showcase Runs (${history.length})` : `Cached Runs (${history.length})`}
+              </option>
               {history.map((h) => (
                 <option key={h.id} value={h.id}>
                   {h.label} · {(h.promptTokens / 1000).toFixed(0)}K tok · {h.endpoints} ep
@@ -480,8 +522,10 @@ export const App: React.FC = () => {
             </select>
           )}
           <div className="pill">
-            <span className={`pill-dot ${health?.apiConfigured ? "" : "warn"}`} />
-            {health?.model || "subq-savant-1.4"} · 4M ctx
+            <span
+              className={`pill-dot ${showcaseMode || health?.apiConfigured ? "" : "warn"}`}
+            />
+            {showcaseMode ? "Showcase · subq-savant-1.4" : `${health?.model || "subq-savant-1.4"} · 4M ctx`}
           </div>
         </div>
       </header>
@@ -501,29 +545,97 @@ export const App: React.FC = () => {
                 once — then deterministically verifies every finding against the raw bundle.
               </p>
             </div>
-            <div className="mode-tabs">
-              <button
-                className={`mode-tab ${inputMode === "url" ? "active" : ""}`}
-                onClick={() => setInputMode("url")}
-              >
-                <Globe size={14} /> Live URL
-              </button>
-              <button
-                className={`mode-tab ${inputMode === "upload" ? "active" : ""}`}
-                onClick={() => setInputMode("upload")}
-              >
-                <FileArchive size={14} /> Upload App / Binary
-              </button>
-              <button
-                className={`mode-tab ${inputMode === "stack" ? "active" : ""}`}
-                onClick={() => setInputMode("stack")}
-              >
-                <Layers size={14} /> ContextMax Stack (&gt;1M)
-              </button>
-            </div>
+            {!showcaseMode && (
+              <div className="mode-tabs">
+                <button
+                  className={`mode-tab ${inputMode === "url" ? "active" : ""}`}
+                  onClick={() => setInputMode("url")}
+                >
+                  <Globe size={14} /> Live URL
+                </button>
+                <button
+                  className={`mode-tab ${inputMode === "upload" ? "active" : ""}`}
+                  onClick={() => setInputMode("upload")}
+                >
+                  <FileArchive size={14} /> Upload App / Binary
+                </button>
+                <button
+                  className={`mode-tab ${inputMode === "stack" ? "active" : ""}`}
+                  onClick={() => setInputMode("stack")}
+                >
+                  <Layers size={14} /> ContextMax Stack (&gt;1M)
+                </button>
+              </div>
+            )}
           </div>
 
-          {inputMode === "url" ? (
+          {showcaseMode ? (
+            <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+              <div className="presets-row">
+                <span>Real SubQ Savant 1.4 runs (click to inspect live):</span>
+                {history.map((h) => (
+                  <button
+                    key={h.id}
+                    className="preset-chip"
+                    style={
+                      analysis?.id === h.id
+                        ? {
+                            borderColor: "rgba(232, 72, 85, 0.7)",
+                            background: "rgba(232, 72, 85, 0.14)",
+                            color: "#fff",
+                          }
+                        : undefined
+                    }
+                    onClick={() => handleLoadHistory(h.id)}
+                  >
+                    {h.label} ·{" "}
+                    {h.promptTokens >= 1_000_000
+                      ? `${(h.promptTokens / 1_000_000).toFixed(2)}M`
+                      : `${(h.promptTokens / 1000).toFixed(0)}K`}{" "}
+                    tok {h.hasLiveApp ? "· Live App" : ""}
+                  </button>
+                ))}
+              </div>
+              <div
+                className="endpoint-card"
+                style={{
+                  flexDirection: "row",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  flexWrap: "wrap",
+                  gap: 10,
+                }}
+              >
+                <div style={{ fontSize: 12.5, color: "var(--text-muted)" }}>
+                  <strong style={{ color: "var(--text)" }}>Run locally</strong> to unravel your own
+                  256 MB APKs, <code>.exe</code>, <code>.asar</code>, <code>.har</code>, or live
+                  URLs with your SubQ API key:
+                </div>
+                <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                  <code
+                    style={{
+                      fontFamily: "var(--mono)",
+                      fontSize: 12,
+                      color: "var(--teal)",
+                    }}
+                  >
+                    git clone https://github.com/Megumiiiiii/hodoku && npm i && npm start
+                  </code>
+                  <button
+                    className="btn btn-sm"
+                    onClick={() =>
+                      copyText(
+                        "clone-cmd",
+                        "git clone https://github.com/Megumiiiiii/hodoku && cd hodoku && npm install && npm run build && npm start"
+                      )
+                    }
+                  >
+                    <Copy size={12} /> {copiedKey === "clone-cmd" ? "Copied!" : "Copy"}
+                  </button>
+                </div>
+              </div>
+            </div>
+          ) : inputMode === "url" ? (
             <>
               <div className="input-row">
                 <input
@@ -666,32 +778,34 @@ export const App: React.FC = () => {
             </div>
           )}
 
-          <div className="presets-row" style={{ justifyContent: "space-between" }}>
-            <label
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: 7,
-                cursor: "pointer",
-                color: "var(--text-muted)",
-                fontSize: 12.5,
-              }}
-            >
-              <input
-                type="checkbox"
-                checked={autoRebuild}
-                onChange={(e) => setAutoRebuild(e.target.checked)}
-                style={{ accentColor: "var(--accent)" }}
-              />
-              <span>
-                <strong>Auto-Rebuild (1-request)</strong> — clean-room TypeScript repo (12–18 core
-                modules as <code>.zip</code>) + interactive functional UI clone{" "}
-                <span style={{ color: "var(--text-dim)" }}>
-                  (functional reconstruction, not a 1:1 binary/asset decompilation)
+          {!showcaseMode && (
+            <div className="presets-row" style={{ justifyContent: "space-between" }}>
+              <label
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: 7,
+                  cursor: "pointer",
+                  color: "var(--text-muted)",
+                  fontSize: 12.5,
+                }}
+              >
+                <input
+                  type="checkbox"
+                  checked={autoRebuild}
+                  onChange={(e) => setAutoRebuild(e.target.checked)}
+                  style={{ accentColor: "var(--accent)" }}
+                />
+                <span>
+                  <strong>Auto-Rebuild (1-request)</strong> — clean-room TypeScript repo (12–18 core
+                  modules as <code>.zip</code>) + interactive functional UI clone{" "}
+                  <span style={{ color: "var(--text-dim)" }}>
+                    (functional reconstruction, not a 1:1 binary/asset decompilation)
+                  </span>
                 </span>
-              </span>
-            </label>
-          </div>
+              </label>
+            </div>
+          )}
 
           {/* 4M Context Meter */}
           {(preview || analysis) && (
@@ -1298,18 +1412,19 @@ export const App: React.FC = () => {
                   </div>
                   <div style={{ display: "flex", gap: 8 }}>
                     {analysis.rebuild && (
-                      <a
+                      <button
                         className="btn"
-                        href={`/api/rebuild/${analysis.id}/zip`}
-                        style={{ textDecoration: "none" }}
+                        onClick={() => downloadRebuiltZipClient(analysis)}
                       >
                         <Download size={14} /> Download Rebuilt .zip
-                      </a>
+                      </button>
                     )}
-                    <button className="btn btn-primary" onClick={handleTriggerRebuild}>
-                      <Hammer size={14} />{" "}
-                      {analysis.rebuild ? "Re-run Rebuild" : "Rebuild Clean Source + Live App"}
-                    </button>
+                    {!showcaseMode && (
+                      <button className="btn btn-primary" onClick={handleTriggerRebuild}>
+                        <Hammer size={14} />{" "}
+                        {analysis.rebuild ? "Re-run Rebuild" : "Rebuild Clean Source + Live App"}
+                      </button>
+                    )}
                   </div>
                 </div>
 
@@ -1450,10 +1565,14 @@ export const App: React.FC = () => {
                         </button>
                       </>
                     )}
-                    <button className="btn btn-primary btn-sm" onClick={handleTriggerRebuild}>
-                      <Hammer size={13} />{" "}
-                      {analysis.rebuild?.liveAppHtml ? "Regenerate Live App" : "Build Live App Now"}
-                    </button>
+                    {!showcaseMode && (
+                      <button className="btn btn-primary btn-sm" onClick={handleTriggerRebuild}>
+                        <Hammer size={13} />{" "}
+                        {analysis.rebuild?.liveAppHtml
+                          ? "Regenerate Live App"
+                          : "Build Live App Now"}
+                      </button>
+                    )}
                   </div>
                 </div>
 

@@ -1,0 +1,509 @@
+{
+  "id": "0f54a50d2288",
+  "bundle": {
+    "id": "0f54a50d2288",
+    "label": "editor.swagger.io",
+    "inputType": "url",
+    "createdAt": "2026-12-17T06:06:56.682Z",
+    "totalBytes": 1100916,
+    "estimatedTokens": 344036,
+    "truncated": false,
+    "artifacts": [
+      {
+        "id": "chunk-1",
+        "name": "index.html",
+        "source": "https://editor.swagger.io/",
+        "kind": "html",
+        "bytes": 2449,
+        "estimatedTokens": 766,
+        "minifiedScore": 0.2,
+        "preview": "<!doctype html><html lang=\"en\"><head><title>SwaggerEditor</title><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'<!-- Google Tag Manager -->l='+l:'';j.async=true;j.src='https://www.googleta"
+      },
+      {
+        "id": "chunk-2",
+        "name": "inline-script-1.js",
+        "source": "https://editor.swagger.io/",
+        "kind": "js",
+        "bytes": 363,
+        "estimatedTokens": 114,
+        "minifiedScore": 1,
+        "preview": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'<!-- Google Tag Manager -->l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,do"
+      },
+      {
+        "id": "chunk-3",
+        "name": "splash-screen/styles.css",
+        "source": "https://editor.swagger.io/static/media/splash-screen/styles.css",
+        "kind": "js",
+        "bytes": 706,
+        "estimatedTokens": 221,
+        "minifiedScore": 0.07,
+        "preview": "html, body {\n  width: 100%;\n  height: 100%;\n  margin: 0;\n  padding: 0;\n  font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif;\n}\n\n.swagger-editor .swagger-editor__splash-screen {\n  position: absolute;\n  z-index: 10"
+      },
+      {
+        "id": "chunk-4",
+        "name": "js/rolldown-runtime.BWaJ3C7D.chunk.js",
+        "source": "https://editor.swagger.io/static/js/rolldown-runtime.BWaJ3C7D.chunk.js",
+        "kind": "js",
+        "bytes": 911,
+        "estimatedTokens": 285,
+        "minifiedScore": 1,
+        "preview": "var e=Object.create,t=Object.defineProperty,n=Object.getOwnPropertyDescriptor,r=Object.getOwnPropertyNames,i=Object.getPrototypeOf,a=Object.prototype.hasOwnProperty,o=(e,t,n)=>()=>{if(n)throw n[0];try{return e&&(t=e(e=0)),t}catch(e){throw n=[e],e}},s=(e,t)=>()=>(t||(e((t={exports:{}}).exports,t,t.exports),e=null),t.exp"
+      },
+      {
+        "id": "chunk-5",
+        "name": "js/_polyfill-node.global.DSh1qitT.chunk.js",
+        "source": "https://editor.swagger.io/static/js/_polyfill-node.global.DSh1qitT.chunk.js",
+        "kind": "js",
+        "bytes": 164,
+        "estimatedTokens": 52,
+        "minifiedScore": 0.71,
+        "preview": "import{n as e}from\"./rolldown-runtime.BWaJ3C7D.chunk.js\";var t,n=e((()=>{t=typeof global<`u`?global:typeof self<`u`?self:typeof window<`u`?window:{}}));export{n,t};"
+      },
+      {
+        "id": "chunk-6",
+        "name": "js/_polyfill-node.process.BPE1mcrd.chunk.js",
+        "source": "https://editor.swagger.io/static/js/_polyfill-node.process.BPE1mcrd.chunk.js",
+        "kind": "js",
+        "bytes": 2091,
+        "estimatedTokens": 654,
+        "minifiedScore": 1,
+        "preview": "import{n as e}from\"./rolldown-runtime.BWaJ3C7D.chunk.js\";import{n as t,t as n}from\"./_polyfill-node.global.DSh1qitT.chunk.js\";function r(){throw Error(`setTimeout has not been defined`)}function i(){throw Error(`clearTimeout has not been defined`)}function a(e){if(v===setTimeout)return setTimeout(e,0);if((v===r||!v)&&s"
+      },
+      {
+        "id": "chunk-7",
+        "name": "css/main.DmaVrEiu.css",
+        "source": "https://editor.swagger.io/static/css/main.DmaVrEiu.css",
+        "kind": "js",
+        "bytes": 1094232,
+        "estimatedTokens": 341944,
+        "minifiedScore": 0.86,
+        "preview": ".swagger-ui [type=button]::-moz-focus-inner,.swagger-ui [type=reset]::-moz-focus-inner,.swagger-ui [type=submit]::-moz-focus-inner,.swagger-ui button::-moz-focus-inner{border-style:none;padding:0}.swagger-ui [type=button]:-moz-focusring,.swagger-ui [type=reset]:-moz-focusring,.swagger-ui [type=submit]:-moz-focusring,.s"
+      }
+    ]
+  },
+  "summary": {
+    "appName": "Swagger Editor",
+    "overview": "Browser-based OpenAPI editing shell built around Monaco Editor and Swagger UI. The supplied artifacts contain the HTML entry, splash screen, Rolldown runtime, Node browser polyfills, and the large Swagger UI/Monaco stylesheet; the main application chunk itself is not present.",
+    "detectedStack": [
+      "Swagger Editor 5.11.3",
+      "Swagger UI",
+      "Monaco Editor",
+      "Rolldown",
+      "Node browser polyfills",
+      "Google Tag Manager"
+    ],
+    "authMechanism": "None observed in the provided artifacts. No auth headers, tokens, cookies, interceptors, or login flows are present; the main application chunk was not included.",
+    "stateManagement": "Not recoverable from the provided artifacts. The visible shell only mounts into #swagger-editor and renders a splash screen while the absent main module loads.",
+    "minifiedDensityNote": "Most bytes are a 1.09 MB minified Swagger UI/Monaco stylesheet plus tiny split runtime chunks; chunked RAG would separate the Rolldown export aliases from the polyfill modules that import them."
+  },
+  "architecture": {
+    "nodes": [
+      {
+        "id": "n1",
+        "label": "HTML Shell",
+        "kind": "entry",
+        "description": "Loads module preloads, the main module, the global stylesheet, and the splash-screen assets into #swagger-editor.",
+        "sourceFile": "index.html"
+      },
+      {
+        "id": "n2",
+        "label": "Splash Screen",
+        "kind": "module",
+        "description": "Full-viewport #173647 loading screen with logo, version caption, and spinner.",
+        "sourceFile": "splash-screen/styles.css"
+      },
+      {
+        "id": "n3",
+        "label": "Main Module",
+        "kind": "entry",
+        "description": "The application entry referenced as /static/js/main.BufL8G-O.js; its contents are absent from the supplied artifacts.",
+        "sourceFile": "index.html"
+      },
+      {
+        "id": "n4",
+        "label": "Rolldown Runtime",
+        "kind": "module",
+        "description": "Provides module interop, lazy initialization, namespace re-export, and CommonJS wrapper helpers.",
+        "sourceFile": "js/rolldown-runtime.BWaJ3C7D.chunk.js"
+      },
+      {
+        "id": "n5",
+        "label": "Node Global Polyfill",
+        "kind": "module",
+        "description": "Resolves the browser global object from global, self, window, or an empty object.",
+        "sourceFile": "js/_polyfill-node.global.DSh1qitT.chunk.js"
+      },
+      {
+        "id": "n6",
+        "label": "Process Polyfill",
+        "kind": "module",
+        "description": "Implements a browser process shim with nextTick, hrtime, env, argv, and unsupported-operation errors.",
+        "sourceFile": "js/_polyfill-node.process.BPE1mcrd.chunk.js"
+      },
+      {
+        "id": "n7",
+        "label": "Swagger UI Styles",
+        "kind": "module",
+        "description": "Large minified stylesheet defining Swagger UI layout, operation blocks, models, forms, and dark-mode tokens.",
+        "sourceFile": "css/main.DmaVrEiu.css"
+      },
+      {
+        "id": "n8",
+        "label": "Monaco Styles",
+        "kind": "module",
+        "description": "Editor, suggest widget, hover, diff editor, and workbench styles embedded in the same main stylesheet.",
+        "sourceFile": "css/main.DmaVrEiu.css"
+      },
+      {
+        "id": "n9",
+        "label": "GTM Loader",
+        "kind": "external",
+        "description": "Inline Google Tag Manager bootstrap for container GTM-PFFSBW3.",
+        "sourceFile": "inline-script-1.js"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n1",
+        "to": "n3",
+        "label": "module script src"
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "splash styles and assets"
+      },
+      {
+        "from": "n1",
+        "to": "n7",
+        "label": "stylesheet link"
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "modulepreload / runtime import"
+      },
+      {
+        "from": "n3",
+        "to": "n5",
+        "label": "modulepreload / global polyfill"
+      },
+      {
+        "from": "n3",
+        "to": "n6",
+        "label": "modulepreload / process polyfill"
+      },
+      {
+        "from": "n6",
+        "to": "n5",
+        "label": "imports global"
+      },
+      {
+        "from": "n6",
+        "to": "n4",
+        "label": "imports runtime helper"
+      },
+      {
+        "from": "n1",
+        "to": "n9",
+        "label": "inline GTM bootstrap"
+      }
+    ]
+  },
+  "endpoints": [],
+  "symbols": [
+    {
+      "minifiedSymbol": "u as a,d as i,o as n,c as r,s as t",
+      "semanticName": "Rolldown runtime export aliases",
+      "role": "Maps the runtime's internal one-letter helpers to the public ESM names a, i, n, r, and t.",
+      "sourceFile": "js/rolldown-runtime.BWaJ3C7D.chunk.js",
+      "connectedFiles": [
+        "js/_polyfill-node.global.DSh1qitT.chunk.js",
+        "js/_polyfill-node.process.BPE1mcrd.chunk.js"
+      ],
+      "minifiedSnippet": "export{u as a,d as i,o as n,c as r,s as t};",
+      "reconstructedCode": "// Rolldown's public ESM aliases.\nexport {\n  createNamespace as a,\n  interopDefault as i,\n  initOnce as n,\n  reexportAll as r,\n  defineModule as t,\n};",
+      "whyLongContextNeeded": "The aliases are defined at the very end of the runtime while their consumers are in separate polyfill chunks that import n and t.",
+      "verified": true,
+      "matchedFile": "js/rolldown-runtime.BWaJ3C7D.chunk.js",
+      "matchedOffset": 868,
+      "foundInRag64k": true
+    },
+    {
+      "minifiedSymbol": "o=(e,t,n)=>()=>{if(n)throw n[0];try{return e&&(t=e(e=0)),t}catch(e){throw n=[e],e}}",
+      "semanticName": "lazy module initializer",
+      "role": "Runs a module factory once, caches its value, and rethrows the first initialization error on later calls.",
+      "sourceFile": "js/rolldown-runtime.BWaJ3C7D.chunk.js",
+      "connectedFiles": [
+        "js/_polyfill-node.global.DSh1qitT.chunk.js",
+        "js/_polyfill-node.process.BPE1mcrd.chunk.js"
+      ],
+      "minifiedSnippet": "o=(e,t,n)=>()=>{if(n)throw n[0];try{return e&&(t=e(e=0)),t}catch(e){throw n=[e],e}}",
+      "reconstructedCode": "const lazyInit = (factory, value, error) => () => {\n  if (error) throw error[0];\n  try {\n    if (factory) {\n      value = factory((factory = 0));\n    }\n    return value;\n  } catch (cause) {\n    error = [cause];\n    throw cause;\n  }\n};",
+      "whyLongContextNeeded": "Its meaning depends on seeing both the `e&&(t=e(e=0))` cache pattern and the `n=[e]` error cache across the runtime chunk.",
+      "verified": true,
+      "matchedFile": "js/rolldown-runtime.BWaJ3C7D.chunk.js",
+      "matchedOffset": 165,
+      "foundInRag64k": true
+    },
+    {
+      "minifiedSymbol": "s=(e,t)=>()=>(t||(e((t={exports:{}}).exports,t,t.exports),e=null),t.exports)",
+      "semanticName": "CommonJS module factory",
+      "role": "Wraps a CommonJS-style factory so it executes once and returns the cached exports object.",
+      "sourceFile": "js/rolldown-runtime.BWaJ3C7D.chunk.js",
+      "connectedFiles": [
+        "js/_polyfill-node.process.BPE1mcrd.chunk.js"
+      ],
+      "minifiedSnippet": "s=(e,t)=>()=>(t||(e((t={exports:{}}).exports,t,t.exports),e=null),t.exports)",
+      "reconstructedCode": "const defineCjs = (factory, cached) => () => {\n  if (!cached) {\n    const module = (cached = { exports: {} });\n    factory(module.exports, module, module.exports);\n    factory = null;\n  }\n  return cached.exports;\n};",
+      "whyLongContextNeeded": "The pattern spans the runtime helper and the process polyfill's `e((()=>{...}))` call site, which only makes sense together.",
+      "verified": true,
+      "matchedFile": "js/rolldown-runtime.BWaJ3C7D.chunk.js",
+      "matchedOffset": 249,
+      "foundInRag64k": true
+    },
+    {
+      "minifiedSymbol": "function l(e){var t=Array(arguments.length-1);if(arguments.length>1)for(var n=1;n<arguments.length;n++)t[n-1]=arguments[n];b.push(new u(e,t)),b.length===1&&!x&&a(c)}",
+      "semanticName": "process.nextTick queue",
+      "role": "Queues a callback and schedules the drain loop when the queue transitions from empty to non-empty.",
+      "sourceFile": "js/_polyfill-node.process.BPE1mcrd.chunk.js",
+      "connectedFiles": [
+        "js/_polyfill-node.global.DSh1qitT.chunk.js",
+        "js/rolldown-runtime.BWaJ3C7D.chunk.js"
+      ],
+      "minifiedSnippet": "b.push(new u(e,t)),b.length===1&&!x&&a(c)",
+      "reconstructedCode": "function nextTick(callback, ...args) {\n  queue.push(new Tick(callback, args));\n  if (queue.length === 1 && !running) {\n    scheduleDrain(drainQueue);\n  }\n}",
+      "whyLongContextNeeded": "The queue variables b, x, and the drain function c are declared far above the function in the same minified chunk.",
+      "verified": true,
+      "matchedFile": "js/_polyfill-node.process.BPE1mcrd.chunk.js",
+      "matchedOffset": 970,
+      "foundInRag64k": true
+    },
+    {
+      "minifiedSymbol": "function g(e){var t=z.call(R)*.001,n=Math.floor(t),r=Math.floor(t%1*1e9);return e&&(n-=e[0],r-=e[1],r<0&&(n--,r+=1e9)),[n,r]}",
+      "semanticName": "process.hrtime",
+      "role": "Returns high-resolution time as [seconds, nanoseconds], optionally subtracting a previous tuple.",
+      "sourceFile": "js/_polyfill-node.process.BPE1mcrd.chunk.js",
+      "connectedFiles": [
+        "js/_polyfill-node.global.DSh1qitT.chunk.js"
+      ],
+      "minifiedSnippet": "function g(e){var t=z.call(R)*.001,n=Math.floor(t),r=Math.floor(t%1*1e9);return e&&(n-=e[0],r-=e[1],r<0&&(n--,r+=1e9)),[n,r]}",
+      "reconstructedCode": "function hrtime(previous) {\n  const millis = performance.now() * 0.001;\n  let seconds = Math.floor(millis);\n  let nanos = Math.floor((millis % 1) * 1e9);\n  if (previous) {\n    seconds -= previous[0];\n    nanos -= previous[1];\n    if (nanos < 0) { seconds--; nanos += 1e9; }\n  }\n  return [seconds, nanos];\n}",
+      "whyLongContextNeeded": "z and R are aliases for the selected performance clock defined near the bottom of the same chunk, not next to g.",
+      "verified": true,
+      "matchedFile": "js/_polyfill-node.process.BPE1mcrd.chunk.js",
+      "matchedOffset": 1233,
+      "foundInRag64k": true
+    },
+    {
+      "minifiedSymbol": "V={nextTick:l,title:w,browser:!0,env:E,argv:D,version:``,versions:O,on:j,addListener:M,once:N,off:P,removeListener:F,removeAllListeners:I,emit:L,binding:f,cwd:p,chdir:m,umask:h,hrtime:g,platform:T,release:k,config:A,uptime:_}",
+      "semanticName": "browser process shim",
+      "role": "Assembles the exported process object from the individual shim functions and constants.",
+      "sourceFile": "js/_polyfill-node.process.BPE1mcrd.chunk.js",
+      "connectedFiles": [
+        "js/_polyfill-node.global.DSh1qitT.chunk.js"
+      ],
+      "minifiedSnippet": "V={nextTick:l,title:w,browser:!0,env:E,argv:D,version:``,versions:O,on:j,addListener:M,once:N,off:P,removeListener:F,removeAllListeners:I,emit:L,binding:f,cwd:p,chdir:m,umask:h,hrtime:g,platform:T,release:k,config:A,uptime:_}",
+      "reconstructedCode": "const processShim = {\n  nextTick,\n  title: \"browser\",\n  browser: true,\n  env: {},\n  argv: [],\n  version: \"\",\n  versions: {},\n  on() {}, addListener() {}, once() {},\n  off() {}, removeListener() {}, removeAllListeners() {}, emit() {},\n  binding() { throw new Error(\"process.binding is not supported\"); },\n  cwd: () => \"/\",\n  chdir() { throw new Error(\"process.chdir is not supported\"); },\n  umask: () => 0,\n  hrtime,\n  platform: \"browser\",\n  release: {},\n  config: {},\n  uptime: () => (Date.now() - startTime) / 1000,\n};",
+      "whyLongContextNeeded": "The object references many single-letter declarations spread across the entire process polyfill chunk.",
+      "verified": true,
+      "matchedFile": "js/_polyfill-node.process.BPE1mcrd.chunk.js",
+      "matchedOffset": 1840,
+      "foundInRag64k": true
+    },
+    {
+      "minifiedSymbol": "--sui-color-json-schema-text",
+      "semanticName": "JSON Schema theme token",
+      "role": "Defines the foreground color for JSON Schema text inside Swagger UI.",
+      "sourceFile": "css/main.DmaVrEiu.css",
+      "connectedFiles": [
+        "index.html"
+      ],
+      "minifiedSnippet": "--sui-color-json-schema-text:#3b4151;--sui-color-json-schema-title:#505050;",
+      "reconstructedCode": ":root, :host {\n  --sui-color-json-schema-text: #3b4151;\n  --sui-color-json-schema-title: #505050;\n  --sui-color-json-schema-secondary: #6b6b6b;\n  --sui-color-json-schema-extension: #929292;\n}",
+      "whyLongContextNeeded": "The token is buried in the 1.09 MB stylesheet and consumed by many distant utility-class selectors.",
+      "verified": true,
+      "matchedFile": "css/main.DmaVrEiu.css",
+      "matchedOffset": 68763,
+      "foundInRag64k": false
+    }
+  ],
+  "hiddenSurfaces": [
+    {
+      "category": "config-key",
+      "name": "Google Tag Manager container",
+      "severity": "info",
+      "description": "The HTML bootstraps GTM container GTM-PFFSBW3 and includes a noscript fallback iframe.",
+      "sourceFile": "inline-script-1.js",
+      "evidenceQuote": "document,'script','dataLayer','GTM-PFFSBW3'",
+      "verified": true,
+      "matchedFile": "inline-script-1.js",
+      "matchedOffset": 318,
+      "foundInRag64k": true
+    },
+    {
+      "category": "config-key",
+      "name": "Monaco base URL",
+      "severity": "info",
+      "description": "Monaco's worker/asset base is set to /static/js/ relative to the document base URI.",
+      "sourceFile": "index.html",
+      "evidenceQuote": "baseUrl: new URL('/static/js/', document.baseURI || location.href).toString(),",
+      "verified": true,
+      "matchedFile": "index.html",
+      "matchedOffset": 1239,
+      "foundInRag64k": true
+    },
+    {
+      "category": "config-key",
+      "name": "Swagger Editor version stamp",
+      "severity": "info",
+      "description": "The splash screen exposes the build version 5.11.3.",
+      "sourceFile": "index.html",
+      "evidenceQuote": "<figcaption>5.11.3</figcaption>",
+      "verified": true,
+      "matchedFile": "index.html",
+      "matchedOffset": 2240,
+      "foundInRag64k": true
+    },
+    {
+      "category": "feature-flag",
+      "name": "API Hub gated menu",
+      "severity": "info",
+      "description": "Styles for gated API Hub menu items and a sign-in-to-hub button indicate an optional API Hub integration surface.",
+      "sourceFile": "css/main.DmaVrEiu.css",
+      "evidenceQuote": ".sign-in-to-hub-button{color:#e4e6e6;border-color:#009ff2;margin-left:auto}",
+      "verified": true,
+      "matchedFile": "css/main.DmaVrEiu.css",
+      "matchedOffset": 1075759,
+      "foundInRag64k": false
+    },
+    {
+      "category": "feature-flag",
+      "name": "Editor comments panel",
+      "severity": "info",
+      "description": "A dark comment-thread panel and gutter/comment highlight styles are present, indicating an editor commenting feature.",
+      "sourceFile": "css/main.DmaVrEiu.css",
+      "evidenceQuote": ".comments-panel{background:#282c34;border:1px solid #0003;",
+      "verified": true,
+      "matchedFile": "css/main.DmaVrEiu.css",
+      "matchedOffset": 1089086,
+      "foundInRag64k": false
+    },
+    {
+      "category": "feature-flag",
+      "name": "Dark mode theme",
+      "severity": "info",
+      "description": "A dark-mode root class switches color scheme and background to #1c2022, with dedicated Swagger UI and Monaco overrides.",
+      "sourceFile": "css/main.DmaVrEiu.css",
+      "evidenceQuote": "html.dark-mode{--csstools-color-scheme--light: ;color-scheme:dark;background:#1c2022}",
+      "verified": true,
+      "matchedFile": "css/main.DmaVrEiu.css",
+      "matchedOffset": 65068,
+      "foundInRag64k": false
+    }
+  ],
+  "openapiYaml": "openapi: 3.1.0\ninfo:\n  title: Swagger Editor Observed API Surface\n  version: 0.0.0\n  description: |\n    No HTTP API endpoints were present in the supplied bundle artifacts. The\n    artifacts contain the HTML shell, splash screen, Rolldown runtime, Node\n    browser polyfills, and the Swagger UI/Monaco stylesheet. The main\n    application chunk was not included, so no request paths or payload schemas\n    could be verified.\nservers: []\npaths: {}\ncomponents: {}",
+  "typescriptSdk": "// client.ts\n// Typed client for the verified surface of the Swagger Editor bundle.\n// No remote HTTP endpoints were discovered in the supplied artifacts.\n\nexport type HttpMethod = \"GET\" | \"POST\" | \"PUT\" | \"PATCH\" | \"DELETE\" | \"HEAD\" | \"OPTIONS\";\n\nexport interface OperationSummary {\n  method: HttpMethod;\n  path: string;\n  summary?: string;\n  operationId?: string;\n}\n\nexport interface ValidationMessage {\n  severity: \"error\" | \"warning\" | \"info\";\n  location: string;\n  message: string;\n}\n\nexport interface ApiTraceEntry {\n  id: string;\n  timestamp: string;\n  kind: \"local\" | \"remote\";\n  label: string;\n  detail?: unknown;\n}\n\nexport type RemoteEndpoint = never;\n\nexport class SwaggerEditorClient {\n  readonly baseUrl = null;\n  private readonly trace: ApiTraceEntry[] = [];\n\n  getTrace(): readonly ApiTraceEntry[] {\n    return this.trace;\n  }\n\n  recordLocal(label: string, detail?: unknown): ApiTraceEntry {\n    const entry: ApiTraceEntry = {\n      id: crypto.randomUUID(),\n      timestamp: new Date().toISOString(),\n      kind: \"local\",\n      label,\n      detail,\n    };\n    this.trace.push(entry);\n    return entry;\n  }\n\n  clearTrace(): void {\n    this.trace.length = 0;\n  }\n\n  async request<T>(_endpoint: RemoteEndpoint): Promise<T> {\n    throw new Error(\n      \"No remote API endpoint was discovered in the supplied Swagger Editor artifacts.\",\n    );\n  }\n}\n\nexport const client = new SwaggerEditorClient();",
+  "verification": {
+    "totalClaims": 13,
+    "verifiedClaims": 13,
+    "verificationRate": 100
+  },
+  "ragAblation": {
+    "chunkSizeTokens": 4000,
+    "totalChunks": 92,
+    "ragBudgetTokens": 64000,
+    "ragSelectedChunks": 16,
+    "savantVerifiedEndpoints": 0,
+    "ragRecoveredEndpoints": 0,
+    "ragMissedEndpoints": 0,
+    "savantVerifiedSymbols": 7,
+    "ragRecoveredSymbols": 6,
+    "ragMissedSymbols": 1,
+    "savantVerifiedHidden": 6,
+    "ragRecoveredHidden": 3,
+    "ragMissedHidden": 3,
+    "explanation": "Across 92 chunks (~344.036 tokens), a 64K-token RAG window (top-16 BM25 chunks) missed 4 of 13 deterministically verified findings because minified symbols (e.g. a, e, n.r) lack semantic keywords and cross-chunk call chains span distant files."
+  },
+  "usage": {
+    "promptTokens": 496131,
+    "completionTokens": 22589,
+    "reasoningTokens": 7396,
+    "cachedTokens": 0,
+    "totalTokens": 518720,
+    "latencyMs": 375991,
+    "model": "subq-savant-1.4"
+  },
+  "rebuild": {
+    "analysisId": "0f54a50d2288",
+    "createdAt": "2026-12-17T06:13:12.696Z",
+    "projectTitle": "Swagger Editor Rebuild",
+    "architectureNotes": "The supplied bundle was reconstructed as a small TypeScript editor shell around a local OpenAPI parser and preview. Because the main application chunk is absent, the rebuild deliberately implements only verifiable offline editor behavior: parsing, validation, operation preview, theme switching, download, and an API trace drawer that records local actions rather than inventing remote endpoints.",
+    "files": [
+      {
+        "path": "package.json",
+        "language": "json",
+        "description": "Project manifest and scripts",
+        "content": "{\n  \"name\": \"swagger-editor-rebuild\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"type\": \"module\",\n  \"scripts\": {\n    \"dev\": \"vite\",\n    \"build\": \"tsc --noEmit && vite build\",\n    \"preview\": \"vite preview\",\n    \"test\": \"vitest run\"\n  },\n  \"devDependencies\": {\n    \"typescript\": \"^5.6.0\",\n    \"vite\": \"^5.4.0\",\n    \"vitest\": \"^2.1.0\"\n  }\n}"
+      },
+      {
+        "path": "tsconfig.json",
+        "language": "json",
+        "description": "TypeScript compiler configuration",
+        "content": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\",\n    \"module\": \"ESNext\",\n    \"moduleResolution\": \"Bundler\",\n    \"strict\": true,\n    \"noUncheckedIndexedAccess\": true,\n    \"exactOptionalPropertyTypes\": true,\n    \"skipLibCheck\": true,\n    \"lib\": [\"ES2022\", \"DOM\"],\n    \"types\": [\"vite/client\"]\n  },\n  \"include\": [\"src\"]\n}"
+      },
+      {
+        "path": "src/types.ts",
+        "language": "typescript",
+        "description": "Shared OpenAPI editor types",
+        "content": "export type HttpMethod =\n  | \"get\"\n  | \"post\"\n  | \"put\"\n  | \"patch\"\n  | \"delete\"\n  | \"head\"\n  | \"options\"\n  | \"query\";\n\nexport interface OperationSummary {\n  method: HttpMethod;\n  path: string;\n  summary?: string;\n  operationId?: string;\n}\n\nexport interface ValidationMessage {\n  severity: \"error\" | \"warning\" | \"info\";\n  line: number;\n  location: string;\n  message: string;\n}\n\nexport interface ApiTraceEntry {\n  id: string;\n  timestamp: string;\n  kind: \"local\" | \"remote\";\n  label: string;\n  detail?: unknown;\n}\n\nexport interface OpenApiDocument {\n  openapi?: string;\n  info?: {\n    title?: string;\n    version?: string;\n    description?: string;\n  };\n  paths?: Record<string, Partial<Record<HttpMethod, {\n    summary?: string;\n    operationId?: string;\n    responses?: Record<string, { description?: string }>;\n  }>>>;\n}\n\nexport interface ParseResult {\n  spec: OpenApiDocument | null;\n  error: string | null;\n}"
+      },
+      {
+        "path": "src/config/flags.ts",
+        "language": "typescript",
+        "description": "Conservative feature flags inferred from stylesheet surfaces",
+        "content": "/**\n * The supplied artifacts do not contain an explicit flag registry. These\n * values are conservative toggles for rebuilt UI surfaces that are evidenced\n * by CSS classes in css/main.DmaVrEiu.css.\n */\nexport const FEATURE_FLAGS = {\n  /** .top-bar-item-gated, .api-hub-button, .sign-in-to-hub-button */\n  apiHub: false,\n  /** .comments-panel, .editor-comment, comment gutter/highlight styles */\n  editorComments: false,\n  /** html.dark-mode and dark Swagger UI / Monaco overrides */\n  darkMode: true,\n  /** .swagger-editor__validation-pane and validation table styles */\n  validationPane: true,\n} as const;\n\nexport type FeatureFlag = keyof typeof FEATURE_FLAGS;"
+      },
+      {
+        "path": "src/api/client.ts",
+        "language": "typescript",
+        "description": "Typed local trace client for the endpoint-free bundle surface",
+        "content": "import type { ApiTraceEntry } from \"../types\";\n\nexport type RemoteEndpoint = never;\n\nexport class SwaggerEditorClient {\n  readonly baseUrl = null;\n  private readonly trace: ApiTraceEntry[] = [];\n\n  getTrace(): readonly ApiTraceEntry[] {\n    return this.trace;\n  }\n\n  recordLocal(label: string, detail?: unknown): ApiTraceEntry {\n    const entry: ApiTraceEntry = {\n      id: crypto.randomUUID(),\n      timestamp: new Date().toISOString(),\n      kind: \"local\",\n      label,\n      ...(detail === undefined ? {} : { detail }),\n    };\n    this.trace.push(entry);\n    return entry;\n  }\n\n  clearTrace(): void {\n    this.trace.length = 0;\n  }\n\n  async request<T>(_endpoint: RemoteEndpoint): Promise<T> {\n    throw new Error(\n      \"No remote API endpoint was discovered in the supplied Swagger Editor artifacts.\",\n    );\n  }\n}\n\nexport const client = new SwaggerEditorClient();"
+      },
+      {
+        "path": "src/store/state.ts",
+        "language": "typescript",
+        "description": "Small observable editor store",
+        "content": "import type { ApiTraceEntry, ValidationMessage } from \"../types\";\n\nexport interface EditorState {\n  specText: string;\n  validation: ValidationMessage[];\n  trace: ApiTraceEntry[];\n  darkMode: boolean;\n  traceOpen: boolean;\n}\n\nexport type EditorAction =\n  | { type: \"setSpec\"; text: string }\n  | { type: \"setValidation\"; messages: ValidationMessage[] }\n  | { type: \"pushTrace\"; entry: ApiTraceEntry }\n  | { type: \"clearTrace\" }\n  | { type: \"toggleDarkMode\" }\n  | { type: \"toggleTrace\" };\n\nexport const initialState: EditorState = {\n  specText: \"\",\n  validation: [],\n  trace: [],\n  darkMode: false,\n  traceOpen: false,\n};\n\nexport function reducer(state: EditorState, action: EditorAction): EditorState {\n  switch (action.type) {\n    case \"setSpec\":\n      return { ...state, specText: action.text };\n    case \"setValidation\":\n      return { ...state, validation: action.messages };\n    case \"pushTrace\":\n      return { ...state, trace: [action.entry, ...state.trace] };\n    case \"clearTrace\":\n      return { ...state, trace: [] };\n    case \"toggleDarkMode\":\n      return { ...state, darkMode: !state.darkMode };\n    case \"toggleTrace\":\n      return { ...state, traceOpen: !state.traceOpen };\n  }\n}\n\nexport function createStore() {\n  let state = initialState;\n  const listeners = new Set<(state: EditorState) => void>();\n\n  return {\n    getState: () => state,\n    dispatch(action: EditorAction) {\n      state = reducer(state, action);\n      listeners.forEach((listener) => listener(state));\n    },\n    subscribe(listener: (state: EditorState) => void) {\n      listeners.add(listener);\n      return () => listeners.delete(listener);\n    },\n  };\n}"
+      },
+      {
+        "path": "src/editor/specParser.ts",
+        "language": "typescript",
+        "description": "Offline JSON/YAML-subset parser, operation collector, and validator",
+        "content": "import type {\n  HttpMethod,\n  OpenApiDocument,\n  OperationSummary,\n  ParseResult,\n  ValidationMessage,\n} from \"../types\";\n\nconst METHODS: HttpMethod[] = [\n  \"get\",\n  \"post\",\n  \"put\",\n  \"patch\",\n  \"delete\",\n  \"head\",\n  \"options\",\n  \"query\",\n];\n\nexport function parseSpec(text: string): ParseResult {\n  const trimmed = text.trim();\n  if (!trimmed) return { spec: null, error: \"Document is empty.\" };\n\n  try {\n    return { spec: JSON.parse(trimmed) as OpenApiDocument, error: null };\n  } catch (jsonError) {\n    const spec = parseLooseYaml(trimmed);\n    if (spec.openapi || Object.keys(spec.paths ?? {}).length) {\n      return { spec, error: null };\n    }\n    const message = jsonError instanceof Error ? jsonError.message : String(jsonError);\n    return { spec: null, error: `Unable to parse document: ${message}` };\n  }\n}\n\nfunction parseLooseYaml(text: string): OpenApiDocument {\n  const spec: OpenApiDocument = { openapi: \"\", info: {}, paths: {} };\n  let currentPath: string | null = null;\n  let currentMethod: HttpMethod | null = null;\n  let inPaths = false;\n  let inInfo = false;\n\n  for (const raw of text.split(/\\r?\\n/)) {\n    if (!raw.trim() || raw.trim().startsWith(\"#\")) continue;\n    const indent = raw.match(/^\\s*/)?.[0].length ?? 0;\n    const match = raw.trim().match(/^([^:]+):\\s*(.*)$/);\n    if (!match) continue;\n    const key = match[1]?.trim() ?? \"\";\n    const value = (match[2] ?? \"\").trim().replace(/^[\"']|[\"']$/g, \"\");\n\n    if (indent === 0 && key === \"openapi\") spec.openapi = value;\n    else if (indent === 0 && key === \"info\") inInfo = true;\n    else if (indent === 0 && key === \"paths\") { inPaths = true; inInfo = false; }\n    else if (inInfo && indent > 0 && (key === \"title\" || key === \"version\" || key === \"description\")) {\n      spec.info = { ...spec.info, [key]: value };\n    } else if (inPaths && indent === 2 && key.startsWith(\"/\")) {\n      currentPath = key;\n      spec.paths = { ...spec.paths, [currentPath]: {} };\n      currentMethod = null;\n    } else if (inPaths && currentPath && indent === 4 && METHODS.includes(key as HttpMethod)) {\n      currentMethod = key as HttpMethod;\n      const pathItem = spec.paths?.[currentPath];\n      if (pathItem) pathItem[currentMethod] = { summary: \"\", operationId: \"\", responses: {} };\n    } else if (inPaths && currentPath && currentMethod && indent >= 6) {\n      const operation = spec.paths?.[currentPath]?.[currentMethod];\n      if (!operation) continue;\n      if (key === \"summary\") operation.summary = value;\n      else if (key === \"operationId\") operation.operationId = value;\n    }\n  }\n\n  return spec;\n}\n\nexport function collectOperations(spec: OpenApiDocument | null): OperationSummary[] {\n  const operations: OperationSummary[] = [];\n  if (!spec?.paths) return operations;\n  for (const [path, pathItem] of Object.entries(spec.paths)) {\n    if (!pathItem) continue;\n    for (const method of METHODS) {\n      const operation = pathItem[method];\n      if (!operation) continue;\n      operations.push({\n        method,\n        path,\n        ...(operation.summary ? { summary: operation.summary } : {}),\n        ...(operation.operationId ? { operationId: operation.operationId } : {}),\n      });\n    }\n  }\n  return operations;\n}\n\nexport function validate(spec: OpenApiDocument | null, parseError: string | null): ValidationMessage[] {\n  const messages: ValidationMessage[] = [];\n  if (parseError) messages.push({ severity: \"error\", line: 1, location: \"document\", message: parseError });\n  if (!spec) return messages;\n  if (!spec.openapi) messages.push({ severity: \"error\", line: 1, location: \"openapi\", message: \"Missing required openapi version field.\" });\n  if (!spec.info?.title) messages.push({ severity: \"warning\", line: 1, location: \"info.title\", message: \"API title is missing.\" });\n  if (!spec.paths || !Object.keys(spec.paths).length) messages.push({ severity: \"warning\", line: 1, location: \"paths\", message: \"No paths are defined.\" });\n  for (const operation of collectOperations(spec)) {\n    if (!operation.summary) messages.push({\n      severity: \"info\",\n      line: 1,\n      location: `${operation.method.toUpperCase()} ${operation.path}`,\n      message: \"Operation has no summary.\",\n    });\n  }\n  return messages;\n}"
+      },
+      {
+        "path": "src/styles.css",
+        "language": "css",
+        "description": "Editor shell using colors observed in the bundle stylesheet",
+        "content": ":root {\n  --topbar: #173647;\n  --ink: #3b4151;\n  --muted: #606060;\n  --line: #e0e0e0;\n  --pane: #ffffff;\n  --bar: #f5f5f5;\n  --get: #61affe;\n  --post: #49cc90;\n  --put: #fca130;\n  --delete: #f93e3e;\n  --patch: #50e3c2;\n  --head: #9012fe;\n  --options: #0d5aa7;\n  --query: #9d408a;\n  --comment: #282c34;\n  --comment-accent: #74c0fc;\n  --dark-bg: #1c2022;\n  --dark-panel: #2a2e30;\n  --dark-text: #e4e6e6;\n  --dark-muted: #b7bcbf;\n}\n\n* { box-sizing: border-box; }\nhtml, body { width: 100%; height: 100%; margin: 0; padding: 0; }\nbody {\n  color: var(--ink);\n  background: var(--pane);\n  font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif;\n  overflow: hidden;\n}\n\n.topbar {\n  height: 54px;\n  background: var(--topbar);\n  color: #fff;\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n  padding: 0 1rem;\n}\n.brand { font-weight: 600; font-size: 1rem; }\n.version { color: #b7c4cc; font-size: .8rem; }\n.spacer { flex: 1; }\n\n.layout { height: calc(100% - 54px); display: flex; flex-direction: column; }\n.split { flex: 1; display: flex; min-height: 0; }\n.pane { min-width: 0; display: flex; flex-direction: column; }\n.pane-editor { width: 50%; border-right: 1px solid var(--line); }\n.pane-preview { width: 50%; overflow: auto; }\n\n.pane-bar {\n  background: var(--bar);\n  border-bottom: 1px solid var(--line);\n  display: flex;\n  align-items: center;\n  gap: .5rem;\n  padding: .35rem .5rem;\n  min-height: 34px;\n}\n.pane-bar strong { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }\n\n#specEditor {\n  flex: 1;\n  width: 100%;\n  resize: none;\n  border: 0;\n  outline: 0;\n  padding: .75rem;\n  font: 12px/1.55 \"SF Mono\", Monaco, Menlo, Consolas, \"Ubuntu Mono\", monospace;\n  color: var(--ink);\n  background: #fff;\n  tab-size: 2;\n}\n\n.opblock {\n  border: 1px solid var(--line);\n  border-left-width: 5px;\n  border-radius: 4px;\n  margin-bottom: .65rem;\n  overflow: hidden;\n  background: #fff;\n}\n.opblock.get { border-left-color: var(--get); }\n.opblock.post { border-left-color: var(--post); }\n.opblock.put { border-left-color: var(--put); }\n.opblock.delete { border-left-color: var(--delete); }\n.opblock.patch { border-left-color: var(--patch); }\n.opblock.head { border-left-color: var(--head); }\n.opblock.options { border-left-color: var(--options); }\n.opblock.query { border-left-color: var(--query); }\n\n.method { min-width: 68px; text-align: center; color: #fff; border-radius: 3px; padding: .35rem 0; font-weight: 700; font-size: .7rem; text-transform: uppercase; }\n.get .method { background: var(--get); }\n.post .method { background: var(--post); }\n.put .method { background: var(--put); }\n.delete .method { background: var(--delete); }\n.patch .method { background: var(--patch); }\n.head .method { background: var(--head); }\n.options .method { background: var(--options); }\n.query .method { background: var(--query); }\n\nbody.dark {\n  --ink: var(--dark-text);\n  --muted: var(--dark-muted);\n  --line: #545d61;\n  --pane: var(--dark-bg);\n  --bar: #202426;\n  background: var(--dark-bg);\n}\nbody.dark #specEditor { background: #0d1014; color: #f0f1f1; }\nbody.dark .opblock { background: var(--dark-panel); }"
+      },
+      {
+        "path": "README.md",
+        "language": "markdown",
+        "description": "Rebuild notes and verified-surface documentation",
+        "content": "# Swagger Editor Rebuild\n\nThis repository reconstructs the verifiable surface of the supplied Swagger\nEditor 5.11.3 bundle.\n\n## Verified artifacts\n\n- `index.html`: shell mounting `#swagger-editor`, splash screen, module preloads,\n  Monaco `baseUrl`, and Google Tag Manager container `GTM-PFFSBW3`.\n- `splash-screen/styles.css`: `#173647` full-viewport splash screen.\n- `js/rolldown-runtime.BWaJ3C7D.chunk.js`: Rolldown module runtime.\n- `js/_polyfill-node.global.DSh1qitT.chunk.js`: browser global resolution.\n- `js/_polyfill-node.process.BPE1mcrd.chunk.js`: browser `process` shim.\n- `css/main.DmaVrEiu.css`: Swagger UI, Monaco, AsyncAPI UI, and editor styles.\n\n## Not verifiable\n\nThe main application chunk `/static/js/main.BufL8G-O.js` was not included in the\nsupplied artifacts. No HTTP API endpoints, auth interceptors, routers, or\npayload schemas could therefore be extracted. The rebuild does not invent them.\n\n## Development\n\n```sh\nnpm install\nnpm run dev\nnpm run build\nnpm test"
+      }
+    ],
+    "liveAppHtml": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<title>SwaggerEditor</title>\n<style>\n  :root {\n    --topbar: #173647;\n    --ink: #3b4151;\n    --muted: #606060;\n    --line: #e0e0e0;\n    --pane: #ffffff;\n    --bar: #f5f5f5;\n    --get: #61affe;\n    --post: #49cc90;\n    --put: #fca130;\n    --delete: #f93e3e;\n    --patch: #50e3c2;\n    --head: #9012fe;\n    --options: #0d5aa7;\n    --query: #9d408a;\n    --comment: #282c34;\n    --comment-accent: #74c0fc;\n    --dark-bg: #1c2022;\n    --dark-panel: #2a2e30;\n    --dark-text: #e4e6e6;\n    --dark-muted: #b7bcbf;\n  }\n  * { box-sizing: border-box; }\n  html, body { width: 100%; height: 100%; margin: 0; padding: 0; }\n  body {\n    color: var(--ink);\n    font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif;\n    background: var(--pane);\n    overflow: hidden;\n  }\n  .topbar {\n    height: 54px;\n    background: var(--topbar);\n    color: #fff;\n    display: flex;\n    align-items: center;\n    gap: 1rem;\n    padding: 0 1rem;\n  }\n  .brand { font-weight: 600; font-size: 1rem; letter-spacing: .01em; }\n  .version { color: #b7c4cc; font-size: .8rem; }\n  .topbar .spacer { flex: 1; }\n  .topbar button {\n    color: #fff;\n    background: transparent;\n    border: 1px solid rgba(255,255,255,.35);\n    border-radius: 4px;\n    padding: .35rem .6rem;\n    cursor: pointer;\n    font: inherit;\n    font-size: .8rem;\n  }\n  .topbar button:hover { background: rgba(255,255,255,.08); }\n  .layout { height: calc(100% - 54px); display: flex; flex-direction: column; }\n  .split { flex: 1; display: flex; min-height: 0; }\n  .pane { min-width: 0; display: flex; flex-direction: column; }\n  .pane-editor { width: 50%; border-right: 1px solid var(--line); }\n  .pane-preview { width: 50%; overflow: auto; }\n  .pane-bar {\n    background: var(--bar);\n    border-bottom: 1px solid var(--line);\n    display: flex;\n    align-items: center;\n    gap: .5rem;\n    padding: .35rem .5rem;\n    min-height: 34px;\n  }\n  .pane-bar strong { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }\n  .pane-bar .spacer { flex: 1; }\n  .pane-bar button {\n    border: 1px solid #cfd6dd;\n    background: #fff;\n    color: var(--ink);\n    border-radius: 3px;\n    padding: .25rem .5rem;\n    cursor: pointer;\n    font: inherit;\n    font-size: .75rem;\n  }\n  .pane-bar button:hover { background: #eef3f7; }\n  #specEditor {\n    flex: 1;\n    width: 100%;\n    resize: none;\n    border: 0;\n    outline: 0;\n    padding: .75rem;\n    font: 12px/1.55 \"SF Mono\", Monaco, Menlo, Consolas, \"Ubuntu Mono\", monospace;\n    color: var(--ink);\n    background: #fff;\n    tab-size: 2;\n  }\n  .preview-body { padding: 1rem; }\n  .info-title { font-size: 1.35rem; margin: 0 0 .2rem; }\n  .info-meta { color: var(--muted); font-size: .78rem; margin-bottom: 1rem; }\n  .opblock {\n    border: 1px solid var(--line);\n    border-left-width: 5px;\n    border-radius: 4px;\n    margin-bottom: .65rem;\n    overflow: hidden;\n    background: #fff;\n  }\n  .opblock.get { border-left-color: var(--get); }\n  .opblock.post { border-left-color: var(--post); }\n  .opblock.put { border-left-color: var(--put); }\n  .opblock.delete { border-left-color: var(--delete); }\n  .opblock.patch { border-left-color: var(--patch); }\n  .opblock.head { border-left-color: var(--head); }\n  .opblock.options { border-left-color: var(--options); }\n  .opblock.query { border-left-color: var(--query); }\n  .opblock-summary {\n    display: flex;\n    align-items: center;\n    gap: .6rem;\n    padding: .4rem;\n    cursor: pointer;\n  }\n  .opblock-summary:hover { background: rgba(0,0,0,.02); }\n  .method {\n    min-width: 68px;\n    text-align: center;\n    color: #fff;\n    border-radius: 3px;\n    padding: .35rem 0;\n    font-weight: 700;\n    font-size: .7rem;\n    text-transform: uppercase;\n  }\n  .get .method { background: var(--get); }\n  .post .method { background: var(--post); }\n  .put .method { background: var(--put); }\n  .delete .method { background: var(--delete); }\n  .patch .method { background: var(--patch); }\n  .head .method { background: var(--head); }\n  .options .method { background: var(--options); }\n  .query .method { background: var(--query); }\n  .path { font: 600 12px/1.3 monospace; word-break: break-all; }\n  .op-summary { color: var(--muted); font-size: .74rem; margin-left: auto; }\n  .op-detail { display: none; border-top: 1px solid var(--line); padding: .6rem .8rem; background: #fafafa; font-size: .75rem; }\n  .opblock.open .op-detail { display: block; }\n  .detail-row { margin: .2rem 0; }\n  .detail-row b { color: var(--ink); }\n  .validation {\n    flex: none;\n    height: 126px;\n    border-top: 1px solid var(--line);\n    background: #fff;\n    display: flex;\n    flex-direction: column;\n  }\n  .validation-head {\n    background: #eee;\n    border-bottom: 1px solid #d3d3d3;\n    padding: .25rem .5rem;\n    font-size: .72rem;\n    color: #444;\n    display: flex;\n    align-items: center;\n    gap: .5rem;\n  }\n  .validation-head strong { text-transform: uppercase; letter-spacing: .04em; }\n  .validation table { width: 100%; border-collapse: collapse; font-size: .72rem; }\n  .validation thead th { text-align: left; padding: .2rem .3rem; color: #555; background: #f7f7f7; }\n  .validation tbody { display: block; overflow: auto; height: 86px; }\n  .validation thead, .validation tbody tr { display: table; width: 100%; table-layout: fixed; }\n  .validation td { padding: .2rem .3rem; border-bottom: 1px solid #f0f0f0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }\n  .sev-error { color: #cc0000; font-weight: 700; }\n  .sev-warning { color: #aa7700; font-weight: 700; }\n  .sev-info { color: #35618f; font-weight: 700; }\n  .trace-toggle {\n    position: fixed;\n    right: 1rem;\n    bottom: 140px;\n    z-index: 50;\n    background: var(--comment);\n    color: #fff;\n    border: 1px solid #3b6382;\n    border-radius: 4px;\n    padding: .5rem .7rem;\n    font: inherit;\n    font-size: .75rem;\n    cursor: pointer;\n    box-shadow: 0 8px 8px 3px rgba(22,25,31,.25);\n  }\n  .trace-drawer {\n    position: fixed;\n    top: 54px;\n    right: 0;\n    bottom: 0;\n    width: 360px;\n    max-width: 92vw;\n    background: var(--comment);\n    color: #fdf6e3;\n    border-left: 1px solid #3b6382;\n    transform: translateX(105%);\n    transition: transform .18s ease;\n    z-index: 60;\n    display: flex;\n    flex-direction: column;\n  }\n  .trace-drawer.open { transform: translateX(0); }\n  .trace-head {\n    display: flex;\n    align-items: center;\n    gap: .5rem;\n    padding: .7rem .8rem;\n    border-bottom: 1px solid #3b6382;\n  }\n  .trace-head strong { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }\n  .trace-head .spacer { flex: 1; }\n  .trace-head button {\n    background: transparent;\n    color: #abb2bf;\n    border: 0;\n    cursor: pointer;\n    font-size: 1rem;\n  }\n  .trace-list { flex: 1; overflow: auto; padding: .6rem; }\n  .trace-entry {\n    border: 1px solid #3b6382;\n    border-radius: 4px;\n    padding: .5rem;\n    margin-bottom: .5rem;\n    font: 11px/1.45 monospace;\n    word-break: break-word;\n  }\n  .trace-entry .kind { color: var(--comment-accent); font-weight: 700; }\n  .trace-entry .time { color: #7f828c; }\n  .trace-empty { color: #abb2bf; font-size: .75rem; padding: .5rem; }\n  body.dark {\n    --ink: var(--dark-text);\n    --muted: var(--dark-muted);\n    --line: #545d61;\n    --pane: var(--dark-bg);\n    --bar: #202426;\n    background: var(--dark-bg);\n  }\n  body.dark #specEditor { background: #0d1014; color: #f0f1f1; }\n  body.dark .pane-bar { background: #202426; }\n  body.dark .pane-bar button { background: #2a2e30; color: var(--dark-text); border-color: #545d61; }\n  body.dark .opblock { background: var(--dark-panel); }\n  body.dark .op-detail { background: #202426; }\n  body.dark .validation { background: var(--dark-panel); }\n  body.dark .validation-head { background: #202426; color: var(--dark-text); border-color: #545d61; }\n  body.dark .validation thead th { background: #202426; color: var(--dark-muted); }\n  body.dark .validation td { border-color: #3a4044; }\n  @media (max-width: 720px) {\n    .split { flex-direction: column; }\n    .pane-editor, .pane-preview { width: 100%; }\n    .pane-editor { height: 45%; border-right: 0; border-bottom: 1px solid var(--line); }\n    .trace-toggle { bottom: 136px; }\n  }\n</style>\n</head>\n<body>\n  <header class=\"topbar\">\n    <div class=\"brand\">Swagger Editor</div>\n    <div class=\"version\">5.11.3</div>\n    <div class=\"spacer\"></div>\n    <button id=\"btnValidate\" type=\"button\">Validate</button>\n    <button id=\"btnFormat\" type=\"button\">Format</button>\n    <button id=\"btnDownload\" type=\"button\">Download</button>\n    <button id=\"btnClear\" type=\"button\">Clear</button>\n    <button id=\"btnDark\" type=\"button\">Dark mode</button>\n  </header>\n\n  <main class=\"layout\">\n    <section class=\"split\">\n      <div class=\"pane pane-editor\">\n        <div class=\"pane-bar\">\n          <strong>Editor</strong>\n          <span class=\"spacer\"></span>\n          <button id=\"btnSample\" type=\"button\">Sample</button>\n        </div>\n        <textarea id=\"specEditor\" spellcheck=\"false\" aria-label=\"OpenAPI specification editor\"></textarea>\n      </div>\n      <div class=\"pane pane-preview\">\n        <div class=\"pane-bar\">\n          <strong>Preview</strong>\n          <span class=\"spacer\"></span>\n          <span id=\"opCount\" style=\"font-size:.72rem;color:var(--muted)\"></span>\n        </div>\n        <div class=\"preview-body\" id=\"preview\"></div>\n      </div>\n    </section>\n\n    <section class=\"validation\">\n      <div class=\"validation-head\">\n        <strong>Validation</strong>\n        <span id=\"validationSummary\">No issues</span>\n      </div>\n      <table>\n        <thead>\n          <tr><th style=\"width:70px\">Severity</th><th style=\"width:70px\">Line</th><th style=\"width:110px\">Location</th><th>Message</th></tr>\n        </thead>\n        <tbody id=\"validationBody\"></tbody>\n      </table>\n    </section>\n  </main>\n\n  <button class=\"trace-toggle\" id=\"btnTrace\" type=\"button\">API Trace</button>\n  <aside class=\"trace-drawer\" id=\"traceDrawer\" aria-label=\"API trace\">\n    <div class=\"trace-head\">\n      <strong>API Trace</strong>\n      <span class=\"spacer\"></span>\n      <button id=\"btnClearTrace\" type=\"button\" title=\"Clear trace\">✕</button>\n    </div>\n    <div class=\"trace-list\" id=\"traceList\"></div>\n  </aside>\n\n<script>\n(() => {\n  const sample = {\n    openapi: \"3.1.0\",\n    info: { title: \"Pet Store\", version: \"1.0.0\", description: \"A small sample API used by the offline editor clone.\" },\n    paths: {\n      \"/pets\": {\n        get: { summary: \"List pets\", operationId: \"listPets\", responses: { \"200\": { description: \"OK\" } } },\n        post: { summary: \"Create a pet\", operationId: \"createPet\", responses: { \"201\": { description: \"Created\" } } }\n      },\n      \"/pets/{id}\": {\n        get: { summary: \"Get a pet\", operationId: \"getPet\", responses: { \"200\": { description: \"OK\" } } },\n        delete: { summary: \"Delete a pet\", operationId: \"deletePet\", responses: { \"204\": { description: \"Deleted\" } } }\n      }\n    }\n  };\n\n  const editor = document.getElementById(\"specEditor\");\n  const preview = document.getElementById(\"preview\");\n  const validationBody = document.getElementById(\"validationBody\");\n  const validationSummary = document.getElementById(\"validationSummary\");\n  const opCount = document.getElementById(\"opCount\");\n  const traceDrawer = document.getElementById(\"traceDrawer\");\n  const traceList = document.getElementById(\"traceList\");\n  const trace = [];\n\n  const methods = [\"get\", \"post\", \"put\", \"patch\", \"delete\", \"head\", \"options\", \"query\"];\n\n  function now() { return new Date().toLocaleTimeString(); }\n\n  function addTrace(kind, label, detail) {\n    trace.unshift({ kind, label, detail, time: now() });\n    renderTrace();\n  }\n\n  function renderTrace() {\n    if (!trace.length) {\n      traceList.innerHTML = '<div class=\"trace-empty\">No remote endpoints were discovered in the bundle. Local editor actions appear here.</div>';\n      return;\n    }\n    traceList.innerHTML = trace.map((entry) => {\n      const detail = entry.detail == null ? \"\" : `<div>${escapeHtml(JSON.stringify(entry.detail, null, 2))}</div>`;\n      return `<div class=\"trace-entry\"><span class=\"kind\">${escapeHtml(entry.kind.toUpperCase())}</span> <span class=\"time\">${escapeHtml(entry.time)}</span><div>${escapeHtml(entry.label)}</div>${detail}</div>`;\n    }).join(\"\");\n  }\n\n  function escapeHtml(value) {\n    return String(value).replace(/[&<>\"']/g, (ch) => ({ \"&\": \"&amp;\", \"<\": \"&lt;\", \">\": \"&gt;\", '\"': \"&quot;\", \"'\": \"&#39;\" }[ch]));\n  }\n\n  function parseLooseYaml(text) {\n    const spec = { openapi: \"\", info: {}, paths: {} };\n    let currentPath = null;\n    let currentMethod = null;\n    let inPaths = false;\n    let inInfo = false;\n    const lines = text.split(/\\r?\\n/);\n    for (let index = 0; index < lines.length; index++) {\n      const raw = lines[index];\n      if (!raw.trim() || raw.trim().startsWith(\"#\")) continue;\n      const indent = raw.match(/^\\s*/)[0].length;\n      const trimmed = raw.trim();\n      const pair = trimmed.match(/^([^:]+):\\s*(.*)$/);\n      if (!pair) continue;\n      const key = pair[1].trim();\n      const value = pair[2].trim().replace(/^[\"']|[\"']$/g, \"\");\n      if (indent === 0 && key === \"openapi\") spec.openapi = value;\n      else if (indent === 0 && key === \"info\") inInfo = true;\n      else if (indent === 0 && key === \"paths\") { inPaths = true; inInfo = false; }\n      else if (inInfo && indent > 0 && (key === \"title\" || key === \"version\" || key === \"description\")) spec.info[key] = value;\n      else if (inPaths && indent === 2 && key.startsWith(\"/\")) { currentPath = key; spec.paths[currentPath] = {}; currentMethod = null; }\n      else if (inPaths && currentPath && indent === 4 && methods.includes(key)) {\n        currentMethod = key;\n        spec.paths[currentPath][currentMethod] = { summary: \"\", operationId: \"\", responses: {} };\n      } else if (inPaths && currentPath && currentMethod && indent >= 6) {\n        const operation = spec.paths[currentPath][currentMethod];\n        if (key === \"summary\") operation.summary = value;\n        else if (key === \"operationId\") operation.operationId = value;\n      }\n    }\n    return spec;\n  }\n\n  function parseSpec(text) {\n    const trimmed = text.trim();\n    if (!trimmed) return { spec: null, error: \"Document is empty.\" };\n    try {\n      return { spec: JSON.parse(trimmed), error: null };\n    } catch (jsonError) {\n      const spec = parseLooseYaml(text);\n      if (spec.openapi || Object.keys(spec.paths).length) return { spec, error: null };\n      return { spec: null, error: `Unable to parse document: ${jsonError.message}` };\n    }\n  }\n\n  function collectOperations(spec) {\n    const operations = [];\n    if (!spec || !spec.paths) return operations;\n    for (const [path, methods] of Object.entries(spec.paths)) {\n      if (!methods || typeof methods !== \"object\") continue;\n      for (const [method, operation] of Object.entries(methods)) {\n        if (!methods.includes || ![\"get\", \"post\", \"put\", \"patch\", \"delete\", \"head\", \"options\", \"query\"].includes(method)) continue;\n        operations.push({ method, path, summary: operation && operation.summary, operationId: operation && operation.operationId });\n      }\n    }\n    return operations;\n  }\n\n  function validate(spec, parseError) {\n    const messages = [];\n    if (parseError) messages.push({ severity: \"error\", line: 1, location: \"document\", message: parseError });\n    if (!spec) return messages;\n    if (!spec.openapi) messages.push({ severity: \"error\", line: 1, location: \"openapi\", message: \"Missing required openapi version field.\" });\n    if (!spec.info || !spec.info.title) messages.push({ severity: \"warning\", line: 1, location: \"info.title\", message: \"API title is missing.\" });\n    if (!spec.paths || !Object.keys(spec.paths).length) messages.push({ severity: \"warning\", line: 1, location: \"paths\", message: \"No paths are defined.\" });\n    for (const operation of collectOperations(spec)) {\n      if (!operation.summary) messages.push({ severity: \"info\", line: 1, location: `${operation.method.toUpperCase()} ${operation.path}`, message: \"Operation has no summary.\" });\n    }\n    return messages;\n  }\n\n  function renderValidation(messages) {\n    const errors = messages.filter((m) => m.severity === \"error\").length;\n    const warnings = messages.filter((m) => m.severity === \"warning\").length;\n    validationSummary.textContent = messages.length ? `${errors} error(s), ${warnings} warning(s), ${messages.length} total` : \"No issues\";\n    validationBody.innerHTML = messages.length\n      ? messages.map((m) => `<tr><td class=\"sev-${m.severity}\">${escapeHtml(m.severity)}</td><td>${m.line}</td><td>${escapeHtml(m.location)}</td><td>${escapeHtml(m.message)}</td></tr>`).join(\"\")\n      : '<tr><td colspan=\"4\" style=\"color:#777\">No validation issues.</td></tr>';\n  }\n\n  function renderPreview(spec) {\n    const operations = collectOperations(spec);\n    opCount.textContent = `${operations.length} operation(s)`;\n    if (!spec) {\n      preview.innerHTML = '<p style=\"color:var(--muted);font-size:.8rem\">Edit a document to see operations.</p>';\n      return;\n    }\n    const title = (spec.info && spec.info.title) || \"Untitled API\";\n    const version = (spec.info && spec.info.version) || \"\";\n    const description = (spec.info && spec.info.description) || \"\";\n    const cards = operations.map((operation, index) => {\n      const method = operation.method;\n      return `<div class=\"opblock ${method}\" data-index=\"${index}\">\n        <div class=\"opblock-summary\" role=\"button\" tabindex=\"0\">\n          <span class=\"method\">${escapeHtml(method)}</span>\n          <span class=\"path\">${escapeHtml(operation.path)}</span>\n          <span class=\"op-summary\">${escapeHtml(operation.summary || \"\")}</span>\n        </div>\n        <div class=\"op-detail\">\n          <div class=\"detail-row\"><b>Operation ID:</b> ${escapeHtml(operation.operationId || \"—\")}</div>\n          <div class=\"detail-row\"><b>Method:</b> ${escapeHtml(method.toUpperCase())}</div>\n          <div class=\"detail-row\"><b>Path:</b> ${escapeHtml(operation.path)}</div>\n          <div class=\"detail-row\"><b>Source:</b> local document, no network request</div>\n        </div>\n      </div>`;\n    }).join(\"\");\n    preview.innerHTML = `<h1 class=\"info-title\">${escapeHtml(title)}</h1><div class=\"info-meta\">${escapeHtml(spec.openapi || \"\")} ${version ? \" · \" + escapeHtml(version) : \"\"}</div>${description ? `<p style=\"font-size:.8rem;color:var(--muted)\">${escapeHtml(description)}</p>` : \"\"}${cards || '<p style=\"color:var(--muted);font-size:.8rem\">No operations found.</p>'}`;\n    preview.querySelectorAll(\".opblock-summary\").forEach((summary) => {\n      const activate = () => {\n        const card = summary.closest(\".opblock\");\n        card.classList.toggle(\"open\");\n        const path = card.querySelector(\".path\").textContent;\n        const method = card.querySelector(\".method\").textContent;\n        addTrace(\"local\", `SELECT ${method.toUpperCase()} ${path}`, { note: \"Preview selection only; no HTTP request is made.\" });\n      };\n      summary.addEventListener(\"click\", activate);\n      summary.addEventListener(\"keydown\", (event) => { if (event.key === \"Enter\" || event.key === \" \") { event.preventDefault(); activate(); } });\n    });\n  }\n\n  function refresh(options = {}) {\n    const { spec, error } = parseSpec(editor.value);\n    const messages = validate(spec, error);\n    renderValidation(messages);\n    renderPreview(spec);\n    if (options.trace) addTrace(\"local\", options.trace, { valid: !error, operations: collectOperations(spec).length });\n    return { spec, error, messages };\n  }\n\n  function load(text) {\n    editor.value = text;\n    refresh({ trace: \"LOAD document\" });\n  }\n\n  editor.addEventListener(\"input\", () => refresh());\n\n  document.getElementById(\"btnValidate\").addEventListener(\"click\", () => refresh({ trace: \"VALIDATE document\" }));\n  document.getElementById(\"btnFormat\").addEventListener(\"click\", () => {\n    try {\n      editor.value = JSON.stringify(JSON.parse(editor.value), null, 2);\n      refresh({ trace: \"FORMAT document as JSON\" });\n    } catch {\n      addTrace(\"local\", \"FORMAT skipped\", { reason: \"Document is not JSON.\" });\n      refresh();\n    }\n  });\n  document.getElementById(\"btnDownload\").addEventListener(\"click\", () => {\n    const blob = new Blob([editor.value], { type: \"text/plain;charset=utf-8\" });\n    const url = URL.createObjectURL(blob);\n    const anchor = document.createElement(\"a\");\n    anchor.href = url;\n    anchor.download = \"openapi.yaml\";\n    anchor.click();\n    URL.revokeObjectURL(url);\n    addTrace(\"local\", \"DOWNLOAD openapi.yaml\", { bytes: blob.size });\n  });\n  document.getElementById(\"btnClear\").addEventListener(\"click\", () => load(\"\"));\n  document.getElementById(\"btnSample\").addEventListener(\"click\", () => load(JSON.stringify(sample, null, 2)));\n  document.getElementById(\"btnDark\").addEventListener(\"click\", () => {\n    document.body.classList.toggle(\"dark\");\n    addTrace(\"local\", \"TOGGLE dark mode\", { enabled: document.body.classList.contains(\"dark\") });\n  });\n  document.getElementById(\"btnTrace\").addEventListener(\"click\", () => traceDrawer.classList.toggle(\"open\"));\n  document.getElementById(\"btnClearTrace\").addEventListener(\"click\", () => { trace.length = 0; renderTrace(); });\n\n  renderTrace();\n  load(JSON.stringify(sample, null, 2));\n})();\n</script>\n</body>\n</html>",
+    "usage": {
+      "promptTokens": 496131,
+      "completionTokens": 22589,
+      "reasoningTokens": 7396,
+      "cachedTokens": 0,
+      "totalTokens": 518720,
+      "latencyMs": 375991,
+      "model": "subq-savant-1.4"
+    }
+  }
+}
