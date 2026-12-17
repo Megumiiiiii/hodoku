@@ -124,7 +124,7 @@ function setupSse(req: express.Request, res: express.Response) {
   res.flushHeaders?.();
 
   const ac = new AbortController();
-  req.on("close", () => {
+  res.on("close", () => {
     if (!res.writableEnded) {
       ac.abort();
     }

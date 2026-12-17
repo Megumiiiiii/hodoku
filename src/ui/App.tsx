@@ -180,6 +180,21 @@ export const App: React.FC = () => {
       });
   }, []);
 
+  const addSelectedFiles = (incoming: File[]) => {
+    setFiles((prev) => {
+      const seen = new Set(prev.map((f) => `${f.name}:${f.size}`));
+      const next = [...prev];
+      for (const f of incoming) {
+        const k = `${f.name}:${f.size}`;
+        if (!seen.has(k)) {
+          seen.add(k);
+          next.push(f);
+        }
+      }
+      return next;
+    });
+  };
+
   const handlePreviewUrl = async () => {
     setError(null);
     setPreviewBusy(true);
@@ -716,7 +731,7 @@ export const App: React.FC = () => {
                 onDragOver={(e) => e.preventDefault()}
                 onDrop={(e) => {
                   e.preventDefault();
-                  setFiles(Array.from(e.dataTransfer.files));
+                  addSelectedFiles(Array.from(e.dataTransfer.files));
                 }}
               >
                 <Upload size={22} style={{ color: "var(--accent)", marginBottom: 8 }} />
@@ -735,13 +750,28 @@ export const App: React.FC = () => {
                   type="file"
                   multiple
                   style={{ display: "none" }}
-                  onChange={(e) => setFiles(Array.from(e.target.files || []))}
+                  onChange={(e) => {
+                    addSelectedFiles(Array.from(e.target.files || []));
+                    e.target.value = "";
+                  }}
                 />
               </div>
               {files.length > 0 && (
                 <div className="input-row" style={{ justifyContent: "space-between" }}>
-                  <div style={{ fontSize: 12.5, fontFamily: "var(--mono)", color: "var(--text-muted)" }}>
-                    Selected: {files.map((f) => `${f.name} (${(f.size / 1024).toFixed(0)} KB)`).join(", ")}
+                  <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+                    <div
+                      style={{
+                        fontSize: 12.5,
+                        fontFamily: "var(--mono)",
+                        color: "var(--text-muted)",
+                      }}
+                    >
+                      Selected:{" "}
+                      {files.map((f) => `${f.name} (${(f.size / 1024).toFixed(0)} KB)`).join(", ")}
+                    </div>
+                    <button className="btn btn-sm" onClick={() => setFiles([])}>
+                      Clear
+                    </button>
                   </div>
                   <div style={{ display: "flex", gap: 8 }}>
                     <select
@@ -787,7 +817,10 @@ export const App: React.FC = () => {
                   type="file"
                   multiple
                   style={{ display: "none" }}
-                  onChange={(e) => setFiles(Array.from(e.target.files || []))}
+                  onChange={(e) => {
+                    addSelectedFiles(Array.from(e.target.files || []));
+                    e.target.value = "";
+                  }}
                 />
                 <div style={{ display: "flex", gap: 8 }}>
                   <select
